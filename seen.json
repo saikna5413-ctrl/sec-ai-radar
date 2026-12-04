@@ -1,0 +1,17 @@
+[
+  "hf:Amazon-FMR/Ergo",
+  "hf:Qwen/Qwen4-35B-A3B",
+  "hf:baidu/Unlimited-SVG",
+  "hf:unsloth/Qwen4-35B-A3B-GGUF",
+  "kev:CVE-2022-42475#2026-12-03T08:01:13.805Z",
+  "kev:CVE-2023-23397#2026-12-03T08:01:13.805Z",
+  "kev:CVE-2023-33107#2026-12-03T20:11:13.982Z",
+  "kev:CVE-2026-33017#2026-12-03T20:11:13.982Z",
+  "kev:CVE-2026-76504#2026-12-02T21:11:13.726Z",
+  "kev:CVE-2026-87887#2026-12-03T18:31:13.594Z",
+  "rel:tag:github.com,2008:Repository/253044228/v10.5.4",
+  "rel:tag:github.com,2008:Repository/612354784/v1.1.1",
+  "rel:tag:github.com,2008:Repository/639097338/v0.18.0",
+  "rel:tag:github.com,2008:Repository/674367771/v9.11.0-rc5",
+  "rel:tag:github.com,2008:Repository/77276660/r2026-07-01"
+]
