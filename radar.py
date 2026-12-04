@@ -1,205 +1,169 @@
-from datetime import datetime, timedelta, timezone
-import json
 import os
+import json
+import shutil
 import subprocess
 import tempfile
-import urllib.request
-import xml.etree.ElementTree as ET
+import requests
+from datetime import datetime, timedelta, timezone
 
-BOT_TOKEN = os.environ["TELEGRAM_TOKEN"]
-CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
-STATE_FILE = "seen.json"
-HEADERS = {"User-Agent": "SecAIRadar/2.0"}
-ATOM_NS = {"atom": "http://www.w3.org/2005/Atom"}
+TELEGRAM_TOKEN = os.environ["TELEGRAM_TOKEN"]
+TELEGRAM_CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
+SEEN_FILE = "seen.json"
 
-CORE_TOOLS = [
-    "projectdiscovery/nuclei-templates",
-    "SpecterOps/BloodHound",
-    "SigmaHQ/sigma",
-    "NVIDIA/garak",
-    "ggml-org/llama.cpp",
+# Broad discovery queries (max 5 OR operators per query per GitHub API rules)
+GITHUB_DISCOVERY_QUERIES = [
+    "hacking OR cybersecurity OR pentest OR red-team OR exploit OR recon",
+    "vulnerability OR osint OR malware-analysis OR threat-hunting OR defense",
+    "ai-security OR llm-security OR security-agent OR pentest-ai OR ethical-hacking",
+    "abliterated OR uncensored-llm OR unfiltered-ai OR jailbreak OR red-teaming",
+]
+
+# Open-source weight-modification & unfiltered model keywords on Hugging Face
+HF_DISCOVERY_QUERIES = [
+    "abliterated",
+    "heretic",
+    "uncensored",
+    "unfiltered",
+    "hacking",
+    "cybersecurity",
+    "pentest",
 ]
 
 
 def load_seen():
-    if os.path.exists(STATE_FILE):
-        with open(STATE_FILE, "r", encoding="utf-8") as f:
+    if os.path.exists(SEEN_FILE):
+        with open(SEEN_FILE, "r", encoding="utf-8") as f:
             return set(json.load(f))
     return set()
 
 
 def save_seen(seen):
-    with open(STATE_FILE, "w", encoding="utf-8") as f:
-        json.dump(sorted(list(seen))[-1000:], f, indent=2)
+    with open(SEEN_FILE, "w", encoding="utf-8") as f:
+        json.dump(sorted(list(seen)), f, indent=2)
 
 
-def fetch_json(url):
-    req = urllib.request.Request(url, headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+def send_telegram(text):
+    url = f"https://api.telegram.org/bot{TELEGRAM_TOKEN}/sendMessage"
+    payload = {
+        "chat_id": TELEGRAM_CHAT_ID,
+        "text": text,
+        "parse_mode": "HTML",
+        "disable_web_page_preview": True,
+    }
+    r = requests.post(url, json=payload, timeout=20)
+    r.raise_for_status()
 
 
-def scan_repo_with_semgrep(clone_url):
-    """Clones a new repo into a temporary folder and runs Semgrep static scan."""
-    with tempfile.TemporaryDirectory() as tmpdir:
-        repo_dir = os.path.join(tmpdir, "repo")
+def semgrep_scan_repo(clone_url):
+    """Shallow-clones a discovered repo and runs Semgrep static analysis."""
+    tmp_dir = tempfile.mkdtemp(prefix="cybs_scan_")
+    try:
         clone = subprocess.run(
-            ["git", "clone", "--depth", "1", clone_url, repo_dir],
+            ["git", "clone", "--depth", "1", clone_url, tmp_dir],
             capture_output=True,
             text=True,
-            timeout=30,
+            timeout=45,
         )
         if clone.returncode != 0:
-            return "Scan skipped (clone failed)"
+            return "⚠️ Clone skipped"
 
-        res = subprocess.run(
-            ["semgrep", "scan", "--config", "auto", "--json", "--quiet", repo_dir],
+        scan = subprocess.run(
+            ["semgrep", "scan", "--config", "auto", "--json", "--quiet", tmp_dir],
             capture_output=True,
             text=True,
             timeout=90,
         )
-        try:
-            findings = json.loads(res.stdout).get("results", [])
-            high = sum(
-                1
-                for f in findings
-                if f.get("extra", {}).get("severity") == "ERROR"
-            )
-            warn = sum(
-                1
-                for f in findings
-                if f.get("extra", {}).get("severity") == "WARNING"
-            )
-            if high > 0:
-                return f"HIGH RISK ({high} critical flags, {warn} warnings)"
-            if warn > 0:
-                return f"CAUTION ({warn} warnings - inspect code first)"
-            return "CLEAN (0 static security flags)"
-        except Exception:
-            return "Scan inconclusive"
+        data = json.loads(scan.stdout or "{}")
+        findings = data.get("results", [])
+        if not findings:
+            return "✅ Semgrep Clean (0 findings)"
+        return f"⚠️ Semgrep Flagged {len(findings)} pattern(s)"
+    except Exception:
+        return "⚠️ Semgrep scan skipped"
+    finally:
+        shutil.rmtree(tmp_dir, ignore_errors=True)
 
 
-def check_active_attacks():
-    data = fetch_json("https://cve.now/feed?filter=kev&format=json")
+def scan_all_github_tools(seen):
     alerts = []
-    for item in data.get("items", [])[:6]:
-        uid = f"kev:{item['id']}"
-        alerts.append((
-            uid,
-            f"ACTIVE CYBERATTACK (CISA KEV)\n"
-            f"- {item.get('title', 'Unknown CVE')}\n"
-            f"- {item.get('summary', '')[:220]}\n"
-            f"- {item.get('url', '')}",
-        ))
-    return alerts
+    headers = {"Accept": "application/vnd.github+json"}
+    since = (datetime.now(timezone.utc) - timedelta(days=7)).strftime("%Y-%m-%d")
 
-
-def check_existing_tools():
-    alerts = []
-    for repo in CORE_TOOLS:
-        url = f"https://github.com/{repo}/releases.atom"
-        try:
-            req = urllib.request.Request(url, headers=HEADERS)
-            with urllib.request.urlopen(req, timeout=15) as resp:
-                root = ET.fromstring(resp.read())
-            entry = root.find("atom:entry", ATOM_NS)
-            if entry is not None:
-                rel_id = entry.find("atom:id", ATOM_NS).text
-                title = entry.find("atom:title", ATOM_NS).text
-                link = entry.find("atom:link", ATOM_NS).attrib.get("href", "")
-                alerts.append((
-                    f"rel:{rel_id}",
-                    f"TOOL UPDATE: {repo}\n- Version: {title}\n- {link}",
-                ))
-        except Exception:
+    for query in GITHUB_DISCOVERY_QUERIES:
+        q = f"({query}) pushed:>={since}"
+        url = "https://api.github.com/search/repositories"
+        params = {"q": q, "sort": "updated", "order": "desc", "per_page": 10}
+        r = requests.get(url, headers=headers, params=params, timeout=15)
+        if r.status_code != 200:
             continue
+
+        for repo in r.json().get("items", []):
+            full_name = repo["full_name"]
+            item_id = f"gh:{full_name}"
+            if item_id in seen:
+                continue
+
+            seen.add(item_id)
+            html_url = repo["html_url"]
+            clone_url = repo["clone_url"]
+            stars = repo.get("stargazers_count", 0)
+            lang = repo.get("language") or "Unknown"
+            desc = (repo.get("description") or "No description provided.")[:180]
+
+            safety = semgrep_scan_repo(clone_url)
+
+            alerts.append(
+                f"🛠️ <b>Discovered Tool: {full_name}</b>\n"
+                f"⭐ {stars} | Lang: {lang}\n"
+                f"{desc}\n"
+                f"Scan: {safety}\n"
+                f"🔗 <a href='{html_url}'>Open Repository</a>"
+            )
     return alerts
 
 
-def check_new_github_repos(topic, label, run_scan=False):
-    since = (datetime.now(timezone.utc) - timedelta(days=5)).strftime(
-        "%Y-%m-%d"
-    )
-    url = (
-        "https://api.github.com/search/repositories"
-        f"?q=topic:{topic}+created:>{since}+stars:>=8"
-        "&sort=stars&order=desc&per_page=5"
-    )
-    data = fetch_json(url)
+def scan_all_hf_models(seen):
     alerts = []
-    for repo in data.get("items", []):
-        uid = f"gh:{repo['full_name']}"
-        scan_line = ""
-        if run_scan:
-            verdict = scan_repo_with_semgrep(repo["clone_url"])
-            scan_line = f"\n- Security Scan: {verdict}"
+    url = "https://huggingface.co/api/models"
 
-        alerts.append((
-            uid,
-            f"{label}: {repo['full_name']} (Stars: {repo['stargazers_count']})\n"
-            f"- {(repo.get('description') or 'No description')[:180]}"
-            f"{scan_line}\n"
-            f"- {repo['html_url']}",
-        ))
+    for term in HF_DISCOVERY_QUERIES:
+        params = {
+            "search": term,
+            "sort": "lastModified",
+            "direction": -1,
+            "limit": 10,
+        }
+        r = requests.get(url, params=params, timeout=15)
+        if r.status_code != 200:
+            continue
+
+        for model in r.json():
+            model_id = model.get("id")
+            item_id = f"hf:{model_id}"
+            if not model_id or item_id in seen:
+                continue
+
+            seen.add(item_id)
+            downloads = model.get("downloads", 0)
+            pipeline = model.get("pipeline_tag") or "model"
+
+            alerts.append(
+                f"🧠 <b>Discovered Model: {model_id}</b>\n"
+                f"Type: {pipeline} | ⬇️ {downloads} downloads\n"
+                f"🔗 <a href='https://huggingface.co/{model_id}'>Open on Hugging Face</a>"
+            )
     return alerts
-
-
-def check_new_ai_models():
-    models = fetch_json(
-        "https://huggingface.co/api/models?sort=trendingScore&direction=-1&limit=5"
-    )
-    alerts = []
-    for m in models:
-        mid = m.get("id", "")
-        alerts.append((
-            f"hf:{mid}",
-            f"TRENDING AI MODEL: {mid}\n"
-            f"- Task: {m.get('pipeline_tag') or 'general'} | Likes: {m.get('likes', 0)}\n"
-            f"- https://huggingface.co/{mid}",
-        ))
-    return alerts
-
-
-def send_telegram(text):
-    url = f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage"
-    payload = json.dumps({
-        "chat_id": int(CHAT_ID),
-        "text": text,
-        "disable_web_page_preview": True,
-    }).encode("utf-8")
-    req = urllib.request.Request(
-        url, data=payload, headers={"Content-Type": "application/json"}
-    )
-    urllib.request.urlopen(req, timeout=15)
 
 
 def main():
     seen = load_seen()
-    candidates = []
-    raw_items = (
-        check_active_attacks()
-        + check_existing_tools()
-        + check_new_ai_models()
-    )
-    for uid, msg in raw_items:
-        if uid not in seen:
-            candidates.append((uid, msg))
+    all_alerts = []
 
-    for uid, msg in check_new_github_repos(
-        "cybersecurity", "NEW SEC TOOL", run_scan=True
-    ):
-        if uid not in seen:
-            candidates.append((uid, msg))
+    all_alerts.extend(scan_all_github_tools(seen))
+    all_alerts.extend(scan_all_hf_models(seen))
 
-    for uid, msg in check_new_github_repos(
-        "ai-security", "NEW AI SEC TOOL", run_scan=True
-    ):
-        if uid not in seen:
-            candidates.append((uid, msg))
-
-    for uid, msg in candidates[:15]:
+    for msg in all_alerts[:15]:
         send_telegram(msg)
-        seen.add(uid)
 
     save_seen(seen)
 
