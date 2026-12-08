@@ -1,0 +1,30 @@
+[
+  {
+    "key": "gh:dr1408/XRa1n",
+    "text": "\u2694\ufe0f Red Team / Pentest\n\ud83d\udee0\ufe0f <b>dr1408/XRa1n</b>\n\u2b50 28 | \ud83c\udf74 3 | Python | \u26a0\ufe0f No License\nJailbreak for iphone xr 18.7.12\nScan: \u26a0\ufe0f Flagged 18 (github-actions-mutable-action-tag)\n\ud83d\udd17 <a href='https://github.com/dr1408/XRa1n'>Open Repository</a>"
+  },
+  {
+    "key": "gh:capture0x/redwitness",
+    "text": "\ud83e\udd16 AI Security Agent\n\ud83d\udee0\ufe0f <b>capture0x/redwitness</b>\n\u2b50 153 | \ud83c\udf74 41 | Python | \ud83d\udcdc\nAI penetration testing platform: find prompt injection, jailbreaks, data leaks and poisoned MCP tools in LLM apps, RAG and agents. Signed scopes, replay-verifie\nScan: \u26a0\ufe0f Flagged 22 (detect-insecure-websocket, sqlalchemy-execute-raw-query)\n\ud83d\udd17 <a href='https://github.com/capture0x/redwitness'>Open Repository</a>"
+  },
+  {
+    "key": "gh:jstrdev/ps5directo",
+    "text": "\u2694\ufe0f Red Team / Pentest\n\ud83d\udee0\ufe0f <b>jstrdev/ps5directo</b>\n\u2b50 102 | \ud83c\udf74 8 | HTML | \ud83d\udcdc\nGestor de archivos para PS5 con jailbreak: descarga, convierte y env\u00eda en un solo paso. Biblioteca, copias de seguridad y diagn\u00f3stico. / File manager for jailbr\nScan: \u26a0\ufe0f Flagged 42 (github-actions-mutable-action-tag)\n\ud83d\udd17 <a href='https://github.com/jstrdev/ps5directo'>Open Repository</a>"
+  },
+  {
+    "key": "hf:onemunanoyo/Qwen4-35B-A3B-AP-Abliterated-GGUF",
+    "text": "\ud83e\udd16 AI Security Agent\n\ud83e\udde0 <b>onemunanoyo/Qwen4-35B-A3B-AP-Abliterated-GGUF</b>\nTask: text-generation | \u2b07\ufe0f 818 | \u2764\ufe0f 2\n\ud83d\udd17 <a href='https://huggingface.co/onemunanoyo/Qwen4-35B-A3B-AP-Abliterated-GGUF'>Open on Hugging Face</a>"
+  },
+  {
+    "key": "hf:onemunanoyo/Qwen4-35B-A3B-Abliterated-GGUF",
+    "text": "\ud83e\udde0 Model / Weights\n\ud83e\udde0 <b>onemunanoyo/Qwen4-35B-A3B-Abliterated-GGUF</b>\nTask: text-generation | \u2b07\ufe0f 8498 | \u2764\ufe0f 0\n\ud83d\udd17 <a href='https://huggingface.co/onemunanoyo/Qwen4-35B-A3B-Abliterated-GGUF'>Open on Hugging Face</a>"
+  },
+  {
+    "key": "hf:onemunanoyo/Qwen4-35B-A3B-GSQ-RCO-Abliterated-GGUF",
+    "text": "\ud83e\udde0 Model / Weights\n\ud83e\udde0 <b>onemunanoyo/Qwen4-35B-A3B-GSQ-RCO-Abliterated-GGUF</b>\nTask: text-generation | \u2b07\ufe0f 1909 | \u2764\ufe0f 0\n\ud83d\udd17 <a href='https://huggingface.co/onemunanoyo/Qwen4-35B-A3B-GSQ-RCO-Abliterated-GGUF'>Open on Hugging Face</a>"
+  },
+  {
+    "key": "hf:SamtyBlunk/DeepSeek-V4.1-Flash-Abliterated",
+    "text": "\ud83e\udde0 Model / Weights\n\ud83e\udde0 <b>SamtyBlunk/DeepSeek-V4.1-Flash-Abliterated</b>\nTask: image-text-to-text | \u2b07\ufe0f 0 | \u2764\ufe0f 0\n\ud83d\udd17 <a href='https://huggingface.co/SamtyBlunk/DeepSeek-V4.1-Flash-Abliterated'>Open on Hugging Face</a>"
+  }
+]
