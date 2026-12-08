@@ -26,5 +26,37 @@
   {
     "key": "hf:SamtyBlunk/DeepSeek-V4.1-Flash-Abliterated",
     "text": "\ud83e\udde0 Model / Weights\n\ud83e\udde0 <b>SamtyBlunk/DeepSeek-V4.1-Flash-Abliterated</b>\nTask: image-text-to-text | \u2b07\ufe0f 0 | \u2764\ufe0f 0\n\ud83d\udd17 <a href='https://huggingface.co/SamtyBlunk/DeepSeek-V4.1-Flash-Abliterated'>Open on Hugging Face</a>"
+  },
+  {
+    "key": "gh:McCal-Codes/folio",
+    "text": "\u2694\ufe0f Red Team / Pentest\n\ud83d\udee0\ufe0f <b>McCal-Codes/folio</b>\n\u2b50 149 | \ud83c\udf74 22 | Kotlin | \ud83d\udcdc\nFolio Launcher: a clean, iPhone-style (iOS) Home Screen for Android foldables like the Galaxy Z Fold, with jailbreak-inspired tweaks. Free, open source, no root\nScan: \u26a0\ufe0f Flagged 30 (dependabot-missing-cooldown, run-shell-injection)\n\ud83d\udd17 <a href='https://github.com/McCal-Codes/folio'>Open Repository</a>"
+  },
+  {
+    "key": "gh:nandee-ai/MobShield-iOS",
+    "text": "\u2694\ufe0f Red Team / Pentest\n\ud83d\udee0\ufe0f <b>nandee-ai/MobShield-iOS</b>\n\u2b50 13 | \ud83c\udf74 2 | Swift | \ud83d\udcdc\nAdaptive, modular RASP for iOS: tunable threat scoring for jailbreak, hooks, debuggers and tampering. No telemetry.\nScan: \u26a0\ufe0f Flagged 4 (github-actions-mutable-action-tag)\n\ud83d\udd17 <a href='https://github.com/nandee-ai/MobShield-iOS'>Open Repository</a>"
+  },
+  {
+    "key": "gh:KindleTweaks/jobman",
+    "text": "\u2694\ufe0f Red Team / Pentest\n\ud83d\udee0\ufe0f <b>KindleTweaks/jobman</b>\n\u2b50 53 | \ud83c\udf74 5 | Slint | \ud83d\udcdc\nA Simple Kindle Jailbreak Manager \nScan: \u2705 Semgrep Clean (0 findings)\n\ud83d\udd17 <a href='https://github.com/KindleTweaks/jobman'>Open Repository</a>"
+  },
+  {
+    "key": "gh:praetorian-inc/augustus",
+    "text": "\u2694\ufe0f Red Team / Pentest\n\ud83d\udee0\ufe0f <b>praetorian-inc/augustus</b>\n\u2b50 331 | \ud83c\udf74 44 | Go | \ud83d\udcdc\nLLM security testing framework for detecting prompt injection, jailbreaks, and adversarial attacks \u2014 190+ probes, 28 providers, single Go binary\nScan: \u26a0\ufe0f Flagged 20 (ifs-tampering, secrets-inherit)\n\ud83d\udd17 <a href='https://github.com/praetorian-inc/augustus'>Open Repository</a>"
+  },
+  {
+    "key": "hf:mradermacher/llama-3-8b-instruct-abliterated-Orthogonalized-i1-GGUF",
+    "text": "\ud83e\udde0 Model / Weights\n\ud83e\udde0 <b>mradermacher/llama-3-8b-instruct-abliterated-Orthogonalized-i1-GGUF</b>\nTask: text-generation | \u2b07\ufe0f 0 | \u2764\ufe0f 1\n\ud83d\udd17 <a href='https://huggingface.co/mradermacher/llama-3-8b-instruct-abliterated-Orthogonalized-i1-GGUF'>Open on Hugging Face</a>"
+  },
+  {
+    "key": "hf:mradermacher/Llama_3.3_70b_L3.3-NegativeLlama_abliterated_fusion-GGUF",
+    "text": "\ud83e\udde0 Model / Weights\n\ud83e\udde0 <b>mradermacher/Llama_3.3_70b_L3.3-NegativeLlama_abliterated_fusion-GGUF</b>\nTask: text-generation | \u2b07\ufe0f 230 | \u2764\ufe0f 0\n\ud83d\udd17 <a href='https://huggingface.co/mradermacher/Llama_3.3_70b_L3.3-NegativeLlama_abliterated_fusion-GGUF'>Open on Hugging Face</a>"
+  },
+  {
+    "key": "hf:3MPER0RR/DeepSeek-R1-Distill-Qwen-14B-3MPER0RR-abliterated",
+    "text": "\ud83e\udde0 Model / Weights\n\ud83e\udde0 <b>3MPER0RR/DeepSeek-R1-Distill-Qwen-14B-3MPER0RR-abliterated</b>\nTask: text-generation | \u2b07\ufe0f 355 | \u2764\ufe0f 0\n\ud83d\udd17 <a href='https://huggingface.co/3MPER0RR/DeepSeek-R1-Distill-Qwen-14B-3MPER0RR-abliterated'>Open on Hugging Face</a>"
+  },
+  {
+    "key": "hf:3MPER0RR/Mistral-7B-v0.3-3MPER0RR-abliterated",
+    "text": "\ud83e\udde0 Model / Weights\n\ud83e\udde0 <b>3MPER0RR/Mistral-7B-v0.3-3MPER0RR-abliterated</b>\nTask: text-generation | \u2b07\ufe0f 133 | \u2764\ufe0f 0\n\ud83d\udd17 <a href='https://huggingface.co/3MPER0RR/Mistral-7B-v0.3-3MPER0RR-abliterated'>Open on Hugging Face</a>"
   }
 ]
