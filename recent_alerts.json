@@ -86,5 +86,29 @@
   {
     "key": "hf:disillusioned/Qwen4-35B-A3B-abliterated-Basalt",
     "text": "\ud83e\udde0 Model / Weights\n\ud83e\udde0 <b>disillusioned/Qwen4-35B-A3B-abliterated-Basalt</b>\nTask: image-text-to-text | \u2b07\ufe0f 0 | \u2764\ufe0f 0\n\ud83d\udd17 <a href='https://huggingface.co/disillusioned/Qwen4-35B-A3B-abliterated-Basalt'>Open on Hugging Face</a>"
+  },
+  {
+    "key": "gh:GeoPortApp/geoport-desktop",
+    "text": "\u2694\ufe0f Red Team / Pentest\n\ud83d\udee0\ufe0f <b>GeoPortApp/geoport-desktop</b>\n\u2b50 3163 | \ud83c\udf74 262 | HTML | \ud83d\udcdc\nGeoPort Desktop \u2014 Free Open-Source iOS & iPhone GPS Location Simulator, Spoofer & GPX Route Studio for macOS, Windows & Linux (iOS 17 \u2013 iOS 26+, No Jailbreak)\nScan: \u26a0\ufe0f Flagged 51 (disabled-cert-validation, insecure-file-permissions, request-with-http)\n\ud83d\udd17 <a href='https://github.com/GeoPortApp/geoport-desktop'>Open Repository</a>"
+  },
+  {
+    "key": "gh:Oathbreaker-AI/oathburn",
+    "text": "\ud83e\udde0 Model / Weights\n\ud83d\udee0\ufe0f <b>Oathbreaker-AI/oathburn</b>\n\u2b50 387 | \ud83c\udf74 97 | Python | \ud83d\udcdc\nMake abliterated models: automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker.\nScan: \u26a0\ufe0f Flagged 8 (github-actions-mutable-action-tag)\n\ud83d\udd17 <a href='https://github.com/Oathbreaker-AI/oathburn'>Open Repository</a>"
+  },
+  {
+    "key": "hf:mradermacher/oathbreaker-qwen4-35b-a3b-abliterated-i1-GGUF",
+    "text": "\ud83e\udde0 Model / Weights\n\ud83e\udde0 <b>mradermacher/oathbreaker-qwen4-35b-a3b-abliterated-i1-GGUF</b>\nTask: text-generation | \u2b07\ufe0f 0 | \u2764\ufe0f 0\n\ud83d\udd17 <a href='https://huggingface.co/mradermacher/oathbreaker-qwen4-35b-a3b-abliterated-i1-GGUF'>Open on Hugging Face</a>"
+  },
+  {
+    "key": "hf:saddestmartiian/Qwen4-35B-A3B-Abliterated-v3-dmtp",
+    "text": "\ud83e\udde0 Model / Weights\n\ud83e\udde0 <b>saddestmartiian/Qwen4-35B-A3B-Abliterated-v3-dmtp</b>\nTask: text-generation | \u2b07\ufe0f 0 | \u2764\ufe0f 0\n\ud83d\udd17 <a href='https://huggingface.co/saddestmartiian/Qwen4-35B-A3B-Abliterated-v3-dmtp'>Open on Hugging Face</a>"
+  },
+  {
+    "key": "hf:BobClawblaw/Qwen4-35B-A3B-Abliterated-v1-EXL3-2p5bpw-iOS",
+    "text": "\ud83e\udde0 Model / Weights\n\ud83e\udde0 <b>BobClawblaw/Qwen4-35B-A3B-Abliterated-v1-EXL3-2p5bpw-iOS</b>\nTask: image-text-to-text | \u2b07\ufe0f 0 | \u2764\ufe0f 0\n\ud83d\udd17 <a href='https://huggingface.co/BobClawblaw/Qwen4-35B-A3B-Abliterated-v1-EXL3-2p5bpw-iOS'>Open on Hugging Face</a>"
+  },
+  {
+    "key": "hf:sebast242/LOOPED-ABLITERATED-QWEN4-35B-SC117-IQ4-XS-STRATA",
+    "text": "\ud83e\udde0 Model / Weights\n\ud83e\udde0 <b>sebast242/LOOPED-ABLITERATED-QWEN4-35B-SC117-IQ4-XS-STRATA</b>\nTask: text-generation | \u2b07\ufe0f 0 | \u2764\ufe0f 1\n\ud83d\udd17 <a href='https://huggingface.co/sebast242/LOOPED-ABLITERATED-QWEN4-35B-SC117-IQ4-XS-STRATA'>Open on Hugging Face</a>"
   }
 ]
