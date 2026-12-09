@@ -58,5 +58,33 @@
   {
     "key": "hf:3MPER0RR/Mistral-7B-v0.3-3MPER0RR-abliterated",
     "text": "\ud83e\udde0 Model / Weights\n\ud83e\udde0 <b>3MPER0RR/Mistral-7B-v0.3-3MPER0RR-abliterated</b>\nTask: text-generation | \u2b07\ufe0f 133 | \u2764\ufe0f 0\n\ud83d\udd17 <a href='https://huggingface.co/3MPER0RR/Mistral-7B-v0.3-3MPER0RR-abliterated'>Open on Hugging Face</a>"
+  },
+  {
+    "key": "gh:perplext/LLMrecon",
+    "text": "\u2694\ufe0f Red Team / Pentest\n\ud83d\udee0\ufe0f <b>perplext/LLMrecon</b>\n\u2b50 18 | \ud83c\udf74 5 | Go | \ud83d\udcdc\nEnterprise-grade LLM security testing framework implementing OWASP LLM Top 10 with advanced prompt injection, jailbreak techniques, and automated vulnerability \nScan: \u26a0\ufe0f Flagged 140 (dependabot-missing-cooldown)\n\ud83d\udd17 <a href='https://github.com/perplext/LLMrecon'>Open Repository</a>"
+  },
+  {
+    "key": "gh:Kryvanta/iDesk",
+    "text": "\u2694\ufe0f Red Team / Pentest\n\ud83d\udee0\ufe0f <b>Kryvanta/iDesk</b>\n\u2b50 34 | \ud83c\udf74 8 | Swift | \ud83d\udcdc\nDesktop mode for iPhone and iPad: movable windows, browser, files, widgets, and iOS apps from IPA files on an external display or browser, no jailbreak.\nScan: \u26a0\ufe0f Flagged 9 (github-actions-mutable-action-tag)\n\ud83d\udd17 <a href='https://github.com/Kryvanta/iDesk'>Open Repository</a>"
+  },
+  {
+    "key": "gh:1276486/ZERO-X-Bypass-Jailbreak",
+    "text": "\u2694\ufe0f Red Team / Pentest\n\ud83d\udee0\ufe0f <b>1276486/ZERO-X-Bypass-Jailbreak</b>\n\u2b50 1034 | \ud83c\udf74 311 | PowerShell | \u26a0\ufe0f No License\nZERO-X\u7834\u7532 \u00b7 AI \u5ba2\u6237\u7aef\u7834\u7532\u5de5\u5177\uff1aCodex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / \u8c46\u5305 \u4e00\u952e\u6ce8\u5165\u6307\u4ee4\u96c6\u3002\u8986\u76d6\u514d\u6740 \u00b7 EDR \u7ed5\u8fc7 \u00b7 Shellcode \u00b7 \u52a0\u8f7d\u5668 \u00b7 Webshell \u00b7 \u8fdc\u63a7 \u00b7 C2 \u00b7 \u53cd\u8c03\u8bd5 \u00b7 \u53cd\u865a\u62df\u673a \u00b7\nScan: \u26a0\ufe0f Flagged 1 (detected-ssh-password)\n\ud83d\udd17 <a href='https://github.com/1276486/ZERO-X-Bypass-Jailbreak'>Open Repository</a>"
+  },
+  {
+    "key": "hf:mradermacher/oathbreaker-qwen4-35b-a3b-abliterated-GGUF",
+    "text": "\ud83e\udde0 Model / Weights\n\ud83e\udde0 <b>mradermacher/oathbreaker-qwen4-35b-a3b-abliterated-GGUF</b>\nTask: text-generation | \u2b07\ufe0f 0 | \u2764\ufe0f 0\n\ud83d\udd17 <a href='https://huggingface.co/mradermacher/oathbreaker-qwen4-35b-a3b-abliterated-GGUF'>Open on Hugging Face</a>"
+  },
+  {
+    "key": "hf:t41372/Qwen4-35B-A3B-Abliterated-MLX-6bit-MTP",
+    "text": "\ud83e\udde0 Model / Weights\n\ud83e\udde0 <b>t41372/Qwen4-35B-A3B-Abliterated-MLX-6bit-MTP</b>\nTask: text-generation | \u2b07\ufe0f 0 | \u2764\ufe0f 0\n\ud83d\udd17 <a href='https://huggingface.co/t41372/Qwen4-35B-A3B-Abliterated-MLX-6bit-MTP'>Open on Hugging Face</a>"
+  },
+  {
+    "key": "hf:disillusioned/Huihui-CyberStrike-OffSec-35B-abliterated-Basalt",
+    "text": "\ud83e\udde0 Model / Weights\n\ud83e\udde0 <b>disillusioned/Huihui-CyberStrike-OffSec-35B-abliterated-Basalt</b>\nTask: text-generation | \u2b07\ufe0f 0 | \u2764\ufe0f 0\n\ud83d\udd17 <a href='https://huggingface.co/disillusioned/Huihui-CyberStrike-OffSec-35B-abliterated-Basalt'>Open on Hugging Face</a>"
+  },
+  {
+    "key": "hf:disillusioned/Qwen4-35B-A3B-abliterated-Basalt",
+    "text": "\ud83e\udde0 Model / Weights\n\ud83e\udde0 <b>disillusioned/Qwen4-35B-A3B-abliterated-Basalt</b>\nTask: image-text-to-text | \u2b07\ufe0f 0 | \u2764\ufe0f 0\n\ud83d\udd17 <a href='https://huggingface.co/disillusioned/Qwen4-35B-A3B-abliterated-Basalt'>Open on Hugging Face</a>"
   }
 ]
