@@ -1,37 +1,35 @@
-import os
 import json
+import os
+import random
 import shutil
 import subprocess
 import tempfile
-import requests
+import time
 from datetime import datetime, timedelta, timezone
 
+import requests
+
 TELEGRAM_TOKEN = os.environ["TELEGRAM_TOKEN"]
-TELEGRAM_CHAT_ID = str(os.environ["TELEGRAM_CHAT_ID"])
+TELEGRAM_CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
 
 SEEN_FILE = "seen.json"
 RECENT_FILE = "recent_alerts.json"
 
-GITHUB_DISCOVERY_QUERIES = [
-    "topic:offensive-security OR topic:red-teaming OR topic:pentesting OR topic:adversary-emulation",
-    "topic:blue-teaming OR topic:threat-hunting OR topic:malware-analysis OR topic:reverse-engineering",
-    "topic:ai-security OR topic:llm-security OR security-agent OR pentest-ai",
-    "abliterated OR uncensored-llm OR unfiltered-ai OR jailbreak",
+SPAM_WORDS = {
+    "aimbot", "wallhack", "esp", "triggerbot", "roblox", "fortnite",
+    "valorant", "cs2", "apex", "spoofer", "hwid", "injector",
+    "executor", "synapse", "krnl", "cracked", "keygen", "free-nitro",
+    "stealer", "grabber", "rat-builder", "crypter"
+}
+
+GH_QUERIES = [
+    ("Red Team / Pentest", "pentest OR exploit OR red-team OR c2"),
+    ("Recon & OSINT", "recon OR osint OR subdomain OR vulnerability-scanner"),
+    ("Blue Team / Detection", "sigma OR yara OR blue-team OR incident-response OR threat-hunting"),
+    ("AI Security", "llm-security OR prompt-injection OR ai-security OR red-teaming-llm"),
 ]
 
-HF_DISCOVERY_QUERIES = [
-    "abliterated",
-    "heretic",
-    "uncensored",
-    "cybersecurity",
-    "pentest",
-]
-
-SPAM_KEYWORDS = [
-    "aimbot", "wallhack", "no recoil", "esp", "pubg", "valorant", "fortnite",
-    "free fire", "robux", "keygen", "activator", "crack", "serial key",
-    "carbon black", "crowdstrike", "sentinelone", "mod apk", "cheat",
-]
+HF_TAGS = ["cybersecurity", "security", "code", "pentest"]
 
 
 def load_json(path, default):
@@ -49,160 +47,181 @@ def save_json(path, data):
         json.dump(data, f, indent=2)
 
 
-def classify_category(text):
-    t = text.lower()
-    if any(k in t for k in ["blue-team", "defense", "detection", "hunting", "siem", "forensic"]):
-        return "🛡️ Blue Team / Defense"
-    if any(k in t for k in ["agent", "autonomous", "swarm", "llm-security", "ai-security"]):
-        return "🤖 AI Security Agent"
-    if any(k in t for k in ["abliterated", "heretic", "uncensored", "gguf", "weights"]):
-        return "🧠 Model / Weights"
-    return "⚔️ Red Team / Pentest"
+def _retry_delay(resp, attempt, base=2.0):
+    if resp is not None:
+        ra = resp.headers.get("Retry-After")
+        if ra:
+            try:
+                return max(float(ra), 0.5) + random.uniform(0.1, 0.5)
+            except ValueError:
+                pass
+    return min((base * (2 ** attempt)) + random.uniform(0.1, 0.8), 30.0)
 
 
-def is_likely_spam(repo):
-    name = (repo.get("full_name") or "").lower()
-    desc = (repo.get("description") or "").lower()
-    lang = repo.get("language")
-    size_kb = repo.get("size", 0)
-    if not lang or size_kb < 25:
-        return True
-    combined = f"{name} {desc}"
-    return any(bad in combined for bad in SPAM_KEYWORDS)
+def req_with_retry(method, url, max_retries=4, **kwargs):
+    kwargs.setdefault("timeout", 20)
+    for attempt in range(max_retries + 1):
+        try:
+            r = requests.request(method, url, **kwargs)
+            if r.status_code == 429 or r.status_code >= 500:
+                if attempt == max_retries:
+                    return r
+                time.sleep(_retry_delay(r, attempt))
+                continue
+            return r
+        except requests.RequestException:
+            if attempt == max_retries:
+                raise
+            time.sleep(min((2.0 * (2 ** attempt)) + random.uniform(0.1, 0.8), 30.0))
+    return None
 
 
-def semgrep_scan_repo(clone_url):
-    tmp_dir = tempfile.mkdtemp(prefix="cybs_scan_")
+def is_clean(text):
+    lower = (text or "").lower()
+    return not any(w in lower for w in SPAM_WORDS)
+
+
+def run_semgrep_scan(clone_url):
+    tmpdir = tempfile.mkdtemp(prefix="radar_scan_")
     try:
-        clone = subprocess.run(
-            ["git", "clone", "--depth", "1", clone_url, tmp_dir],
-            capture_output=True, text=True, timeout=45,
+        subprocess.run(
+            ["git", "clone", "--depth", "1", clone_url, tmpdir],
+            check=True,
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+            timeout=45,
         )
-        if clone.returncode != 0:
-            return "⚠️ Clone skipped"
-
-        scan = subprocess.run(
-            ["semgrep", "scan", "--config", "auto", "--json", "--quiet", tmp_dir],
-            capture_output=True, text=True, timeout=90,
+        res = subprocess.run(
+            ["semgrep", "--config", "auto", "--json", "--quiet", tmpdir],
+            capture_output=True,
+            text=True,
+            timeout=90,
         )
-        data = json.loads(scan.stdout or "{}")
-        findings = data.get("results", [])
-        if not findings:
-            return "✅ Semgrep Clean (0 findings)"
-        rules = sorted({f.get("check_id", "").split(".")[-1] for f in findings[:3]})
-        return f"⚠️ Flagged {len(findings)} ({', '.join(rules)})"
+        data = json.loads(res.stdout or "{}")
+        results = data.get("results", [])
+        if not results:
+            return "✅ Semgrep: 0 issues flagged"
+        high = sum(1 for x in results if x.get("extra", {}).get("severity") == "ERROR")
+        warn = sum(1 for x in results if x.get("extra", {}).get("severity") == "WARNING")
+        return f"⚠️ Semgrep: {len(results)} findings (High: {high}, Warn: {warn})"
     except Exception:
-        return "⚠️ Semgrep skipped"
+        return "ℹ️ Semgrep: scan skipped/timed out"
     finally:
-        shutil.rmtree(tmp_dir, ignore_errors=True)
+        shutil.rmtree(tmpdir, ignore_errors=True)
 
 
-def send_alert_card(text, item_key):
+def send_telegram_card(text, item_key):
     url = f"https://api.telegram.org/bot{TELEGRAM_TOKEN}/sendMessage"
-    reply_markup = {
-        "inline_keyboard": [[
-            {"text": "⭐ Save", "callback_data": f"save|{item_key}"},
-            {"text": "🤖 Explain", "callback_data": f"explain|{item_key}"},
-            {"text": "🔍 Similar", "callback_data": f"similar|{item_key}"},
-        ]]
-    }
     payload = {
         "chat_id": TELEGRAM_CHAT_ID,
         "text": text,
         "parse_mode": "HTML",
         "disable_web_page_preview": True,
-        "reply_markup": reply_markup,
+        "reply_markup": {
+            "inline_keyboard": [[
+                {"text": "⭐ Save", "callback_data": f"save|{item_key[:55]}"},
+                {"text": "🧠 Explain", "callback_data": f"explain|{item_key[:55]}"},
+                {"text": "🔎 Similar", "callback_data": f"similar|{item_key[:55]}"},
+            ]]
+        },
     }
-    r = requests.post(url, json=payload, timeout=20)
-    if r.status_code != 200:
-        payload.pop("parse_mode", None)
-        requests.post(url, json=payload, timeout=20)
+    req_with_retry("POST", url, json=payload)
 
 
-def scan_github(seen):
-    results = []
-    headers = {"Accept": "application/vnd.github+json"}
+def discover_github(seen, recent):
     since = (datetime.now(timezone.utc) - timedelta(days=7)).strftime("%Y-%m-%d")
+    headers = {"Accept": "application/vnd.github+json"}
+    sent = 0
 
-    for query in GITHUB_DISCOVERY_QUERIES:
-        q = f"({query}) pushed:>={since} stars:>=10 forks:>=2 archived:false"
-        r = requests.get(
+    for category, q in GH_QUERIES:
+        if sent >= 4:
+            break
+        r = req_with_retry(
+            "GET",
             "https://api.github.com/search/repositories",
             headers=headers,
-            params={"q": q, "sort": "updated", "order": "desc", "per_page": 6},
-            timeout=15,
+            params={
+                "q": f"({q}) pushed:>={since} stars:>=10 fork:false",
+                "sort": "updated",
+                "order": "desc",
+                "per_page": 6,
+            },
         )
-        if r.status_code != 200:
+        if r is None or r.status_code != 200:
             continue
 
         for repo in r.json().get("items", []):
-            full_name = repo["full_name"]
-            item_key = f"gh:{full_name}"
-            if item_key in seen:
+            if sent >= 4:
+                break
+            key = f"gh:{repo['full_name']}"
+            if key in seen:
                 continue
-            if is_likely_spam(repo):
-                seen.add(item_key)
+            blob = f"{repo['full_name']} {repo.get('description') or ''} {' '.join(repo.get('topics') or [])}"
+            if not is_clean(blob):
                 continue
 
-            seen.add(item_key)
-            desc = (repo.get("description") or "No description.")[:160]
-            cat = classify_category(f"{full_name} {desc}")
-            safety = semgrep_scan_repo(repo["clone_url"])
-            has_license = "📜" if repo.get("license") else "⚠️ No License"
-
+            semgrep_note = run_semgrep_scan(repo["clone_url"])
+            desc = (repo.get("description") or "No description.")[:180]
             msg = (
-                f"{cat}\n"
-                f"🛠️ <b>{full_name}</b>\n"
-                f"⭐ {repo['stargazers_count']} | 🍴 {repo['forks_count']} | {repo.get('language')} | {has_license}\n"
+                f"🛡️ <b>[{category}]</b>\n"
+                f"<b>{repo['full_name']}</b> (⭐ {repo['stargazers_count']})\n"
                 f"{desc}\n"
-                f"Scan: {safety}\n"
-                f"🔗 <a href='{repo['html_url']}'>Open Repository</a>"
+                f"{semgrep_note}\n"
+                f"🔗 {repo['html_url']}"
             )
-            results.append((item_key, msg))
-    return results
+            send_telegram_card(msg, key)
+            seen.append(key)
+            recent.append({"key": key, "category": category, "url": repo["html_url"]})
+            sent += 1
+            time.sleep(1.2)
 
 
-def scan_huggingface(seen):
-    results = []
-    for term in HF_DISCOVERY_QUERIES:
-        r = requests.get(
+def discover_huggingface(seen, recent):
+    sent = 0
+    for tag in HF_TAGS:
+        if sent >= 2:
+            break
+        r = req_with_retry(
+            "GET",
             "https://huggingface.co/api/models",
-            params={"search": term, "sort": "lastModified", "direction": -1, "limit": 6},
-            timeout=15,
+            params={"search": tag, "sort": "lastModified", "direction": -1, "limit": 6},
         )
-        if r.status_code != 200:
+        if r is None or r.status_code != 200:
             continue
 
-        for model in r.json():
-            model_id = model.get("id")
-            item_key = f"hf:{model_id}"
-            if not model_id or item_key in seen:
+        for m in r.json():
+            if sent >= 2:
+                break
+            mid = m.get("id", "")
+            key = f"hf:{mid}"
+            if not mid or key in seen or m.get("downloads", 0) < 20:
+                continue
+            if not is_clean(mid):
                 continue
 
-            seen.add(item_key)
-            tags = " ".join(model.get("tags", [])[:6])
-            cat = classify_category(f"{model_id} {tags}")
+            url = f"https://huggingface.co/{mid}"
             msg = (
-                f"{cat}\n"
-                f"🧠 <b>{model_id}</b>\n"
-                f"Task: {model.get('pipeline_tag') or 'text-generation'} | ⬇️ {model.get('downloads', 0)} | ❤️ {model.get('likes', 0)}\n"
-                f"🔗 <a href='https://huggingface.co/{model_id}'>Open on Hugging Face</a>"
+                f"🧠 <b>[AI / Model Radar]</b>\n"
+                f"<b>{mid}</b> (⬇️ {m.get('downloads', 0)})\n"
+                f"Tag match: <code>{tag}</code>\n"
+                f"🔗 {url}"
             )
-            results.append((item_key, msg))
-    return results
+            send_telegram_card(msg, key)
+            seen.append(key)
+            recent.append({"key": key, "category": "AI Model", "url": url})
+            sent += 1
+            time.sleep(1.2)
 
 
 def main():
-    seen = set(load_json(SEEN_FILE, []))
+    seen = load_json(SEEN_FILE, [])
     recent = load_json(RECENT_FILE, [])
 
-    discoveries = scan_github(seen)[:4] + scan_huggingface(seen)[:4]
-    for item_key, msg in discoveries:
-        send_alert_card(msg, item_key)
-        recent.append({"key": item_key, "text": msg})
+    discover_github(seen, recent)
+    discover_huggingface(seen, recent)
 
-    save_json(SEEN_FILE, sorted(list(seen)))
-    save_json(RECENT_FILE, recent[-30:])
+    save_json(SEEN_FILE, seen[-2000:])
+    save_json(RECENT_FILE, recent[-100:])
 
 
 if __name__ == "__main__":
