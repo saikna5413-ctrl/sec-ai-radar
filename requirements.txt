@@ -1,2 +1,2 @@
-python-telegram-bot==22.8
+python-telegram-bot[rate-limiter]==22.8
 requests
