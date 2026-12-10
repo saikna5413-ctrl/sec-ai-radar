@@ -110,5 +110,35 @@
   {
     "key": "hf:sebast242/LOOPED-ABLITERATED-QWEN4-35B-SC117-IQ4-XS-STRATA",
     "text": "\ud83e\udde0 Model / Weights\n\ud83e\udde0 <b>sebast242/LOOPED-ABLITERATED-QWEN4-35B-SC117-IQ4-XS-STRATA</b>\nTask: text-generation | \u2b07\ufe0f 0 | \u2764\ufe0f 1\n\ud83d\udd17 <a href='https://huggingface.co/sebast242/LOOPED-ABLITERATED-QWEN4-35B-SC117-IQ4-XS-STRATA'>Open on Hugging Face</a>"
+  },
+  {
+    "key": "gh:MocLG/Time-My-Galaxy",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/MocLG/Time-My-Galaxy"
+  },
+  {
+    "key": "gh:nomi-sec/PoC-in-GitHub",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/nomi-sec/PoC-in-GitHub"
+  },
+  {
+    "key": "gh:vladimirrott/apts-conformance",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/vladimirrott/apts-conformance"
+  },
+  {
+    "key": "gh:BaaRai/ARTEX",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/BaaRai/ARTEX"
+  },
+  {
+    "key": "hf:88AgentS/ai-security-demo-clean",
+    "category": "AI Model",
+    "url": "https://huggingface.co/88AgentS/ai-security-demo-clean"
+  },
+  {
+    "key": "hf:Marshall136/ISOM5160-Monzo-Security-Intent",
+    "category": "AI Model",
+    "url": "https://huggingface.co/Marshall136/ISOM5160-Monzo-Security-Intent"
   }
 ]

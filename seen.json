@@ -635,5 +635,11 @@
   "rel:tag:github.com,2008:Repository/612354784/v1.1.1",
   "rel:tag:github.com,2008:Repository/639097338/v0.18.0",
   "rel:tag:github.com,2008:Repository/674367771/v9.11.0-rc5",
-  "rel:tag:github.com,2008:Repository/77276660/r2026-07-01"
+  "rel:tag:github.com,2008:Repository/77276660/r2026-07-01",
+  "gh:MocLG/Time-My-Galaxy",
+  "gh:nomi-sec/PoC-in-GitHub",
+  "gh:vladimirrott/apts-conformance",
+  "gh:BaaRai/ARTEX",
+  "hf:88AgentS/ai-security-demo-clean",
+  "hf:Marshall136/ISOM5160-Monzo-Security-Intent"
 ]
