@@ -647,5 +647,11 @@
   "gh:nukeratframework/nukerat",
   "gh:xorpix/Root-My-Galaxy-Ultra",
   "hf:mradermacher/Fireball-Meta-Llama-3.2-8B-Instruct-agent-003-128k-code-DPO-GGUF",
-  "hf:mradermacher/MM-Coder-7B-GGUF"
+  "hf:mradermacher/MM-Coder-7B-GGUF",
+  "gh:Trusted-AI/adversarial-robustness-toolbox",
+  "gh:Armur-Ai/Pentest-Swarm-AI",
+  "gh:lucianosrp/open-source-aviation",
+  "gh:taranis-ai/taranis-ai",
+  "hf:galahad-mamad/GambronAI-Persian-Cybersecurity-r1-GGUF",
+  "hf:AR-Security/hotsauce-hs1"
 ]

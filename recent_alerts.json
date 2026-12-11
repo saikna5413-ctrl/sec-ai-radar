@@ -170,5 +170,35 @@
     "key": "hf:mradermacher/MM-Coder-7B-GGUF",
     "category": "AI Model",
     "url": "https://huggingface.co/mradermacher/MM-Coder-7B-GGUF"
+  },
+  {
+    "key": "gh:Trusted-AI/adversarial-robustness-toolbox",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/Trusted-AI/adversarial-robustness-toolbox"
+  },
+  {
+    "key": "gh:Armur-Ai/Pentest-Swarm-AI",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI"
+  },
+  {
+    "key": "gh:lucianosrp/open-source-aviation",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/lucianosrp/open-source-aviation"
+  },
+  {
+    "key": "gh:taranis-ai/taranis-ai",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/taranis-ai/taranis-ai"
+  },
+  {
+    "key": "hf:galahad-mamad/GambronAI-Persian-Cybersecurity-r1-GGUF",
+    "category": "AI Model",
+    "url": "https://huggingface.co/galahad-mamad/GambronAI-Persian-Cybersecurity-r1-GGUF"
+  },
+  {
+    "key": "hf:AR-Security/hotsauce-hs1",
+    "category": "AI Model",
+    "url": "https://huggingface.co/AR-Security/hotsauce-hs1"
   }
 ]
