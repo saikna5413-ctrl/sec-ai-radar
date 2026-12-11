@@ -140,5 +140,35 @@
     "key": "hf:Marshall136/ISOM5160-Monzo-Security-Intent",
     "category": "AI Model",
     "url": "https://huggingface.co/Marshall136/ISOM5160-Monzo-Security-Intent"
+  },
+  {
+    "key": "gh:0xMarcio/pocindex",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/0xMarcio/pocindex"
+  },
+  {
+    "key": "gh:MatthewPDingle/GTOpen",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/MatthewPDingle/GTOpen"
+  },
+  {
+    "key": "gh:nukeratframework/nukerat",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/nukeratframework/nukerat"
+  },
+  {
+    "key": "gh:xorpix/Root-My-Galaxy-Ultra",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/xorpix/Root-My-Galaxy-Ultra"
+  },
+  {
+    "key": "hf:mradermacher/Fireball-Meta-Llama-3.2-8B-Instruct-agent-003-128k-code-DPO-GGUF",
+    "category": "AI Model",
+    "url": "https://huggingface.co/mradermacher/Fireball-Meta-Llama-3.2-8B-Instruct-agent-003-128k-code-DPO-GGUF"
+  },
+  {
+    "key": "hf:mradermacher/MM-Coder-7B-GGUF",
+    "category": "AI Model",
+    "url": "https://huggingface.co/mradermacher/MM-Coder-7B-GGUF"
   }
 ]
