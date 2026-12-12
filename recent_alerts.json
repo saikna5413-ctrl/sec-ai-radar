@@ -200,5 +200,35 @@
     "key": "hf:AR-Security/hotsauce-hs1",
     "category": "AI Model",
     "url": "https://huggingface.co/AR-Security/hotsauce-hs1"
+  },
+  {
+    "key": "gh:grisuno/LazyOwn",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/grisuno/LazyOwn"
+  },
+  {
+    "key": "gh:1276486/ZERO-X-PoJia-Evasion-Shellcode",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/1276486/ZERO-X-PoJia-Evasion-Shellcode"
+  },
+  {
+    "key": "gh:romainmarcoux/malicious-outgoing-ip",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/romainmarcoux/malicious-outgoing-ip"
+  },
+  {
+    "key": "gh:is-a-dev/register",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/is-a-dev/register"
+  },
+  {
+    "key": "hf:RachelYANG/security-log-summarisation-week7",
+    "category": "AI Model",
+    "url": "https://huggingface.co/RachelYANG/security-log-summarisation-week7"
+  },
+  {
+    "key": "hf:cczhaocc/voice-security-agent-minilm-final",
+    "category": "AI Model",
+    "url": "https://huggingface.co/cczhaocc/voice-security-agent-minilm-final"
   }
 ]

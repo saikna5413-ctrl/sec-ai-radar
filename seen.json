@@ -653,5 +653,11 @@
   "gh:lucianosrp/open-source-aviation",
   "gh:taranis-ai/taranis-ai",
   "hf:galahad-mamad/GambronAI-Persian-Cybersecurity-r1-GGUF",
-  "hf:AR-Security/hotsauce-hs1"
+  "hf:AR-Security/hotsauce-hs1",
+  "gh:grisuno/LazyOwn",
+  "gh:1276486/ZERO-X-PoJia-Evasion-Shellcode",
+  "gh:romainmarcoux/malicious-outgoing-ip",
+  "gh:is-a-dev/register",
+  "hf:RachelYANG/security-log-summarisation-week7",
+  "hf:cczhaocc/voice-security-agent-minilm-final"
 ]
