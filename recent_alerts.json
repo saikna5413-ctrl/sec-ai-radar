@@ -260,5 +260,35 @@
     "key": "hf:anak10thn/unsensor-qwen3.5-4b-coder-v3.1",
     "category": "AI Model",
     "url": "https://huggingface.co/anak10thn/unsensor-qwen3.5-4b-coder-v3.1"
+  },
+  {
+    "key": "gh:K4N3CO/Lab-RATS",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/K4N3CO/Lab-RATS"
+  },
+  {
+    "key": "gh:fankh/vulnerability-poc",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/fankh/vulnerability-poc"
+  },
+  {
+    "key": "gh:kolezka/tg-viewer",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/kolezka/tg-viewer"
+  },
+  {
+    "key": "gh:erkamyaman/safe-anything",
+    "category": "AI Security",
+    "url": "https://github.com/erkamyaman/safe-anything"
+  },
+  {
+    "key": "hf:AarthShah/CyberQwen-14B-Security",
+    "category": "AI Model",
+    "url": "https://huggingface.co/AarthShah/CyberQwen-14B-Security"
+  },
+  {
+    "key": "hf:cczhaocc/voice-security-agent-minilm-midterm",
+    "category": "AI Model",
+    "url": "https://huggingface.co/cczhaocc/voice-security-agent-minilm-midterm"
   }
 ]

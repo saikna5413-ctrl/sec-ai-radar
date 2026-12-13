@@ -665,5 +665,11 @@
   "gh:yogsec/Hacking-Tools",
   "gh:ClementG91/winsight",
   "hf:philipjohnbasile/wisp-coder-110m",
-  "hf:anak10thn/unsensor-qwen3.5-4b-coder-v3.1"
+  "hf:anak10thn/unsensor-qwen3.5-4b-coder-v3.1",
+  "gh:K4N3CO/Lab-RATS",
+  "gh:fankh/vulnerability-poc",
+  "gh:kolezka/tg-viewer",
+  "gh:erkamyaman/safe-anything",
+  "hf:AarthShah/CyberQwen-14B-Security",
+  "hf:cczhaocc/voice-security-agent-minilm-midterm"
 ]
