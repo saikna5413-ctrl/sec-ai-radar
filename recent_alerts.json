@@ -230,5 +230,35 @@
     "key": "hf:cczhaocc/voice-security-agent-minilm-final",
     "category": "AI Model",
     "url": "https://huggingface.co/cczhaocc/voice-security-agent-minilm-final"
+  },
+  {
+    "key": "gh:chu0119/Pojun",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/chu0119/Pojun"
+  },
+  {
+    "key": "gh:spmedia/Crypto-Scam-and-Crypto-Phishing-Threat-Intel-Feed",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/spmedia/Crypto-Scam-and-Crypto-Phishing-Threat-Intel-Feed"
+  },
+  {
+    "key": "gh:yogsec/Hacking-Tools",
+    "category": "Blue Team / Detection",
+    "url": "https://github.com/yogsec/Hacking-Tools"
+  },
+  {
+    "key": "gh:ClementG91/winsight",
+    "category": "Blue Team / Detection",
+    "url": "https://github.com/ClementG91/winsight"
+  },
+  {
+    "key": "hf:philipjohnbasile/wisp-coder-110m",
+    "category": "AI Model",
+    "url": "https://huggingface.co/philipjohnbasile/wisp-coder-110m"
+  },
+  {
+    "key": "hf:anak10thn/unsensor-qwen3.5-4b-coder-v3.1",
+    "category": "AI Model",
+    "url": "https://huggingface.co/anak10thn/unsensor-qwen3.5-4b-coder-v3.1"
   }
 ]
