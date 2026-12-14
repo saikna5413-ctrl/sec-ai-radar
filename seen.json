@@ -671,5 +671,11 @@
   "gh:kolezka/tg-viewer",
   "gh:erkamyaman/safe-anything",
   "hf:AarthShah/CyberQwen-14B-Security",
-  "hf:cczhaocc/voice-security-agent-minilm-midterm"
+  "hf:cczhaocc/voice-security-agent-minilm-midterm",
+  "gh:ycdxsb/PocOrExp_in_Github",
+  "gh:ai-boost/awesome-prompts",
+  "gh:mvanhorn/last30days-skill",
+  "gh:NVIDIA/SkillSpector",
+  "hf:HikariDawn/CodecOPSD-H3-Ref2VA",
+  "hf:Duong27/qwen-pentest-ft-gguf"
 ]

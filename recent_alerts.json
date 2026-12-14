@@ -290,5 +290,35 @@
     "key": "hf:cczhaocc/voice-security-agent-minilm-midterm",
     "category": "AI Model",
     "url": "https://huggingface.co/cczhaocc/voice-security-agent-minilm-midterm"
+  },
+  {
+    "key": "gh:ycdxsb/PocOrExp_in_Github",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/ycdxsb/PocOrExp_in_Github"
+  },
+  {
+    "key": "gh:ai-boost/awesome-prompts",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/ai-boost/awesome-prompts"
+  },
+  {
+    "key": "gh:mvanhorn/last30days-skill",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/mvanhorn/last30days-skill"
+  },
+  {
+    "key": "gh:NVIDIA/SkillSpector",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/NVIDIA/SkillSpector"
+  },
+  {
+    "key": "hf:HikariDawn/CodecOPSD-H3-Ref2VA",
+    "category": "AI Model",
+    "url": "https://huggingface.co/HikariDawn/CodecOPSD-H3-Ref2VA"
+  },
+  {
+    "key": "hf:Duong27/qwen-pentest-ft-gguf",
+    "category": "AI Model",
+    "url": "https://huggingface.co/Duong27/qwen-pentest-ft-gguf"
   }
 ]
