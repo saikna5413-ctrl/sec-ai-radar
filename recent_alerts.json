@@ -320,5 +320,30 @@
     "key": "hf:Duong27/qwen-pentest-ft-gguf",
     "category": "AI Model",
     "url": "https://huggingface.co/Duong27/qwen-pentest-ft-gguf"
+  },
+  {
+    "key": "gh:votal-ai-hq/ai-red-teaming",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/votal-ai-hq/ai-red-teaming"
+  },
+  {
+    "key": "gh:arrester/SubSurfer",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/arrester/SubSurfer"
+  },
+  {
+    "key": "gh:osiris-technical-institute/domain-intelligence-api",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/osiris-technical-institute/domain-intelligence-api"
+  },
+  {
+    "key": "gh:phishdestroy/destroylist",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/phishdestroy/destroylist"
+  },
+  {
+    "key": "hf:MadB0i/coding-agent-security-3b-GGUF",
+    "category": "AI Model",
+    "url": "https://huggingface.co/MadB0i/coding-agent-security-3b-GGUF"
   }
 ]

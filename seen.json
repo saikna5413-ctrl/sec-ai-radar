@@ -677,5 +677,10 @@
   "gh:mvanhorn/last30days-skill",
   "gh:NVIDIA/SkillSpector",
   "hf:HikariDawn/CodecOPSD-H3-Ref2VA",
-  "hf:Duong27/qwen-pentest-ft-gguf"
+  "hf:Duong27/qwen-pentest-ft-gguf",
+  "gh:votal-ai-hq/ai-red-teaming",
+  "gh:arrester/SubSurfer",
+  "gh:osiris-technical-institute/domain-intelligence-api",
+  "gh:phishdestroy/destroylist",
+  "hf:MadB0i/coding-agent-security-3b-GGUF"
 ]
