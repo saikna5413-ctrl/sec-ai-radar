@@ -694,5 +694,11 @@
   "gh:bradleybond512/crystal-ball",
   "gh:speakeasy-api/gram",
   "hf:GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA",
-  "hf:MidasRev/DeepSeek-V4.1-Flash-1214-CyberSecurity"
+  "hf:MidasRev/DeepSeek-V4.1-Flash-1214-CyberSecurity",
+  "gh:Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE",
+  "gh:exploitintel/eip-pocs-and-cves",
+  "gh:mitchellkrogza/nginx-ultimate-bad-bot-blocker",
+  "gh:OWASP/cve-lite-cli",
+  "hf:reactive-security/qwen4-reactive-redteam",
+  "hf:OpenInline/Qwen2.5-Coder-7B-Markdown-FIM-GGUF"
 ]

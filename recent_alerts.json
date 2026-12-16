@@ -405,5 +405,35 @@
     "key": "hf:MidasRev/DeepSeek-V4.1-Flash-1214-CyberSecurity",
     "category": "AI Model",
     "url": "https://huggingface.co/MidasRev/DeepSeek-V4.1-Flash-1214-CyberSecurity"
+  },
+  {
+    "key": "gh:Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE"
+  },
+  {
+    "key": "gh:exploitintel/eip-pocs-and-cves",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/exploitintel/eip-pocs-and-cves"
+  },
+  {
+    "key": "gh:mitchellkrogza/nginx-ultimate-bad-bot-blocker",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/mitchellkrogza/nginx-ultimate-bad-bot-blocker"
+  },
+  {
+    "key": "gh:OWASP/cve-lite-cli",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/OWASP/cve-lite-cli"
+  },
+  {
+    "key": "hf:reactive-security/qwen4-reactive-redteam",
+    "category": "AI Model",
+    "url": "https://huggingface.co/reactive-security/qwen4-reactive-redteam"
+  },
+  {
+    "key": "hf:OpenInline/Qwen2.5-Coder-7B-Markdown-FIM-GGUF",
+    "category": "AI Model",
+    "url": "https://huggingface.co/OpenInline/Qwen2.5-Coder-7B-Markdown-FIM-GGUF"
   }
 ]
