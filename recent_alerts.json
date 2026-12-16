@@ -345,5 +345,35 @@
     "key": "hf:MadB0i/coding-agent-security-3b-GGUF",
     "category": "AI Model",
     "url": "https://huggingface.co/MadB0i/coding-agent-security-3b-GGUF"
+  },
+  {
+    "key": "gh:lxcxjxhx/HOS-LS",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/lxcxjxhx/HOS-LS"
+  },
+  {
+    "key": "gh:failsafe-security/artex",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/failsafe-security/artex"
+  },
+  {
+    "key": "gh:learn-ukrainian/learn-ukrainian.github.io",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/learn-ukrainian/learn-ukrainian.github.io"
+  },
+  {
+    "key": "gh:steponeerror/ip-radar",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/steponeerror/ip-radar"
+  },
+  {
+    "key": "hf:Xylolabs/Qwen3-Coder-30B-A3B-Instruct-NVFP4",
+    "category": "AI Model",
+    "url": "https://huggingface.co/Xylolabs/Qwen3-Coder-30B-A3B-Instruct-NVFP4"
+  },
+  {
+    "key": "hf:Xylolabs/Qwen2.5-Coder-7B-Instruct-NVFP4",
+    "category": "AI Model",
+    "url": "https://huggingface.co/Xylolabs/Qwen2.5-Coder-7B-Instruct-NVFP4"
   }
 ]

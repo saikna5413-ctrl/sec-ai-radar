@@ -682,5 +682,11 @@
   "gh:arrester/SubSurfer",
   "gh:osiris-technical-institute/domain-intelligence-api",
   "gh:phishdestroy/destroylist",
-  "hf:MadB0i/coding-agent-security-3b-GGUF"
+  "hf:MadB0i/coding-agent-security-3b-GGUF",
+  "gh:lxcxjxhx/HOS-LS",
+  "gh:failsafe-security/artex",
+  "gh:learn-ukrainian/learn-ukrainian.github.io",
+  "gh:steponeerror/ip-radar",
+  "hf:Xylolabs/Qwen3-Coder-30B-A3B-Instruct-NVFP4",
+  "hf:Xylolabs/Qwen2.5-Coder-7B-Instruct-NVFP4"
 ]
