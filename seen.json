@@ -688,5 +688,11 @@
   "gh:learn-ukrainian/learn-ukrainian.github.io",
   "gh:steponeerror/ip-radar",
   "hf:Xylolabs/Qwen3-Coder-30B-A3B-Instruct-NVFP4",
-  "hf:Xylolabs/Qwen2.5-Coder-7B-Instruct-NVFP4"
+  "hf:Xylolabs/Qwen2.5-Coder-7B-Instruct-NVFP4",
+  "gh:expiol/autopentest-go",
+  "gh:msaleme/red-team-blue-team-agent-fabric",
+  "gh:bradleybond512/crystal-ball",
+  "gh:speakeasy-api/gram",
+  "hf:GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA",
+  "hf:MidasRev/DeepSeek-V4.1-Flash-1214-CyberSecurity"
 ]

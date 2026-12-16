@@ -375,5 +375,35 @@
     "key": "hf:Xylolabs/Qwen2.5-Coder-7B-Instruct-NVFP4",
     "category": "AI Model",
     "url": "https://huggingface.co/Xylolabs/Qwen2.5-Coder-7B-Instruct-NVFP4"
+  },
+  {
+    "key": "gh:expiol/autopentest-go",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/expiol/autopentest-go"
+  },
+  {
+    "key": "gh:msaleme/red-team-blue-team-agent-fabric",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/msaleme/red-team-blue-team-agent-fabric"
+  },
+  {
+    "key": "gh:bradleybond512/crystal-ball",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/bradleybond512/crystal-ball"
+  },
+  {
+    "key": "gh:speakeasy-api/gram",
+    "category": "AI Security",
+    "url": "https://github.com/speakeasy-api/gram"
+  },
+  {
+    "key": "hf:GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA",
+    "category": "AI Model",
+    "url": "https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA"
+  },
+  {
+    "key": "hf:MidasRev/DeepSeek-V4.1-Flash-1214-CyberSecurity",
+    "category": "AI Model",
+    "url": "https://huggingface.co/MidasRev/DeepSeek-V4.1-Flash-1214-CyberSecurity"
   }
 ]
