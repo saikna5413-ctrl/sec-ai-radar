@@ -712,5 +712,11 @@
   "gh:OpenCTI-Platform/opencti",
   "gh:BoaThor/CVE-Resources",
   "hf:loom-draft/bartowski-Qwen2.5-Coder-7B-Instruct-loom",
-  "hf:loom-draft/bartowski-Qwen2.5-Coder-7B-Instruct-abliterated-loom"
+  "hf:loom-draft/bartowski-Qwen2.5-Coder-7B-Instruct-abliterated-loom",
+  "gh:CryptoGenNepal/CVE-KEV-RSS",
+  "gh:blacklanternsecurity/bbot",
+  "gh:kaifcodec/user-scanner",
+  "gh:ArtemioPadilla/watchboard",
+  "hf:m-prabhu/aisecbrain-qwen3.5-4b-cybersecurity-v1",
+  "hf:m-prabhu/aisecbrain-qwen3.5-2b-cybersecurity-v1"
 ]
