@@ -706,5 +706,11 @@
   "gh:WhoisFreaks/daily-expired-and-dropped-domains",
   "gh:helviojunior/secmatrix",
   "hf:nerun/Triumvirate-Qwopus-MiMo-Ornith-9B-Coder-i1-MTP-GGUF",
-  "hf:nerun/Qwopus3.5-9B-Coder-i1-MTP-GGUF"
+  "hf:nerun/Qwopus3.5-9B-Coder-i1-MTP-GGUF",
+  "gh:expiol/pwnterm",
+  "gh:Zerdon-me/CyberCensus",
+  "gh:OpenCTI-Platform/opencti",
+  "gh:BoaThor/CVE-Resources",
+  "hf:loom-draft/bartowski-Qwen2.5-Coder-7B-Instruct-loom",
+  "hf:loom-draft/bartowski-Qwen2.5-Coder-7B-Instruct-abliterated-loom"
 ]
