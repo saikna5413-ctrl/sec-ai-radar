@@ -718,5 +718,11 @@
   "gh:kaifcodec/user-scanner",
   "gh:ArtemioPadilla/watchboard",
   "hf:m-prabhu/aisecbrain-qwen3.5-4b-cybersecurity-v1",
-  "hf:m-prabhu/aisecbrain-qwen3.5-2b-cybersecurity-v1"
+  "hf:m-prabhu/aisecbrain-qwen3.5-2b-cybersecurity-v1",
+  "gh:StormWorld0/storm-framework",
+  "gh:1dayexploit/1day-archive",
+  "gh:creepersbs/register",
+  "gh:sherlock-project/docs.sherlockproject.org",
+  "hf:EthicalSecurity-Agency-ceo/Lily-Cybersecurity-7B-v0.2-GGUF",
+  "hf:EthicalSecurity-Agency-ceo/Qwensploit-V2-4B-CyberSecurity-Qwen3.5-i1-GGUF"
 ]
