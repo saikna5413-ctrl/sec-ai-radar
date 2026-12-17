@@ -435,5 +435,35 @@
     "key": "hf:OpenInline/Qwen2.5-Coder-7B-Markdown-FIM-GGUF",
     "category": "AI Model",
     "url": "https://huggingface.co/OpenInline/Qwen2.5-Coder-7B-Markdown-FIM-GGUF"
+  },
+  {
+    "key": "gh:Tcotl/AgentCapture",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/Tcotl/AgentCapture"
+  },
+  {
+    "key": "gh:ThreatRecall/zettelforge",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/ThreatRecall/zettelforge"
+  },
+  {
+    "key": "gh:WhoisFreaks/daily-expired-and-dropped-domains",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/WhoisFreaks/daily-expired-and-dropped-domains"
+  },
+  {
+    "key": "gh:helviojunior/secmatrix",
+    "category": "Blue Team / Detection",
+    "url": "https://github.com/helviojunior/secmatrix"
+  },
+  {
+    "key": "hf:nerun/Triumvirate-Qwopus-MiMo-Ornith-9B-Coder-i1-MTP-GGUF",
+    "category": "AI Model",
+    "url": "https://huggingface.co/nerun/Triumvirate-Qwopus-MiMo-Ornith-9B-Coder-i1-MTP-GGUF"
+  },
+  {
+    "key": "hf:nerun/Qwopus3.5-9B-Coder-i1-MTP-GGUF",
+    "category": "AI Model",
+    "url": "https://huggingface.co/nerun/Qwopus3.5-9B-Coder-i1-MTP-GGUF"
   }
 ]

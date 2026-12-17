@@ -700,5 +700,11 @@
   "gh:mitchellkrogza/nginx-ultimate-bad-bot-blocker",
   "gh:OWASP/cve-lite-cli",
   "hf:reactive-security/qwen4-reactive-redteam",
-  "hf:OpenInline/Qwen2.5-Coder-7B-Markdown-FIM-GGUF"
+  "hf:OpenInline/Qwen2.5-Coder-7B-Markdown-FIM-GGUF",
+  "gh:Tcotl/AgentCapture",
+  "gh:ThreatRecall/zettelforge",
+  "gh:WhoisFreaks/daily-expired-and-dropped-domains",
+  "gh:helviojunior/secmatrix",
+  "hf:nerun/Triumvirate-Qwopus-MiMo-Ornith-9B-Coder-i1-MTP-GGUF",
+  "hf:nerun/Qwopus3.5-9B-Coder-i1-MTP-GGUF"
 ]
