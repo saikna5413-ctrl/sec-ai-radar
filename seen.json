@@ -724,5 +724,9 @@
   "gh:creepersbs/register",
   "gh:sherlock-project/docs.sherlockproject.org",
   "hf:EthicalSecurity-Agency-ceo/Lily-Cybersecurity-7B-v0.2-GGUF",
-  "hf:EthicalSecurity-Agency-ceo/Qwensploit-V2-4B-CyberSecurity-Qwen3.5-i1-GGUF"
+  "hf:EthicalSecurity-Agency-ceo/Qwensploit-V2-4B-CyberSecurity-Qwen3.5-i1-GGUF",
+  "gh:Rullst/Rullst",
+  "gh:hashgraph-online/hol-guard",
+  "hf:EthicalSecurity-Agency-ceo/Qwensploit-V2-9B-CyberSecurity-Qwen3.5-GGUF",
+  "hf:quanatarabharath17/adaption_web_security_threat_detectio"
 ]
