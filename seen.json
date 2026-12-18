@@ -743,5 +743,9 @@
   "gh:samugit83/redamon",
   "gh:projectdiscovery/uncover",
   "hf:OpenInline/Qwen2.5-Coder-7B-Java-FIM-MLX-4bit",
-  "hf:OpenInline/Qwen2.5-Coder-7B-Java-FIM-GGUF"
+  "hf:OpenInline/Qwen2.5-Coder-7B-Java-FIM-GGUF",
+  "gh:adri22235/ps4-suid-scanner",
+  "gh:martian56/redcell",
+  "gh:morpheuslord/GPT_Vuln-analyzer",
+  "gh:laramies/theHarvester"
 ]
