@@ -1,35 +1,5 @@
 [
   {
-    "key": "gh:vladimirrott/apts-conformance",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/vladimirrott/apts-conformance"
-  },
-  {
-    "key": "gh:BaaRai/ARTEX",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/BaaRai/ARTEX"
-  },
-  {
-    "key": "hf:88AgentS/ai-security-demo-clean",
-    "category": "AI Model",
-    "url": "https://huggingface.co/88AgentS/ai-security-demo-clean"
-  },
-  {
-    "key": "hf:Marshall136/ISOM5160-Monzo-Security-Intent",
-    "category": "AI Model",
-    "url": "https://huggingface.co/Marshall136/ISOM5160-Monzo-Security-Intent"
-  },
-  {
-    "key": "gh:0xMarcio/pocindex",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/0xMarcio/pocindex"
-  },
-  {
-    "key": "gh:MatthewPDingle/GTOpen",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/MatthewPDingle/GTOpen"
-  },
-  {
     "key": "gh:nukeratframework/nukerat",
     "category": "Red Team / Pentest",
     "url": "https://github.com/nukeratframework/nukerat"
@@ -498,5 +468,35 @@
     "key": "hf:Nanthasit/sakthai-coder-browser",
     "category": "AI Model",
     "url": "https://huggingface.co/Nanthasit/sakthai-coder-browser"
+  },
+  {
+    "key": "gh:gy15901580825/Argus",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/gy15901580825/Argus"
+  },
+  {
+    "key": "gh:msoedov/agentic_security",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/msoedov/agentic_security"
+  },
+  {
+    "key": "gh:samugit83/redamon",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/samugit83/redamon"
+  },
+  {
+    "key": "gh:projectdiscovery/uncover",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/projectdiscovery/uncover"
+  },
+  {
+    "key": "hf:OpenInline/Qwen2.5-Coder-7B-Java-FIM-MLX-4bit",
+    "category": "AI Model",
+    "url": "https://huggingface.co/OpenInline/Qwen2.5-Coder-7B-Java-FIM-MLX-4bit"
+  },
+  {
+    "key": "hf:OpenInline/Qwen2.5-Coder-7B-Java-FIM-GGUF",
+    "category": "AI Model",
+    "url": "https://huggingface.co/OpenInline/Qwen2.5-Coder-7B-Java-FIM-GGUF"
   }
 ]
