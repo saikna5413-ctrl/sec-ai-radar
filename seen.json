@@ -731,5 +731,11 @@
   "hf:quanatarabharath17/adaption_web_security_threat_detectio",
   "gh:Mr-xn/Penetration_Testing_POC",
   "hf:loom-draft/Qwen-Qwen2.5-Coder-1.5B-Instruct-loom",
-  "hf:loom-draft/Qwen-Qwen2.5-Coder-3B-Instruct-loom"
+  "hf:loom-draft/Qwen-Qwen2.5-Coder-3B-Instruct-loom",
+  "gh:Gabson0x/bountyforge",
+  "gh:shinthink/blitzstrike",
+  "gh:pugyy/dxkjailbreak",
+  "gh:SIA-IOTechnology/Kittysploit-framework",
+  "hf:sw-yam/adaption_rag_security_classifier",
+  "hf:Nanthasit/sakthai-coder-browser"
 ]

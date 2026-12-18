@@ -1,31 +1,5 @@
 [
   {
-    "key": "hf:mradermacher/oathbreaker-qwen4-35b-a3b-abliterated-i1-GGUF",
-    "text": "\ud83e\udde0 Model / Weights\n\ud83e\udde0 <b>mradermacher/oathbreaker-qwen4-35b-a3b-abliterated-i1-GGUF</b>\nTask: text-generation | \u2b07\ufe0f 0 | \u2764\ufe0f 0\n\ud83d\udd17 <a href='https://huggingface.co/mradermacher/oathbreaker-qwen4-35b-a3b-abliterated-i1-GGUF'>Open on Hugging Face</a>"
-  },
-  {
-    "key": "hf:saddestmartiian/Qwen4-35B-A3B-Abliterated-v3-dmtp",
-    "text": "\ud83e\udde0 Model / Weights\n\ud83e\udde0 <b>saddestmartiian/Qwen4-35B-A3B-Abliterated-v3-dmtp</b>\nTask: text-generation | \u2b07\ufe0f 0 | \u2764\ufe0f 0\n\ud83d\udd17 <a href='https://huggingface.co/saddestmartiian/Qwen4-35B-A3B-Abliterated-v3-dmtp'>Open on Hugging Face</a>"
-  },
-  {
-    "key": "hf:BobClawblaw/Qwen4-35B-A3B-Abliterated-v1-EXL3-2p5bpw-iOS",
-    "text": "\ud83e\udde0 Model / Weights\n\ud83e\udde0 <b>BobClawblaw/Qwen4-35B-A3B-Abliterated-v1-EXL3-2p5bpw-iOS</b>\nTask: image-text-to-text | \u2b07\ufe0f 0 | \u2764\ufe0f 0\n\ud83d\udd17 <a href='https://huggingface.co/BobClawblaw/Qwen4-35B-A3B-Abliterated-v1-EXL3-2p5bpw-iOS'>Open on Hugging Face</a>"
-  },
-  {
-    "key": "hf:sebast242/LOOPED-ABLITERATED-QWEN4-35B-SC117-IQ4-XS-STRATA",
-    "text": "\ud83e\udde0 Model / Weights\n\ud83e\udde0 <b>sebast242/LOOPED-ABLITERATED-QWEN4-35B-SC117-IQ4-XS-STRATA</b>\nTask: text-generation | \u2b07\ufe0f 0 | \u2764\ufe0f 1\n\ud83d\udd17 <a href='https://huggingface.co/sebast242/LOOPED-ABLITERATED-QWEN4-35B-SC117-IQ4-XS-STRATA'>Open on Hugging Face</a>"
-  },
-  {
-    "key": "gh:MocLG/Time-My-Galaxy",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/MocLG/Time-My-Galaxy"
-  },
-  {
-    "key": "gh:nomi-sec/PoC-in-GitHub",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/nomi-sec/PoC-in-GitHub"
-  },
-  {
     "key": "gh:vladimirrott/apts-conformance",
     "category": "Red Team / Pentest",
     "url": "https://github.com/vladimirrott/apts-conformance"
@@ -494,5 +468,35 @@
     "key": "hf:loom-draft/Qwen-Qwen2.5-Coder-3B-Instruct-loom",
     "category": "AI Model",
     "url": "https://huggingface.co/loom-draft/Qwen-Qwen2.5-Coder-3B-Instruct-loom"
+  },
+  {
+    "key": "gh:Gabson0x/bountyforge",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/Gabson0x/bountyforge"
+  },
+  {
+    "key": "gh:shinthink/blitzstrike",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/shinthink/blitzstrike"
+  },
+  {
+    "key": "gh:pugyy/dxkjailbreak",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/pugyy/dxkjailbreak"
+  },
+  {
+    "key": "gh:SIA-IOTechnology/Kittysploit-framework",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/SIA-IOTechnology/Kittysploit-framework"
+  },
+  {
+    "key": "hf:sw-yam/adaption_rag_security_classifier",
+    "category": "AI Model",
+    "url": "https://huggingface.co/sw-yam/adaption_rag_security_classifier"
+  },
+  {
+    "key": "hf:Nanthasit/sakthai-coder-browser",
+    "category": "AI Model",
+    "url": "https://huggingface.co/Nanthasit/sakthai-coder-browser"
   }
 ]
