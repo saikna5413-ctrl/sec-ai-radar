@@ -728,5 +728,8 @@
   "gh:Rullst/Rullst",
   "gh:hashgraph-online/hol-guard",
   "hf:EthicalSecurity-Agency-ceo/Qwensploit-V2-9B-CyberSecurity-Qwen3.5-GGUF",
-  "hf:quanatarabharath17/adaption_web_security_threat_detectio"
+  "hf:quanatarabharath17/adaption_web_security_threat_detectio",
+  "gh:Mr-xn/Penetration_Testing_POC",
+  "hf:loom-draft/Qwen-Qwen2.5-Coder-1.5B-Instruct-loom",
+  "hf:loom-draft/Qwen-Qwen2.5-Coder-3B-Instruct-loom"
 ]
