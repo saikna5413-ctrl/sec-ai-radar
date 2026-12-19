@@ -756,5 +756,11 @@
   "gh:zordhalo/runs-on.dev",
   "gh:Coff0xc/catchclaw",
   "hf:1bit-MONSTER/Qwen2.5-Coder-7B-Instruct-GGUF-loom",
-  "hf:1bit-MONSTER/Qwen2.5-Coder-7B-Instruct-GGUF"
+  "hf:1bit-MONSTER/Qwen2.5-Coder-7B-Instruct-GGUF",
+  "gh:bormaxi8080/osint-timeline",
+  "gh:joe-shenouda/awesome-cyber-skills",
+  "gh:govinargo-labs/cheesedb",
+  "gh:radeksixi/laya-as-judge",
+  "hf:Adel9st/Eldrade-9B-Turkish-Offensive-Cybersecurity-v6",
+  "hf:deadpoolraj/adaption_rust_security_patches_augmen"
 ]

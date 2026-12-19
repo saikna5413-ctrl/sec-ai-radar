@@ -1,35 +1,5 @@
 [
   {
-    "key": "gh:is-a-dev/register",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/is-a-dev/register"
-  },
-  {
-    "key": "hf:RachelYANG/security-log-summarisation-week7",
-    "category": "AI Model",
-    "url": "https://huggingface.co/RachelYANG/security-log-summarisation-week7"
-  },
-  {
-    "key": "hf:cczhaocc/voice-security-agent-minilm-final",
-    "category": "AI Model",
-    "url": "https://huggingface.co/cczhaocc/voice-security-agent-minilm-final"
-  },
-  {
-    "key": "gh:chu0119/Pojun",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/chu0119/Pojun"
-  },
-  {
-    "key": "gh:spmedia/Crypto-Scam-and-Crypto-Phishing-Threat-Intel-Feed",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/spmedia/Crypto-Scam-and-Crypto-Phishing-Threat-Intel-Feed"
-  },
-  {
-    "key": "gh:yogsec/Hacking-Tools",
-    "category": "Blue Team / Detection",
-    "url": "https://github.com/yogsec/Hacking-Tools"
-  },
-  {
     "key": "gh:ClementG91/winsight",
     "category": "Blue Team / Detection",
     "url": "https://github.com/ClementG91/winsight"
@@ -498,5 +468,35 @@
     "key": "hf:1bit-MONSTER/Qwen2.5-Coder-7B-Instruct-GGUF",
     "category": "AI Model",
     "url": "https://huggingface.co/1bit-MONSTER/Qwen2.5-Coder-7B-Instruct-GGUF"
+  },
+  {
+    "key": "gh:bormaxi8080/osint-timeline",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/bormaxi8080/osint-timeline"
+  },
+  {
+    "key": "gh:joe-shenouda/awesome-cyber-skills",
+    "category": "Blue Team / Detection",
+    "url": "https://github.com/joe-shenouda/awesome-cyber-skills"
+  },
+  {
+    "key": "gh:govinargo-labs/cheesedb",
+    "category": "AI Security",
+    "url": "https://github.com/govinargo-labs/cheesedb"
+  },
+  {
+    "key": "gh:radeksixi/laya-as-judge",
+    "category": "AI Security",
+    "url": "https://github.com/radeksixi/laya-as-judge"
+  },
+  {
+    "key": "hf:Adel9st/Eldrade-9B-Turkish-Offensive-Cybersecurity-v6",
+    "category": "AI Model",
+    "url": "https://huggingface.co/Adel9st/Eldrade-9B-Turkish-Offensive-Cybersecurity-v6"
+  },
+  {
+    "key": "hf:deadpoolraj/adaption_rust_security_patches_augmen",
+    "category": "AI Model",
+    "url": "https://huggingface.co/deadpoolraj/adaption_rust_security_patches_augmen"
   }
 ]
