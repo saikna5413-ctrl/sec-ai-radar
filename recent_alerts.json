@@ -1,35 +1,5 @@
 [
   {
-    "key": "gh:ClementG91/winsight",
-    "category": "Blue Team / Detection",
-    "url": "https://github.com/ClementG91/winsight"
-  },
-  {
-    "key": "hf:philipjohnbasile/wisp-coder-110m",
-    "category": "AI Model",
-    "url": "https://huggingface.co/philipjohnbasile/wisp-coder-110m"
-  },
-  {
-    "key": "hf:anak10thn/unsensor-qwen3.5-4b-coder-v3.1",
-    "category": "AI Model",
-    "url": "https://huggingface.co/anak10thn/unsensor-qwen3.5-4b-coder-v3.1"
-  },
-  {
-    "key": "gh:K4N3CO/Lab-RATS",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/K4N3CO/Lab-RATS"
-  },
-  {
-    "key": "gh:fankh/vulnerability-poc",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/fankh/vulnerability-poc"
-  },
-  {
-    "key": "gh:kolezka/tg-viewer",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/kolezka/tg-viewer"
-  },
-  {
     "key": "gh:erkamyaman/safe-anything",
     "category": "AI Security",
     "url": "https://github.com/erkamyaman/safe-anything"
@@ -498,5 +468,35 @@
     "key": "hf:deadpoolraj/adaption_rust_security_patches_augmen",
     "category": "AI Model",
     "url": "https://huggingface.co/deadpoolraj/adaption_rust_security_patches_augmen"
+  },
+  {
+    "key": "gh:hahwul/gori",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/hahwul/gori"
+  },
+  {
+    "key": "gh:hoangtuvungcao/proxvn_tunnel_full",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/hoangtuvungcao/proxvn_tunnel_full"
+  },
+  {
+    "key": "gh:ayxkaddd/Osint-ToolKit",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/ayxkaddd/Osint-ToolKit"
+  },
+  {
+    "key": "gh:Manimohan05/SG13G2_2.4GHz_LC_VCO_FPLL",
+    "category": "Blue Team / Detection",
+    "url": "https://github.com/Manimohan05/SG13G2_2.4GHz_LC_VCO_FPLL"
+  },
+  {
+    "key": "hf:Nanthasit/sakthai-coder-browser-lora",
+    "category": "AI Model",
+    "url": "https://huggingface.co/Nanthasit/sakthai-coder-browser-lora"
+  },
+  {
+    "key": "hf:loom-draft/DavidAU-Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-NEO-CODE-D-e19e28a7-loom",
+    "category": "AI Model",
+    "url": "https://huggingface.co/loom-draft/DavidAU-Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-NEO-CODE-D-e19e28a7-loom"
   }
 ]
