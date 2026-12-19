@@ -1,20 +1,5 @@
 [
   {
-    "key": "gh:Trusted-AI/adversarial-robustness-toolbox",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/Trusted-AI/adversarial-robustness-toolbox"
-  },
-  {
-    "key": "gh:Armur-Ai/Pentest-Swarm-AI",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI"
-  },
-  {
-    "key": "gh:lucianosrp/open-source-aviation",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/lucianosrp/open-source-aviation"
-  },
-  {
     "key": "gh:taranis-ai/taranis-ai",
     "category": "Recon & OSINT",
     "url": "https://github.com/taranis-ai/taranis-ai"
@@ -498,5 +483,20 @@
     "key": "gh:laramies/theHarvester",
     "category": "Recon & OSINT",
     "url": "https://github.com/laramies/theHarvester"
+  },
+  {
+    "key": "gh:snooppr/shotstars",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/snooppr/shotstars"
+  },
+  {
+    "key": "gh:kingcharleslzy-ai/dsh-purge",
+    "category": "AI Security",
+    "url": "https://github.com/kingcharleslzy-ai/dsh-purge"
+  },
+  {
+    "key": "gh:Donkey0322/JobRadar-AI",
+    "category": "AI Security",
+    "url": "https://github.com/Donkey0322/JobRadar-AI"
   }
 ]
