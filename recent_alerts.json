@@ -1,35 +1,5 @@
 [
   {
-    "key": "gh:erkamyaman/safe-anything",
-    "category": "AI Security",
-    "url": "https://github.com/erkamyaman/safe-anything"
-  },
-  {
-    "key": "hf:AarthShah/CyberQwen-14B-Security",
-    "category": "AI Model",
-    "url": "https://huggingface.co/AarthShah/CyberQwen-14B-Security"
-  },
-  {
-    "key": "hf:cczhaocc/voice-security-agent-minilm-midterm",
-    "category": "AI Model",
-    "url": "https://huggingface.co/cczhaocc/voice-security-agent-minilm-midterm"
-  },
-  {
-    "key": "gh:ycdxsb/PocOrExp_in_Github",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/ycdxsb/PocOrExp_in_Github"
-  },
-  {
-    "key": "gh:ai-boost/awesome-prompts",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/ai-boost/awesome-prompts"
-  },
-  {
-    "key": "gh:mvanhorn/last30days-skill",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/mvanhorn/last30days-skill"
-  },
-  {
     "key": "gh:NVIDIA/SkillSpector",
     "category": "Recon & OSINT",
     "url": "https://github.com/NVIDIA/SkillSpector"
@@ -498,5 +468,35 @@
     "key": "hf:loom-draft/DavidAU-Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-NEO-CODE-D-e19e28a7-loom",
     "category": "AI Model",
     "url": "https://huggingface.co/loom-draft/DavidAU-Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-NEO-CODE-D-e19e28a7-loom"
+  },
+  {
+    "key": "gh:Decurity/semgrep-smart-contracts",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/Decurity/semgrep-smart-contracts"
+  },
+  {
+    "key": "gh:fkmrshl/dark-nexus",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/fkmrshl/dark-nexus"
+  },
+  {
+    "key": "gh:ARPSyndicate/awesome-intelligence",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/ARPSyndicate/awesome-intelligence"
+  },
+  {
+    "key": "gh:Purp1eW0lf/Blue-Team-Notes",
+    "category": "Blue Team / Detection",
+    "url": "https://github.com/Purp1eW0lf/Blue-Team-Notes"
+  },
+  {
+    "key": "hf:loom-draft/ccore-Qwen3.5-4B-3D-Coder-loom",
+    "category": "AI Model",
+    "url": "https://huggingface.co/loom-draft/ccore-Qwen3.5-4B-3D-Coder-loom"
+  },
+  {
+    "key": "hf:loom-draft/bartowski-Qwen_Qwen3-Coder-Next-loom",
+    "category": "AI Model",
+    "url": "https://huggingface.co/loom-draft/bartowski-Qwen_Qwen3-Coder-Next-loom"
   }
 ]
