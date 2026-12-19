@@ -750,5 +750,11 @@
   "gh:laramies/theHarvester",
   "gh:snooppr/shotstars",
   "gh:kingcharleslzy-ai/dsh-purge",
-  "gh:Donkey0322/JobRadar-AI"
+  "gh:Donkey0322/JobRadar-AI",
+  "gh:openhackai/OpenHack",
+  "gh:ITroyeSivan/Saker",
+  "gh:zordhalo/runs-on.dev",
+  "gh:Coff0xc/catchclaw",
+  "hf:1bit-MONSTER/Qwen2.5-Coder-7B-Instruct-GGUF-loom",
+  "hf:1bit-MONSTER/Qwen2.5-Coder-7B-Instruct-GGUF"
 ]
