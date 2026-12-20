@@ -1,30 +1,5 @@
 [
   {
-    "key": "gh:NVIDIA/SkillSpector",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/NVIDIA/SkillSpector"
-  },
-  {
-    "key": "hf:HikariDawn/CodecOPSD-H3-Ref2VA",
-    "category": "AI Model",
-    "url": "https://huggingface.co/HikariDawn/CodecOPSD-H3-Ref2VA"
-  },
-  {
-    "key": "hf:Duong27/qwen-pentest-ft-gguf",
-    "category": "AI Model",
-    "url": "https://huggingface.co/Duong27/qwen-pentest-ft-gguf"
-  },
-  {
-    "key": "gh:votal-ai-hq/ai-red-teaming",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/votal-ai-hq/ai-red-teaming"
-  },
-  {
-    "key": "gh:arrester/SubSurfer",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/arrester/SubSurfer"
-  },
-  {
     "key": "gh:osiris-technical-institute/domain-intelligence-api",
     "category": "Recon & OSINT",
     "url": "https://github.com/osiris-technical-institute/domain-intelligence-api"
@@ -498,5 +473,30 @@
     "key": "hf:loom-draft/bartowski-Qwen_Qwen3-Coder-Next-loom",
     "category": "AI Model",
     "url": "https://huggingface.co/loom-draft/bartowski-Qwen_Qwen3-Coder-Next-loom"
+  },
+  {
+    "key": "gh:Strategic-Automation/violin",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/Strategic-Automation/violin"
+  },
+  {
+    "key": "gh:0xDanielLopez/phishing_kits",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/0xDanielLopez/phishing_kits"
+  },
+  {
+    "key": "gh:docxology/CogSecSkills",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/docxology/CogSecSkills"
+  },
+  {
+    "key": "gh:seedon198/Farsight",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/seedon198/Farsight"
+  },
+  {
+    "key": "hf:loom-draft/ggml-org-Qwen3-Coder-30B-A3B-Instruct-loom",
+    "category": "AI Model",
+    "url": "https://huggingface.co/loom-draft/ggml-org-Qwen3-Coder-30B-A3B-Instruct-loom"
   }
 ]
