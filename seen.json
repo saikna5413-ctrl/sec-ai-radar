@@ -797,5 +797,10 @@
   "gh:owasp-amass/amass",
   "gh:cirosantilli/cia-2010-websites-dump",
   "hf:bangbangbabe87/Qwen3.5-4B-Security-GGUF-public",
-  "hf:seenuvasan1947/adaption_security_alert_triage"
+  "hf:seenuvasan1947/adaption_security_alert_triage",
+  "gh:werpon2k16/swiss-knife",
+  "gh:linxinxiaotuanzi/JingJie",
+  "gh:cuipengdba/agentsql",
+  "gh:athm793/buggie-skill",
+  "hf:Nanthasit/sakthai-coder-1.5b"
 ]

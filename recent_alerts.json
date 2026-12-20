@@ -1,30 +1,5 @@
 [
   {
-    "key": "gh:OWASP/cve-lite-cli",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/OWASP/cve-lite-cli"
-  },
-  {
-    "key": "hf:reactive-security/qwen4-reactive-redteam",
-    "category": "AI Model",
-    "url": "https://huggingface.co/reactive-security/qwen4-reactive-redteam"
-  },
-  {
-    "key": "hf:OpenInline/Qwen2.5-Coder-7B-Markdown-FIM-GGUF",
-    "category": "AI Model",
-    "url": "https://huggingface.co/OpenInline/Qwen2.5-Coder-7B-Markdown-FIM-GGUF"
-  },
-  {
-    "key": "gh:Tcotl/AgentCapture",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/Tcotl/AgentCapture"
-  },
-  {
-    "key": "gh:ThreatRecall/zettelforge",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/ThreatRecall/zettelforge"
-  },
-  {
     "key": "gh:WhoisFreaks/daily-expired-and-dropped-domains",
     "category": "Recon & OSINT",
     "url": "https://github.com/WhoisFreaks/daily-expired-and-dropped-domains"
@@ -498,5 +473,30 @@
     "key": "hf:seenuvasan1947/adaption_security_alert_triage",
     "category": "AI Model",
     "url": "https://huggingface.co/seenuvasan1947/adaption_security_alert_triage"
+  },
+  {
+    "key": "gh:werpon2k16/swiss-knife",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/werpon2k16/swiss-knife"
+  },
+  {
+    "key": "gh:linxinxiaotuanzi/JingJie",
+    "category": "Blue Team / Detection",
+    "url": "https://github.com/linxinxiaotuanzi/JingJie"
+  },
+  {
+    "key": "gh:cuipengdba/agentsql",
+    "category": "AI Security",
+    "url": "https://github.com/cuipengdba/agentsql"
+  },
+  {
+    "key": "gh:athm793/buggie-skill",
+    "category": "AI Security",
+    "url": "https://github.com/athm793/buggie-skill"
+  },
+  {
+    "key": "hf:Nanthasit/sakthai-coder-1.5b",
+    "category": "AI Model",
+    "url": "https://huggingface.co/Nanthasit/sakthai-coder-1.5b"
   }
 ]
