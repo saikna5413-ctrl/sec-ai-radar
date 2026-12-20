@@ -1,35 +1,5 @@
 [
   {
-    "key": "gh:steponeerror/ip-radar",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/steponeerror/ip-radar"
-  },
-  {
-    "key": "hf:Xylolabs/Qwen3-Coder-30B-A3B-Instruct-NVFP4",
-    "category": "AI Model",
-    "url": "https://huggingface.co/Xylolabs/Qwen3-Coder-30B-A3B-Instruct-NVFP4"
-  },
-  {
-    "key": "hf:Xylolabs/Qwen2.5-Coder-7B-Instruct-NVFP4",
-    "category": "AI Model",
-    "url": "https://huggingface.co/Xylolabs/Qwen2.5-Coder-7B-Instruct-NVFP4"
-  },
-  {
-    "key": "gh:expiol/autopentest-go",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/expiol/autopentest-go"
-  },
-  {
-    "key": "gh:msaleme/red-team-blue-team-agent-fabric",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/msaleme/red-team-blue-team-agent-fabric"
-  },
-  {
-    "key": "gh:bradleybond512/crystal-ball",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/bradleybond512/crystal-ball"
-  },
-  {
     "key": "gh:speakeasy-api/gram",
     "category": "AI Security",
     "url": "https://github.com/speakeasy-api/gram"
@@ -498,5 +468,35 @@
     "key": "hf:Shockem/Qwen3.8-27b-Terse-Coder-GGUF",
     "category": "AI Model",
     "url": "https://huggingface.co/Shockem/Qwen3.8-27b-Terse-Coder-GGUF"
+  },
+  {
+    "key": "gh:BullsEye0/exploit-eye",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/BullsEye0/exploit-eye"
+  },
+  {
+    "key": "gh:BuFuuu/shiftgrid",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/BuFuuu/shiftgrid"
+  },
+  {
+    "key": "gh:rndinfosecguy/Scavenger",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/rndinfosecguy/Scavenger"
+  },
+  {
+    "key": "gh:feedphantom/InfoHunter",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/feedphantom/InfoHunter"
+  },
+  {
+    "key": "hf:ambitionmagician/drbrentallenjensen-cybersecurity",
+    "category": "AI Model",
+    "url": "https://huggingface.co/ambitionmagician/drbrentallenjensen-cybersecurity"
+  },
+  {
+    "key": "hf:nks1097/Muse-Glimmer-1.5-30B-Uncensored-NKS1097_CYBERSECURITY_EDITION-GGUF",
+    "category": "AI Model",
+    "url": "https://huggingface.co/nks1097/Muse-Glimmer-1.5-30B-Uncensored-NKS1097_CYBERSECURITY_EDITION-GGUF"
   }
 ]

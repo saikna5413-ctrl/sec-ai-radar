@@ -785,5 +785,11 @@
   "gh:tjnel/certgraveyard_yara",
   "gh:yagobski/agentleak",
   "hf:Shockem/Qwen3.8-27b-Terse-Coder-Basalt",
-  "hf:Shockem/Qwen3.8-27b-Terse-Coder-GGUF"
+  "hf:Shockem/Qwen3.8-27b-Terse-Coder-GGUF",
+  "gh:BullsEye0/exploit-eye",
+  "gh:BuFuuu/shiftgrid",
+  "gh:rndinfosecguy/Scavenger",
+  "gh:feedphantom/InfoHunter",
+  "hf:ambitionmagician/drbrentallenjensen-cybersecurity",
+  "hf:nks1097/Muse-Glimmer-1.5-30B-Uncensored-NKS1097_CYBERSECURITY_EDITION-GGUF"
 ]
