@@ -1,35 +1,5 @@
 [
   {
-    "key": "gh:osiris-technical-institute/domain-intelligence-api",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/osiris-technical-institute/domain-intelligence-api"
-  },
-  {
-    "key": "gh:phishdestroy/destroylist",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/phishdestroy/destroylist"
-  },
-  {
-    "key": "hf:MadB0i/coding-agent-security-3b-GGUF",
-    "category": "AI Model",
-    "url": "https://huggingface.co/MadB0i/coding-agent-security-3b-GGUF"
-  },
-  {
-    "key": "gh:lxcxjxhx/HOS-LS",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/lxcxjxhx/HOS-LS"
-  },
-  {
-    "key": "gh:failsafe-security/artex",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/failsafe-security/artex"
-  },
-  {
-    "key": "gh:learn-ukrainian/learn-ukrainian.github.io",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/learn-ukrainian/learn-ukrainian.github.io"
-  },
-  {
     "key": "gh:steponeerror/ip-radar",
     "category": "Recon & OSINT",
     "url": "https://github.com/steponeerror/ip-radar"
@@ -498,5 +468,35 @@
     "key": "hf:loom-draft/ggml-org-Qwen3-Coder-30B-A3B-Instruct-loom",
     "category": "AI Model",
     "url": "https://huggingface.co/loom-draft/ggml-org-Qwen3-Coder-30B-A3B-Instruct-loom"
+  },
+  {
+    "key": "gh:m14r41/PentestingEverything",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/m14r41/PentestingEverything"
+  },
+  {
+    "key": "gh:mito753/Kernel-Exploit-Dojo",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/mito753/Kernel-Exploit-Dojo"
+  },
+  {
+    "key": "gh:tjnel/certgraveyard_yara",
+    "category": "Blue Team / Detection",
+    "url": "https://github.com/tjnel/certgraveyard_yara"
+  },
+  {
+    "key": "gh:yagobski/agentleak",
+    "category": "AI Security",
+    "url": "https://github.com/yagobski/agentleak"
+  },
+  {
+    "key": "hf:Shockem/Qwen3.8-27b-Terse-Coder-Basalt",
+    "category": "AI Model",
+    "url": "https://huggingface.co/Shockem/Qwen3.8-27b-Terse-Coder-Basalt"
+  },
+  {
+    "key": "hf:Shockem/Qwen3.8-27b-Terse-Coder-GGUF",
+    "category": "AI Model",
+    "url": "https://huggingface.co/Shockem/Qwen3.8-27b-Terse-Coder-GGUF"
   }
 ]

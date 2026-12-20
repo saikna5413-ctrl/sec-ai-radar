@@ -779,5 +779,11 @@
   "gh:0xDanielLopez/phishing_kits",
   "gh:docxology/CogSecSkills",
   "gh:seedon198/Farsight",
-  "hf:loom-draft/ggml-org-Qwen3-Coder-30B-A3B-Instruct-loom"
+  "hf:loom-draft/ggml-org-Qwen3-Coder-30B-A3B-Instruct-loom",
+  "gh:m14r41/PentestingEverything",
+  "gh:mito753/Kernel-Exploit-Dojo",
+  "gh:tjnel/certgraveyard_yara",
+  "gh:yagobski/agentleak",
+  "hf:Shockem/Qwen3.8-27b-Terse-Coder-Basalt",
+  "hf:Shockem/Qwen3.8-27b-Terse-Coder-GGUF"
 ]
