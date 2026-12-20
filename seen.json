@@ -791,5 +791,11 @@
   "gh:rndinfosecguy/Scavenger",
   "gh:feedphantom/InfoHunter",
   "hf:ambitionmagician/drbrentallenjensen-cybersecurity",
-  "hf:nks1097/Muse-Glimmer-1.5-30B-Uncensored-NKS1097_CYBERSECURITY_EDITION-GGUF"
+  "hf:nks1097/Muse-Glimmer-1.5-30B-Uncensored-NKS1097_CYBERSECURITY_EDITION-GGUF",
+  "gh:webxos/phalanx",
+  "gh:google/goonami-scanner",
+  "gh:owasp-amass/amass",
+  "gh:cirosantilli/cia-2010-websites-dump",
+  "hf:bangbangbabe87/Qwen3.5-4B-Security-GGUF-public",
+  "hf:seenuvasan1947/adaption_security_alert_triage"
 ]

@@ -1,35 +1,5 @@
 [
   {
-    "key": "gh:speakeasy-api/gram",
-    "category": "AI Security",
-    "url": "https://github.com/speakeasy-api/gram"
-  },
-  {
-    "key": "hf:GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA",
-    "category": "AI Model",
-    "url": "https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA"
-  },
-  {
-    "key": "hf:MidasRev/DeepSeek-V4.1-Flash-1214-CyberSecurity",
-    "category": "AI Model",
-    "url": "https://huggingface.co/MidasRev/DeepSeek-V4.1-Flash-1214-CyberSecurity"
-  },
-  {
-    "key": "gh:Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE"
-  },
-  {
-    "key": "gh:exploitintel/eip-pocs-and-cves",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/exploitintel/eip-pocs-and-cves"
-  },
-  {
-    "key": "gh:mitchellkrogza/nginx-ultimate-bad-bot-blocker",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/mitchellkrogza/nginx-ultimate-bad-bot-blocker"
-  },
-  {
     "key": "gh:OWASP/cve-lite-cli",
     "category": "Recon & OSINT",
     "url": "https://github.com/OWASP/cve-lite-cli"
@@ -498,5 +468,35 @@
     "key": "hf:nks1097/Muse-Glimmer-1.5-30B-Uncensored-NKS1097_CYBERSECURITY_EDITION-GGUF",
     "category": "AI Model",
     "url": "https://huggingface.co/nks1097/Muse-Glimmer-1.5-30B-Uncensored-NKS1097_CYBERSECURITY_EDITION-GGUF"
+  },
+  {
+    "key": "gh:webxos/phalanx",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/webxos/phalanx"
+  },
+  {
+    "key": "gh:google/goonami-scanner",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/google/goonami-scanner"
+  },
+  {
+    "key": "gh:owasp-amass/amass",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/owasp-amass/amass"
+  },
+  {
+    "key": "gh:cirosantilli/cia-2010-websites-dump",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/cirosantilli/cia-2010-websites-dump"
+  },
+  {
+    "key": "hf:bangbangbabe87/Qwen3.5-4B-Security-GGUF-public",
+    "category": "AI Model",
+    "url": "https://huggingface.co/bangbangbabe87/Qwen3.5-4B-Security-GGUF-public"
+  },
+  {
+    "key": "hf:seenuvasan1947/adaption_security_alert_triage",
+    "category": "AI Model",
+    "url": "https://huggingface.co/seenuvasan1947/adaption_security_alert_triage"
   }
 ]
