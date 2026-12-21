@@ -1,30 +1,5 @@
 [
   {
-    "key": "hf:m-prabhu/aisecbrain-qwen3.5-4b-cybersecurity-v1",
-    "category": "AI Model",
-    "url": "https://huggingface.co/m-prabhu/aisecbrain-qwen3.5-4b-cybersecurity-v1"
-  },
-  {
-    "key": "hf:m-prabhu/aisecbrain-qwen3.5-2b-cybersecurity-v1",
-    "category": "AI Model",
-    "url": "https://huggingface.co/m-prabhu/aisecbrain-qwen3.5-2b-cybersecurity-v1"
-  },
-  {
-    "key": "gh:StormWorld0/storm-framework",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/StormWorld0/storm-framework"
-  },
-  {
-    "key": "gh:1dayexploit/1day-archive",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/1dayexploit/1day-archive"
-  },
-  {
-    "key": "gh:creepersbs/register",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/creepersbs/register"
-  },
-  {
     "key": "gh:sherlock-project/docs.sherlockproject.org",
     "category": "Recon & OSINT",
     "url": "https://github.com/sherlock-project/docs.sherlockproject.org"
@@ -498,5 +473,30 @@
     "key": "gh:ccarter01011/traxagent-plugin",
     "category": "AI Security",
     "url": "https://github.com/ccarter01011/traxagent-plugin"
+  },
+  {
+    "key": "gh:projectdiscovery/nuclei",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/projectdiscovery/nuclei"
+  },
+  {
+    "key": "gh:projectdiscovery/urlfinder",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/projectdiscovery/urlfinder"
+  },
+  {
+    "key": "gh:HydraDragonAntivirus/HydraDragonAntivirus",
+    "category": "Blue Team / Detection",
+    "url": "https://github.com/HydraDragonAntivirus/HydraDragonAntivirus"
+  },
+  {
+    "key": "gh:Gldywn/gatekeeper",
+    "category": "AI Security",
+    "url": "https://github.com/Gldywn/gatekeeper"
+  },
+  {
+    "key": "hf:Monibee-Fudgekins/gemma-coder",
+    "category": "AI Model",
+    "url": "https://huggingface.co/Monibee-Fudgekins/gemma-coder"
   }
 ]

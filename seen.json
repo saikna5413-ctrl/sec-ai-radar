@@ -816,5 +816,10 @@
   "gh:bormaxi8080/awesome-ats",
   "gh:K2SOsint/Legendary_OSINT",
   "gh:sublime-security/sublime-rules",
-  "gh:ccarter01011/traxagent-plugin"
+  "gh:ccarter01011/traxagent-plugin",
+  "gh:projectdiscovery/nuclei",
+  "gh:projectdiscovery/urlfinder",
+  "gh:HydraDragonAntivirus/HydraDragonAntivirus",
+  "gh:Gldywn/gatekeeper",
+  "hf:Monibee-Fudgekins/gemma-coder"
 ]
