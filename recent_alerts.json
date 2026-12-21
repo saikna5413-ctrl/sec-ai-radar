@@ -1,25 +1,5 @@
 [
   {
-    "key": "gh:CryptoGenNepal/CVE-KEV-RSS",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/CryptoGenNepal/CVE-KEV-RSS"
-  },
-  {
-    "key": "gh:blacklanternsecurity/bbot",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/blacklanternsecurity/bbot"
-  },
-  {
-    "key": "gh:kaifcodec/user-scanner",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/kaifcodec/user-scanner"
-  },
-  {
-    "key": "gh:ArtemioPadilla/watchboard",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/ArtemioPadilla/watchboard"
-  },
-  {
     "key": "hf:m-prabhu/aisecbrain-qwen3.5-4b-cybersecurity-v1",
     "category": "AI Model",
     "url": "https://huggingface.co/m-prabhu/aisecbrain-qwen3.5-4b-cybersecurity-v1"
@@ -498,5 +478,25 @@
     "key": "gh:NoblerWorks-HQ/IRONSIGHT",
     "category": "Recon & OSINT",
     "url": "https://github.com/NoblerWorks-HQ/IRONSIGHT"
+  },
+  {
+    "key": "gh:bormaxi8080/awesome-ats",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/bormaxi8080/awesome-ats"
+  },
+  {
+    "key": "gh:K2SOsint/Legendary_OSINT",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/K2SOsint/Legendary_OSINT"
+  },
+  {
+    "key": "gh:sublime-security/sublime-rules",
+    "category": "Blue Team / Detection",
+    "url": "https://github.com/sublime-security/sublime-rules"
+  },
+  {
+    "key": "gh:ccarter01011/traxagent-plugin",
+    "category": "AI Security",
+    "url": "https://github.com/ccarter01011/traxagent-plugin"
   }
 ]
