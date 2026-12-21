@@ -802,5 +802,11 @@
   "gh:linxinxiaotuanzi/JingJie",
   "gh:cuipengdba/agentsql",
   "gh:athm793/buggie-skill",
-  "hf:Nanthasit/sakthai-coder-1.5b"
+  "hf:Nanthasit/sakthai-coder-1.5b",
+  "gh:elliotwutingfeng/ThreatFox-IOC-IPs",
+  "gh:google/osv-scanner",
+  "gh:logtide-dev/logtide",
+  "gh:sumleo/awesome-astra-side-channel",
+  "hf:StickmanCharles/Aiken-Coder-7B-v1",
+  "hf:StickmanCharles/Aiken-Coder-7B-v1-clean"
 ]

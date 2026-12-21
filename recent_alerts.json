@@ -1,35 +1,5 @@
 [
   {
-    "key": "gh:WhoisFreaks/daily-expired-and-dropped-domains",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/WhoisFreaks/daily-expired-and-dropped-domains"
-  },
-  {
-    "key": "gh:helviojunior/secmatrix",
-    "category": "Blue Team / Detection",
-    "url": "https://github.com/helviojunior/secmatrix"
-  },
-  {
-    "key": "hf:nerun/Triumvirate-Qwopus-MiMo-Ornith-9B-Coder-i1-MTP-GGUF",
-    "category": "AI Model",
-    "url": "https://huggingface.co/nerun/Triumvirate-Qwopus-MiMo-Ornith-9B-Coder-i1-MTP-GGUF"
-  },
-  {
-    "key": "hf:nerun/Qwopus3.5-9B-Coder-i1-MTP-GGUF",
-    "category": "AI Model",
-    "url": "https://huggingface.co/nerun/Qwopus3.5-9B-Coder-i1-MTP-GGUF"
-  },
-  {
-    "key": "gh:expiol/pwnterm",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/expiol/pwnterm"
-  },
-  {
-    "key": "gh:Zerdon-me/CyberCensus",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/Zerdon-me/CyberCensus"
-  },
-  {
     "key": "gh:OpenCTI-Platform/opencti",
     "category": "Recon & OSINT",
     "url": "https://github.com/OpenCTI-Platform/opencti"
@@ -498,5 +468,35 @@
     "key": "hf:Nanthasit/sakthai-coder-1.5b",
     "category": "AI Model",
     "url": "https://huggingface.co/Nanthasit/sakthai-coder-1.5b"
+  },
+  {
+    "key": "gh:elliotwutingfeng/ThreatFox-IOC-IPs",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/elliotwutingfeng/ThreatFox-IOC-IPs"
+  },
+  {
+    "key": "gh:google/osv-scanner",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/google/osv-scanner"
+  },
+  {
+    "key": "gh:logtide-dev/logtide",
+    "category": "Blue Team / Detection",
+    "url": "https://github.com/logtide-dev/logtide"
+  },
+  {
+    "key": "gh:sumleo/awesome-astra-side-channel",
+    "category": "AI Security",
+    "url": "https://github.com/sumleo/awesome-astra-side-channel"
+  },
+  {
+    "key": "hf:StickmanCharles/Aiken-Coder-7B-v1",
+    "category": "AI Model",
+    "url": "https://huggingface.co/StickmanCharles/Aiken-Coder-7B-v1"
+  },
+  {
+    "key": "hf:StickmanCharles/Aiken-Coder-7B-v1-clean",
+    "category": "AI Model",
+    "url": "https://huggingface.co/StickmanCharles/Aiken-Coder-7B-v1-clean"
   }
 ]
