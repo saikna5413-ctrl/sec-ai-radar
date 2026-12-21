@@ -1,25 +1,5 @@
 [
   {
-    "key": "gh:OpenCTI-Platform/opencti",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/OpenCTI-Platform/opencti"
-  },
-  {
-    "key": "gh:BoaThor/CVE-Resources",
-    "category": "Blue Team / Detection",
-    "url": "https://github.com/BoaThor/CVE-Resources"
-  },
-  {
-    "key": "hf:loom-draft/bartowski-Qwen2.5-Coder-7B-Instruct-loom",
-    "category": "AI Model",
-    "url": "https://huggingface.co/loom-draft/bartowski-Qwen2.5-Coder-7B-Instruct-loom"
-  },
-  {
-    "key": "hf:loom-draft/bartowski-Qwen2.5-Coder-7B-Instruct-abliterated-loom",
-    "category": "AI Model",
-    "url": "https://huggingface.co/loom-draft/bartowski-Qwen2.5-Coder-7B-Instruct-abliterated-loom"
-  },
-  {
     "key": "gh:CryptoGenNepal/CVE-KEV-RSS",
     "category": "Red Team / Pentest",
     "url": "https://github.com/CryptoGenNepal/CVE-KEV-RSS"
@@ -498,5 +478,25 @@
     "key": "hf:StickmanCharles/Aiken-Coder-7B-v1-clean",
     "category": "AI Model",
     "url": "https://huggingface.co/StickmanCharles/Aiken-Coder-7B-v1-clean"
+  },
+  {
+    "key": "gh:520cxj/dsh-open",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/520cxj/dsh-open"
+  },
+  {
+    "key": "gh:KeygraphHQ/shannon",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/KeygraphHQ/shannon"
+  },
+  {
+    "key": "gh:Nighty3098/SkyFall",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/Nighty3098/SkyFall"
+  },
+  {
+    "key": "gh:NoblerWorks-HQ/IRONSIGHT",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/NoblerWorks-HQ/IRONSIGHT"
   }
 ]
