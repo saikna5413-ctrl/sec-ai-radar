@@ -1,35 +1,5 @@
 [
   {
-    "key": "gh:Gabson0x/bountyforge",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/Gabson0x/bountyforge"
-  },
-  {
-    "key": "gh:shinthink/blitzstrike",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/shinthink/blitzstrike"
-  },
-  {
-    "key": "gh:pugyy/dxkjailbreak",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/pugyy/dxkjailbreak"
-  },
-  {
-    "key": "gh:SIA-IOTechnology/Kittysploit-framework",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/SIA-IOTechnology/Kittysploit-framework"
-  },
-  {
-    "key": "hf:sw-yam/adaption_rag_security_classifier",
-    "category": "AI Model",
-    "url": "https://huggingface.co/sw-yam/adaption_rag_security_classifier"
-  },
-  {
-    "key": "hf:Nanthasit/sakthai-coder-browser",
-    "category": "AI Model",
-    "url": "https://huggingface.co/Nanthasit/sakthai-coder-browser"
-  },
-  {
     "key": "gh:gy15901580825/Argus",
     "category": "Red Team / Pentest",
     "url": "https://github.com/gy15901580825/Argus"
@@ -498,5 +468,35 @@
     "key": "gh:lsszz2100/VibeHacking",
     "category": "AI Security",
     "url": "https://github.com/lsszz2100/VibeHacking"
+  },
+  {
+    "key": "gh:dreizehnutters/NmapView",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/dreizehnutters/NmapView"
+  },
+  {
+    "key": "gh:abb3rrant/Unkn0wnC2",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/abb3rrant/Unkn0wnC2"
+  },
+  {
+    "key": "gh:TheRealNightmare/nightloom",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/TheRealNightmare/nightloom"
+  },
+  {
+    "key": "gh:phishdestroy/namesilo-evidence",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/phishdestroy/namesilo-evidence"
+  },
+  {
+    "key": "hf:thompson7i/Cybersecurity-BaronLLM_Offensive_Security_LLM_Q6_K_GGUF",
+    "category": "AI Model",
+    "url": "https://huggingface.co/thompson7i/Cybersecurity-BaronLLM_Offensive_Security_LLM_Q6_K_GGUF"
+  },
+  {
+    "key": "hf:nks1097/Inkling-2-Mini-Uncensored-NKS1097_CYBERSECURITY_EDITION-GGUF",
+    "category": "AI Model",
+    "url": "https://huggingface.co/nks1097/Inkling-2-Mini-Uncensored-NKS1097_CYBERSECURITY_EDITION-GGUF"
   }
 ]
