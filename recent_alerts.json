@@ -1,25 +1,5 @@
 [
   {
-    "key": "hf:quanatarabharath17/adaption_web_security_threat_detectio",
-    "category": "AI Model",
-    "url": "https://huggingface.co/quanatarabharath17/adaption_web_security_threat_detectio"
-  },
-  {
-    "key": "gh:Mr-xn/Penetration_Testing_POC",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/Mr-xn/Penetration_Testing_POC"
-  },
-  {
-    "key": "hf:loom-draft/Qwen-Qwen2.5-Coder-1.5B-Instruct-loom",
-    "category": "AI Model",
-    "url": "https://huggingface.co/loom-draft/Qwen-Qwen2.5-Coder-1.5B-Instruct-loom"
-  },
-  {
-    "key": "hf:loom-draft/Qwen-Qwen2.5-Coder-3B-Instruct-loom",
-    "category": "AI Model",
-    "url": "https://huggingface.co/loom-draft/Qwen-Qwen2.5-Coder-3B-Instruct-loom"
-  },
-  {
     "key": "gh:Gabson0x/bountyforge",
     "category": "Red Team / Pentest",
     "url": "https://github.com/Gabson0x/bountyforge"
@@ -498,5 +478,25 @@
     "key": "hf:Outlier-Ai/Yi-Coder-9B-Chat-MLX-4bit",
     "category": "AI Model",
     "url": "https://huggingface.co/Outlier-Ai/Yi-Coder-9B-Chat-MLX-4bit"
+  },
+  {
+    "key": "gh:machine-gun-tt/agy-purge-T",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/machine-gun-tt/agy-purge-T"
+  },
+  {
+    "key": "gh:ThatRetiredDude/ps5-relapse-selfhost",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/ThatRetiredDude/ps5-relapse-selfhost"
+  },
+  {
+    "key": "gh:GotUrBack-Public/MForce-Enhanced-Framework",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/GotUrBack-Public/MForce-Enhanced-Framework"
+  },
+  {
+    "key": "gh:lsszz2100/VibeHacking",
+    "category": "AI Security",
+    "url": "https://github.com/lsszz2100/VibeHacking"
   }
 ]
