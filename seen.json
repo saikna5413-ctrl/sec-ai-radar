@@ -821,5 +821,11 @@
   "gh:projectdiscovery/urlfinder",
   "gh:HydraDragonAntivirus/HydraDragonAntivirus",
   "gh:Gldywn/gatekeeper",
-  "hf:Monibee-Fudgekins/gemma-coder"
+  "hf:Monibee-Fudgekins/gemma-coder",
+  "gh:xplicit-dev/RebirthRoot",
+  "gh:blacklanternsecurity/cloudcheck",
+  "gh:Cyber-Threat-Hunting-Playground/ConvertSigmaRepo2SentinelOnePQ",
+  "gh:Dirgha-AI/dirgha",
+  "hf:Outlier-Ai/Outlier-Code-27B-MLX-4bit",
+  "hf:Outlier-Ai/Yi-Coder-9B-Chat-MLX-4bit"
 ]

@@ -1,35 +1,5 @@
 [
   {
-    "key": "gh:sherlock-project/docs.sherlockproject.org",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/sherlock-project/docs.sherlockproject.org"
-  },
-  {
-    "key": "hf:EthicalSecurity-Agency-ceo/Lily-Cybersecurity-7B-v0.2-GGUF",
-    "category": "AI Model",
-    "url": "https://huggingface.co/EthicalSecurity-Agency-ceo/Lily-Cybersecurity-7B-v0.2-GGUF"
-  },
-  {
-    "key": "hf:EthicalSecurity-Agency-ceo/Qwensploit-V2-4B-CyberSecurity-Qwen3.5-i1-GGUF",
-    "category": "AI Model",
-    "url": "https://huggingface.co/EthicalSecurity-Agency-ceo/Qwensploit-V2-4B-CyberSecurity-Qwen3.5-i1-GGUF"
-  },
-  {
-    "key": "gh:Rullst/Rullst",
-    "category": "AI Security",
-    "url": "https://github.com/Rullst/Rullst"
-  },
-  {
-    "key": "gh:hashgraph-online/hol-guard",
-    "category": "AI Security",
-    "url": "https://github.com/hashgraph-online/hol-guard"
-  },
-  {
-    "key": "hf:EthicalSecurity-Agency-ceo/Qwensploit-V2-9B-CyberSecurity-Qwen3.5-GGUF",
-    "category": "AI Model",
-    "url": "https://huggingface.co/EthicalSecurity-Agency-ceo/Qwensploit-V2-9B-CyberSecurity-Qwen3.5-GGUF"
-  },
-  {
     "key": "hf:quanatarabharath17/adaption_web_security_threat_detectio",
     "category": "AI Model",
     "url": "https://huggingface.co/quanatarabharath17/adaption_web_security_threat_detectio"
@@ -498,5 +468,35 @@
     "key": "hf:Monibee-Fudgekins/gemma-coder",
     "category": "AI Model",
     "url": "https://huggingface.co/Monibee-Fudgekins/gemma-coder"
+  },
+  {
+    "key": "gh:xplicit-dev/RebirthRoot",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/xplicit-dev/RebirthRoot"
+  },
+  {
+    "key": "gh:blacklanternsecurity/cloudcheck",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/blacklanternsecurity/cloudcheck"
+  },
+  {
+    "key": "gh:Cyber-Threat-Hunting-Playground/ConvertSigmaRepo2SentinelOnePQ",
+    "category": "Blue Team / Detection",
+    "url": "https://github.com/Cyber-Threat-Hunting-Playground/ConvertSigmaRepo2SentinelOnePQ"
+  },
+  {
+    "key": "gh:Dirgha-AI/dirgha",
+    "category": "AI Security",
+    "url": "https://github.com/Dirgha-AI/dirgha"
+  },
+  {
+    "key": "hf:Outlier-Ai/Outlier-Code-27B-MLX-4bit",
+    "category": "AI Model",
+    "url": "https://huggingface.co/Outlier-Ai/Outlier-Code-27B-MLX-4bit"
+  },
+  {
+    "key": "hf:Outlier-Ai/Yi-Coder-9B-Chat-MLX-4bit",
+    "category": "AI Model",
+    "url": "https://huggingface.co/Outlier-Ai/Yi-Coder-9B-Chat-MLX-4bit"
   }
 ]
