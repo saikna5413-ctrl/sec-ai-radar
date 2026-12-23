@@ -843,5 +843,10 @@
   "gh:b44x/mir4ge-nginx",
   "gh:MikkoParkkola/nab",
   "hf:Kicaulah/glm-4-security-uncensored",
-  "hf:litert-community/Qwen2.5-Coder-1.5B-Instruct"
+  "hf:litert-community/Qwen2.5-Coder-1.5B-Instruct",
+  "gh:Puliczek/awesome-mcp-security",
+  "gh:onhexgroup/Awesome-Search-Engines-for-Cybersecurity-Researchers",
+  "gh:Cyruschu430/hk-city-monitor",
+  "gh:dedsec1121fk/DedSec-Project",
+  "hf:abdozed/CyberSec-Pentest-3B-GGUF"
 ]

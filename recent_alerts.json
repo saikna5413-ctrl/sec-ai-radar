@@ -1,30 +1,5 @@
 [
   {
-    "key": "gh:adri22235/ps4-suid-scanner",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/adri22235/ps4-suid-scanner"
-  },
-  {
-    "key": "gh:martian56/redcell",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/martian56/redcell"
-  },
-  {
-    "key": "gh:morpheuslord/GPT_Vuln-analyzer",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/morpheuslord/GPT_Vuln-analyzer"
-  },
-  {
-    "key": "gh:laramies/theHarvester",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/laramies/theHarvester"
-  },
-  {
-    "key": "gh:snooppr/shotstars",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/snooppr/shotstars"
-  },
-  {
     "key": "gh:kingcharleslzy-ai/dsh-purge",
     "category": "AI Security",
     "url": "https://github.com/kingcharleslzy-ai/dsh-purge"
@@ -498,5 +473,30 @@
     "key": "hf:litert-community/Qwen2.5-Coder-1.5B-Instruct",
     "category": "AI Model",
     "url": "https://huggingface.co/litert-community/Qwen2.5-Coder-1.5B-Instruct"
+  },
+  {
+    "key": "gh:Puliczek/awesome-mcp-security",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/Puliczek/awesome-mcp-security"
+  },
+  {
+    "key": "gh:onhexgroup/Awesome-Search-Engines-for-Cybersecurity-Researchers",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/onhexgroup/Awesome-Search-Engines-for-Cybersecurity-Researchers"
+  },
+  {
+    "key": "gh:Cyruschu430/hk-city-monitor",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/Cyruschu430/hk-city-monitor"
+  },
+  {
+    "key": "gh:dedsec1121fk/DedSec-Project",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/dedsec1121fk/DedSec-Project"
+  },
+  {
+    "key": "hf:abdozed/CyberSec-Pentest-3B-GGUF",
+    "category": "AI Model",
+    "url": "https://huggingface.co/abdozed/CyberSec-Pentest-3B-GGUF"
   }
 ]
