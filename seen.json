@@ -854,5 +854,11 @@
   "gh:osinttoolsio/Profiler.Me",
   "gh:osinttoolsio/Awesome-Browser-Extensions-for-OSINT",
   "hf:Salem85/security-qwen-lora",
-  "hf:nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink"
+  "hf:nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink",
+  "gh:opena2a-org/hackmyagent",
+  "gh:aiwaf-project/aiwaf",
+  "gh:rix4uni/resolvers",
+  "gh:Hack23/euparliamentmonitor",
+  "hf:Xylolabs/Qwen2.5-Coder-3B-Instruct-NVFP4",
+  "hf:Xylolabs/Qwen2.5-Coder-32B-Instruct-NVFP4"
 ]

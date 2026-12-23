@@ -1,35 +1,5 @@
 [
   {
-    "key": "hf:1bit-MONSTER/Qwen2.5-Coder-7B-Instruct-GGUF-loom",
-    "category": "AI Model",
-    "url": "https://huggingface.co/1bit-MONSTER/Qwen2.5-Coder-7B-Instruct-GGUF-loom"
-  },
-  {
-    "key": "hf:1bit-MONSTER/Qwen2.5-Coder-7B-Instruct-GGUF",
-    "category": "AI Model",
-    "url": "https://huggingface.co/1bit-MONSTER/Qwen2.5-Coder-7B-Instruct-GGUF"
-  },
-  {
-    "key": "gh:bormaxi8080/osint-timeline",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/bormaxi8080/osint-timeline"
-  },
-  {
-    "key": "gh:joe-shenouda/awesome-cyber-skills",
-    "category": "Blue Team / Detection",
-    "url": "https://github.com/joe-shenouda/awesome-cyber-skills"
-  },
-  {
-    "key": "gh:govinargo-labs/cheesedb",
-    "category": "AI Security",
-    "url": "https://github.com/govinargo-labs/cheesedb"
-  },
-  {
-    "key": "gh:radeksixi/laya-as-judge",
-    "category": "AI Security",
-    "url": "https://github.com/radeksixi/laya-as-judge"
-  },
-  {
     "key": "hf:Adel9st/Eldrade-9B-Turkish-Offensive-Cybersecurity-v6",
     "category": "AI Model",
     "url": "https://huggingface.co/Adel9st/Eldrade-9B-Turkish-Offensive-Cybersecurity-v6"
@@ -498,5 +468,35 @@
     "key": "hf:nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink",
     "category": "AI Model",
     "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink"
+  },
+  {
+    "key": "gh:opena2a-org/hackmyagent",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/opena2a-org/hackmyagent"
+  },
+  {
+    "key": "gh:aiwaf-project/aiwaf",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/aiwaf-project/aiwaf"
+  },
+  {
+    "key": "gh:rix4uni/resolvers",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/rix4uni/resolvers"
+  },
+  {
+    "key": "gh:Hack23/euparliamentmonitor",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/Hack23/euparliamentmonitor"
+  },
+  {
+    "key": "hf:Xylolabs/Qwen2.5-Coder-3B-Instruct-NVFP4",
+    "category": "AI Model",
+    "url": "https://huggingface.co/Xylolabs/Qwen2.5-Coder-3B-Instruct-NVFP4"
+  },
+  {
+    "key": "hf:Xylolabs/Qwen2.5-Coder-32B-Instruct-NVFP4",
+    "category": "AI Model",
+    "url": "https://huggingface.co/Xylolabs/Qwen2.5-Coder-32B-Instruct-NVFP4"
   }
 ]
