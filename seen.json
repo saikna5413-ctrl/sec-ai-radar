@@ -848,5 +848,11 @@
   "gh:onhexgroup/Awesome-Search-Engines-for-Cybersecurity-Researchers",
   "gh:Cyruschu430/hk-city-monitor",
   "gh:dedsec1121fk/DedSec-Project",
-  "hf:abdozed/CyberSec-Pentest-3B-GGUF"
+  "hf:abdozed/CyberSec-Pentest-3B-GGUF",
+  "gh:iblamemateus/basedrecon",
+  "gh:icedracon/adhammer",
+  "gh:osinttoolsio/Profiler.Me",
+  "gh:osinttoolsio/Awesome-Browser-Extensions-for-OSINT",
+  "hf:Salem85/security-qwen-lora",
+  "hf:nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink"
 ]

@@ -1,35 +1,5 @@
 [
   {
-    "key": "gh:kingcharleslzy-ai/dsh-purge",
-    "category": "AI Security",
-    "url": "https://github.com/kingcharleslzy-ai/dsh-purge"
-  },
-  {
-    "key": "gh:Donkey0322/JobRadar-AI",
-    "category": "AI Security",
-    "url": "https://github.com/Donkey0322/JobRadar-AI"
-  },
-  {
-    "key": "gh:openhackai/OpenHack",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/openhackai/OpenHack"
-  },
-  {
-    "key": "gh:ITroyeSivan/Saker",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/ITroyeSivan/Saker"
-  },
-  {
-    "key": "gh:zordhalo/runs-on.dev",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/zordhalo/runs-on.dev"
-  },
-  {
-    "key": "gh:Coff0xc/catchclaw",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/Coff0xc/catchclaw"
-  },
-  {
     "key": "hf:1bit-MONSTER/Qwen2.5-Coder-7B-Instruct-GGUF-loom",
     "category": "AI Model",
     "url": "https://huggingface.co/1bit-MONSTER/Qwen2.5-Coder-7B-Instruct-GGUF-loom"
@@ -498,5 +468,35 @@
     "key": "hf:abdozed/CyberSec-Pentest-3B-GGUF",
     "category": "AI Model",
     "url": "https://huggingface.co/abdozed/CyberSec-Pentest-3B-GGUF"
+  },
+  {
+    "key": "gh:iblamemateus/basedrecon",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/iblamemateus/basedrecon"
+  },
+  {
+    "key": "gh:icedracon/adhammer",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/icedracon/adhammer"
+  },
+  {
+    "key": "gh:osinttoolsio/Profiler.Me",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/osinttoolsio/Profiler.Me"
+  },
+  {
+    "key": "gh:osinttoolsio/Awesome-Browser-Extensions-for-OSINT",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/osinttoolsio/Awesome-Browser-Extensions-for-OSINT"
+  },
+  {
+    "key": "hf:Salem85/security-qwen-lora",
+    "category": "AI Model",
+    "url": "https://huggingface.co/Salem85/security-qwen-lora"
+  },
+  {
+    "key": "hf:nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink",
+    "category": "AI Model",
+    "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink"
   }
 ]
