@@ -1,35 +1,5 @@
 [
   {
-    "key": "gh:gy15901580825/Argus",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/gy15901580825/Argus"
-  },
-  {
-    "key": "gh:msoedov/agentic_security",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/msoedov/agentic_security"
-  },
-  {
-    "key": "gh:samugit83/redamon",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/samugit83/redamon"
-  },
-  {
-    "key": "gh:projectdiscovery/uncover",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/projectdiscovery/uncover"
-  },
-  {
-    "key": "hf:OpenInline/Qwen2.5-Coder-7B-Java-FIM-MLX-4bit",
-    "category": "AI Model",
-    "url": "https://huggingface.co/OpenInline/Qwen2.5-Coder-7B-Java-FIM-MLX-4bit"
-  },
-  {
-    "key": "hf:OpenInline/Qwen2.5-Coder-7B-Java-FIM-GGUF",
-    "category": "AI Model",
-    "url": "https://huggingface.co/OpenInline/Qwen2.5-Coder-7B-Java-FIM-GGUF"
-  },
-  {
     "key": "gh:adri22235/ps4-suid-scanner",
     "category": "Red Team / Pentest",
     "url": "https://github.com/adri22235/ps4-suid-scanner"
@@ -498,5 +468,35 @@
     "key": "hf:nks1097/Inkling-2-Mini-Uncensored-NKS1097_CYBERSECURITY_EDITION-GGUF",
     "category": "AI Model",
     "url": "https://huggingface.co/nks1097/Inkling-2-Mini-Uncensored-NKS1097_CYBERSECURITY_EDITION-GGUF"
+  },
+  {
+    "key": "gh:aelew/lookup.tools",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/aelew/lookup.tools"
+  },
+  {
+    "key": "gh:nyudenkov/pysentry",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/nyudenkov/pysentry"
+  },
+  {
+    "key": "gh:b44x/mir4ge-nginx",
+    "category": "Blue Team / Detection",
+    "url": "https://github.com/b44x/mir4ge-nginx"
+  },
+  {
+    "key": "gh:MikkoParkkola/nab",
+    "category": "AI Security",
+    "url": "https://github.com/MikkoParkkola/nab"
+  },
+  {
+    "key": "hf:Kicaulah/glm-4-security-uncensored",
+    "category": "AI Model",
+    "url": "https://huggingface.co/Kicaulah/glm-4-security-uncensored"
+  },
+  {
+    "key": "hf:litert-community/Qwen2.5-Coder-1.5B-Instruct",
+    "category": "AI Model",
+    "url": "https://huggingface.co/litert-community/Qwen2.5-Coder-1.5B-Instruct"
   }
 ]

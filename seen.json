@@ -837,5 +837,11 @@
   "gh:TheRealNightmare/nightloom",
   "gh:phishdestroy/namesilo-evidence",
   "hf:thompson7i/Cybersecurity-BaronLLM_Offensive_Security_LLM_Q6_K_GGUF",
-  "hf:nks1097/Inkling-2-Mini-Uncensored-NKS1097_CYBERSECURITY_EDITION-GGUF"
+  "hf:nks1097/Inkling-2-Mini-Uncensored-NKS1097_CYBERSECURITY_EDITION-GGUF",
+  "gh:aelew/lookup.tools",
+  "gh:nyudenkov/pysentry",
+  "gh:b44x/mir4ge-nginx",
+  "gh:MikkoParkkola/nab",
+  "hf:Kicaulah/glm-4-security-uncensored",
+  "hf:litert-community/Qwen2.5-Coder-1.5B-Instruct"
 ]
