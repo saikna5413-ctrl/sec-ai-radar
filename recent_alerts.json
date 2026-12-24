@@ -1,30 +1,5 @@
 [
   {
-    "key": "gh:ARPSyndicate/awesome-intelligence",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/ARPSyndicate/awesome-intelligence"
-  },
-  {
-    "key": "gh:Purp1eW0lf/Blue-Team-Notes",
-    "category": "Blue Team / Detection",
-    "url": "https://github.com/Purp1eW0lf/Blue-Team-Notes"
-  },
-  {
-    "key": "hf:loom-draft/ccore-Qwen3.5-4B-3D-Coder-loom",
-    "category": "AI Model",
-    "url": "https://huggingface.co/loom-draft/ccore-Qwen3.5-4B-3D-Coder-loom"
-  },
-  {
-    "key": "hf:loom-draft/bartowski-Qwen_Qwen3-Coder-Next-loom",
-    "category": "AI Model",
-    "url": "https://huggingface.co/loom-draft/bartowski-Qwen_Qwen3-Coder-Next-loom"
-  },
-  {
-    "key": "gh:Strategic-Automation/violin",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/Strategic-Automation/violin"
-  },
-  {
     "key": "gh:0xDanielLopez/phishing_kits",
     "category": "Recon & OSINT",
     "url": "https://github.com/0xDanielLopez/phishing_kits"
@@ -498,5 +473,30 @@
     "key": "hf:Neurobrix/Qwen2.5-Coder-7B-Instruct-nbx",
     "category": "AI Model",
     "url": "https://huggingface.co/Neurobrix/Qwen2.5-Coder-7B-Instruct-nbx"
+  },
+  {
+    "key": "gh:mirazbakis/AltLoad",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/mirazbakis/AltLoad"
+  },
+  {
+    "key": "gh:Mr-Destroyer/ZimZilla",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/Mr-Destroyer/ZimZilla"
+  },
+  {
+    "key": "gh:adops-tool/awesome-lead-generation",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/adops-tool/awesome-lead-generation"
+  },
+  {
+    "key": "gh:mitchellkrogza/apache-ultimate-bad-bot-blocker",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/mitchellkrogza/apache-ultimate-bad-bot-blocker"
+  },
+  {
+    "key": "hf:tomcupr/DeepSeek-V4.1-Flash-1214-Surgical-Code-Patch",
+    "category": "AI Model",
+    "url": "https://huggingface.co/tomcupr/DeepSeek-V4.1-Flash-1214-Surgical-Code-Patch"
   }
 ]

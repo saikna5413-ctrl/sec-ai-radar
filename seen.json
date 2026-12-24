@@ -870,5 +870,10 @@
   "gh:cipher387/API-s-for-OSINT",
   "gh:johnnyliat/IP-Checkup",
   "hf:zenlm/zen7-coder-35b-a3b-nvfp4",
-  "hf:Neurobrix/Qwen2.5-Coder-7B-Instruct-nbx"
+  "hf:Neurobrix/Qwen2.5-Coder-7B-Instruct-nbx",
+  "gh:mirazbakis/AltLoad",
+  "gh:Mr-Destroyer/ZimZilla",
+  "gh:adops-tool/awesome-lead-generation",
+  "gh:mitchellkrogza/apache-ultimate-bad-bot-blocker",
+  "hf:tomcupr/DeepSeek-V4.1-Flash-1214-Surgical-Code-Patch"
 ]
