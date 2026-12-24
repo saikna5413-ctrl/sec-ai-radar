@@ -1,25 +1,5 @@
 [
   {
-    "key": "hf:Adel9st/Eldrade-9B-Turkish-Offensive-Cybersecurity-v6",
-    "category": "AI Model",
-    "url": "https://huggingface.co/Adel9st/Eldrade-9B-Turkish-Offensive-Cybersecurity-v6"
-  },
-  {
-    "key": "hf:deadpoolraj/adaption_rust_security_patches_augmen",
-    "category": "AI Model",
-    "url": "https://huggingface.co/deadpoolraj/adaption_rust_security_patches_augmen"
-  },
-  {
-    "key": "gh:hahwul/gori",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/hahwul/gori"
-  },
-  {
-    "key": "gh:hoangtuvungcao/proxvn_tunnel_full",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/hoangtuvungcao/proxvn_tunnel_full"
-  },
-  {
     "key": "gh:ayxkaddd/Osint-ToolKit",
     "category": "Recon & OSINT",
     "url": "https://github.com/ayxkaddd/Osint-ToolKit"
@@ -498,5 +478,25 @@
     "key": "hf:Xylolabs/Qwen2.5-Coder-32B-Instruct-NVFP4",
     "category": "AI Model",
     "url": "https://huggingface.co/Xylolabs/Qwen2.5-Coder-32B-Instruct-NVFP4"
+  },
+  {
+    "key": "gh:dhicoc/dsh-reverse-skill",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/dhicoc/dsh-reverse-skill"
+  },
+  {
+    "key": "gh:fthomasella/gatenx",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/fthomasella/gatenx"
+  },
+  {
+    "key": "gh:hongyuanyu/JANUS",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/hongyuanyu/JANUS"
+  },
+  {
+    "key": "gh:ipverse/as-metadata",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/ipverse/as-metadata"
   }
 ]

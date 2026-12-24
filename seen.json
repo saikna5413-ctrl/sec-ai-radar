@@ -860,5 +860,9 @@
   "gh:rix4uni/resolvers",
   "gh:Hack23/euparliamentmonitor",
   "hf:Xylolabs/Qwen2.5-Coder-3B-Instruct-NVFP4",
-  "hf:Xylolabs/Qwen2.5-Coder-32B-Instruct-NVFP4"
+  "hf:Xylolabs/Qwen2.5-Coder-32B-Instruct-NVFP4",
+  "gh:dhicoc/dsh-reverse-skill",
+  "gh:fthomasella/gatenx",
+  "gh:hongyuanyu/JANUS",
+  "gh:ipverse/as-metadata"
 ]
