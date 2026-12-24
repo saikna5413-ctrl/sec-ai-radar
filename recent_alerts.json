@@ -1,35 +1,5 @@
 [
   {
-    "key": "gh:ayxkaddd/Osint-ToolKit",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/ayxkaddd/Osint-ToolKit"
-  },
-  {
-    "key": "gh:Manimohan05/SG13G2_2.4GHz_LC_VCO_FPLL",
-    "category": "Blue Team / Detection",
-    "url": "https://github.com/Manimohan05/SG13G2_2.4GHz_LC_VCO_FPLL"
-  },
-  {
-    "key": "hf:Nanthasit/sakthai-coder-browser-lora",
-    "category": "AI Model",
-    "url": "https://huggingface.co/Nanthasit/sakthai-coder-browser-lora"
-  },
-  {
-    "key": "hf:loom-draft/DavidAU-Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-NEO-CODE-D-e19e28a7-loom",
-    "category": "AI Model",
-    "url": "https://huggingface.co/loom-draft/DavidAU-Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-NEO-CODE-D-e19e28a7-loom"
-  },
-  {
-    "key": "gh:Decurity/semgrep-smart-contracts",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/Decurity/semgrep-smart-contracts"
-  },
-  {
-    "key": "gh:fkmrshl/dark-nexus",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/fkmrshl/dark-nexus"
-  },
-  {
     "key": "gh:ARPSyndicate/awesome-intelligence",
     "category": "Recon & OSINT",
     "url": "https://github.com/ARPSyndicate/awesome-intelligence"
@@ -498,5 +468,35 @@
     "key": "gh:ipverse/as-metadata",
     "category": "Recon & OSINT",
     "url": "https://github.com/ipverse/as-metadata"
+  },
+  {
+    "key": "gh:MBoretto/telegram-bot-vue-wep-app",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/MBoretto/telegram-bot-vue-wep-app"
+  },
+  {
+    "key": "gh:GamehunterKaan/AutoPWN-Suite",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/GamehunterKaan/AutoPWN-Suite"
+  },
+  {
+    "key": "gh:cipher387/API-s-for-OSINT",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/cipher387/API-s-for-OSINT"
+  },
+  {
+    "key": "gh:johnnyliat/IP-Checkup",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/johnnyliat/IP-Checkup"
+  },
+  {
+    "key": "hf:zenlm/zen7-coder-35b-a3b-nvfp4",
+    "category": "AI Model",
+    "url": "https://huggingface.co/zenlm/zen7-coder-35b-a3b-nvfp4"
+  },
+  {
+    "key": "hf:Neurobrix/Qwen2.5-Coder-7B-Instruct-nbx",
+    "category": "AI Model",
+    "url": "https://huggingface.co/Neurobrix/Qwen2.5-Coder-7B-Instruct-nbx"
   }
 ]

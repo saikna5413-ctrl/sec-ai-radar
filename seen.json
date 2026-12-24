@@ -864,5 +864,11 @@
   "gh:dhicoc/dsh-reverse-skill",
   "gh:fthomasella/gatenx",
   "gh:hongyuanyu/JANUS",
-  "gh:ipverse/as-metadata"
+  "gh:ipverse/as-metadata",
+  "gh:MBoretto/telegram-bot-vue-wep-app",
+  "gh:GamehunterKaan/AutoPWN-Suite",
+  "gh:cipher387/API-s-for-OSINT",
+  "gh:johnnyliat/IP-Checkup",
+  "hf:zenlm/zen7-coder-35b-a3b-nvfp4",
+  "hf:Neurobrix/Qwen2.5-Coder-7B-Instruct-nbx"
 ]
