@@ -1,35 +1,5 @@
 [
   {
-    "key": "gh:0xDanielLopez/phishing_kits",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/0xDanielLopez/phishing_kits"
-  },
-  {
-    "key": "gh:docxology/CogSecSkills",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/docxology/CogSecSkills"
-  },
-  {
-    "key": "gh:seedon198/Farsight",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/seedon198/Farsight"
-  },
-  {
-    "key": "hf:loom-draft/ggml-org-Qwen3-Coder-30B-A3B-Instruct-loom",
-    "category": "AI Model",
-    "url": "https://huggingface.co/loom-draft/ggml-org-Qwen3-Coder-30B-A3B-Instruct-loom"
-  },
-  {
-    "key": "gh:m14r41/PentestingEverything",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/m14r41/PentestingEverything"
-  },
-  {
-    "key": "gh:mito753/Kernel-Exploit-Dojo",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/mito753/Kernel-Exploit-Dojo"
-  },
-  {
     "key": "gh:tjnel/certgraveyard_yara",
     "category": "Blue Team / Detection",
     "url": "https://github.com/tjnel/certgraveyard_yara"
@@ -498,5 +468,35 @@
     "key": "hf:tomcupr/DeepSeek-V4.1-Flash-1214-Surgical-Code-Patch",
     "category": "AI Model",
     "url": "https://huggingface.co/tomcupr/DeepSeek-V4.1-Flash-1214-Surgical-Code-Patch"
+  },
+  {
+    "key": "gh:Goochbeater/Spiritual-Spell-Red-Teaming",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/Goochbeater/Spiritual-Spell-Red-Teaming"
+  },
+  {
+    "key": "gh:jfreemansh/Anonproxy",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/jfreemansh/Anonproxy"
+  },
+  {
+    "key": "gh:yashab-cyber/HackerGpt",
+    "category": "AI Security",
+    "url": "https://github.com/yashab-cyber/HackerGpt"
+  },
+  {
+    "key": "gh:GustavoBaranda/chatflow-agent",
+    "category": "AI Security",
+    "url": "https://github.com/GustavoBaranda/chatflow-agent"
+  },
+  {
+    "key": "hf:DevQuasar-15/JetBrains.deepseek-coder-1.3B-kexer-GGUF",
+    "category": "AI Model",
+    "url": "https://huggingface.co/DevQuasar-15/JetBrains.deepseek-coder-1.3B-kexer-GGUF"
+  },
+  {
+    "key": "hf:DevQuasar-15/JetBrains.deepseek-coder-6.7B-kexer-GGUF",
+    "category": "AI Model",
+    "url": "https://huggingface.co/DevQuasar-15/JetBrains.deepseek-coder-6.7B-kexer-GGUF"
   }
 ]
