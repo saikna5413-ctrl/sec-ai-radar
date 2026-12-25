@@ -1,35 +1,5 @@
 [
   {
-    "key": "hf:ambitionmagician/drbrentallenjensen-cybersecurity",
-    "category": "AI Model",
-    "url": "https://huggingface.co/ambitionmagician/drbrentallenjensen-cybersecurity"
-  },
-  {
-    "key": "hf:nks1097/Muse-Glimmer-1.5-30B-Uncensored-NKS1097_CYBERSECURITY_EDITION-GGUF",
-    "category": "AI Model",
-    "url": "https://huggingface.co/nks1097/Muse-Glimmer-1.5-30B-Uncensored-NKS1097_CYBERSECURITY_EDITION-GGUF"
-  },
-  {
-    "key": "gh:webxos/phalanx",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/webxos/phalanx"
-  },
-  {
-    "key": "gh:google/goonami-scanner",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/google/goonami-scanner"
-  },
-  {
-    "key": "gh:owasp-amass/amass",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/owasp-amass/amass"
-  },
-  {
-    "key": "gh:cirosantilli/cia-2010-websites-dump",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/cirosantilli/cia-2010-websites-dump"
-  },
-  {
     "key": "hf:bangbangbabe87/Qwen3.5-4B-Security-GGUF-public",
     "category": "AI Model",
     "url": "https://huggingface.co/bangbangbabe87/Qwen3.5-4B-Security-GGUF-public"
@@ -498,5 +468,35 @@
     "key": "gh:guard-spec/guard-spec",
     "category": "AI Security",
     "url": "https://github.com/guard-spec/guard-spec"
+  },
+  {
+    "key": "gh:xalgorix/xalgorix",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/xalgorix/xalgorix"
+  },
+  {
+    "key": "gh:OWASP/DockSec",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/OWASP/DockSec"
+  },
+  {
+    "key": "gh:sudoHG/AskKey",
+    "category": "AI Security",
+    "url": "https://github.com/sudoHG/AskKey"
+  },
+  {
+    "key": "gh:ancientcomputing/locallm",
+    "category": "AI Security",
+    "url": "https://github.com/ancientcomputing/locallm"
+  },
+  {
+    "key": "hf:divinetribe/Huihui-Qwen3-Coder-Next-Opus-4.6-Reasoning-Distilled-abliterated-4bit-mlx",
+    "category": "AI Model",
+    "url": "https://huggingface.co/divinetribe/Huihui-Qwen3-Coder-Next-Opus-4.6-Reasoning-Distilled-abliterated-4bit-mlx"
+  },
+  {
+    "key": "hf:Xylolabs/KAT-Coder-V2.5-Dev-GGUF",
+    "category": "AI Model",
+    "url": "https://huggingface.co/Xylolabs/KAT-Coder-V2.5-Dev-GGUF"
   }
 ]

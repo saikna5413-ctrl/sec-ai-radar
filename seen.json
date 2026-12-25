@@ -889,5 +889,11 @@
   "gh:Pwnzer0tt1/exploitfarm",
   "gh:aleksey-hoffman/sigma-file-manager",
   "gh:hookprobe/hookprobe",
-  "gh:guard-spec/guard-spec"
+  "gh:guard-spec/guard-spec",
+  "gh:xalgorix/xalgorix",
+  "gh:OWASP/DockSec",
+  "gh:sudoHG/AskKey",
+  "gh:ancientcomputing/locallm",
+  "hf:divinetribe/Huihui-Qwen3-Coder-Next-Opus-4.6-Reasoning-Distilled-abliterated-4bit-mlx",
+  "hf:Xylolabs/KAT-Coder-V2.5-Dev-GGUF"
 ]
