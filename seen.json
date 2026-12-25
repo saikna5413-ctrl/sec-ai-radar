@@ -895,5 +895,9 @@
   "gh:sudoHG/AskKey",
   "gh:ancientcomputing/locallm",
   "hf:divinetribe/Huihui-Qwen3-Coder-Next-Opus-4.6-Reasoning-Distilled-abliterated-4bit-mlx",
-  "hf:Xylolabs/KAT-Coder-V2.5-Dev-GGUF"
+  "hf:Xylolabs/KAT-Coder-V2.5-Dev-GGUF",
+  "gh:0xP4X/drogonclaw",
+  "gh:FrizzleM/SideInstaller",
+  "gh:f1lby/p2pblocklists",
+  "gh:vthib/boreal"
 ]

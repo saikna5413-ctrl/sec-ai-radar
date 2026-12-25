@@ -1,25 +1,5 @@
 [
   {
-    "key": "hf:bangbangbabe87/Qwen3.5-4B-Security-GGUF-public",
-    "category": "AI Model",
-    "url": "https://huggingface.co/bangbangbabe87/Qwen3.5-4B-Security-GGUF-public"
-  },
-  {
-    "key": "hf:seenuvasan1947/adaption_security_alert_triage",
-    "category": "AI Model",
-    "url": "https://huggingface.co/seenuvasan1947/adaption_security_alert_triage"
-  },
-  {
-    "key": "gh:werpon2k16/swiss-knife",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/werpon2k16/swiss-knife"
-  },
-  {
-    "key": "gh:linxinxiaotuanzi/JingJie",
-    "category": "Blue Team / Detection",
-    "url": "https://github.com/linxinxiaotuanzi/JingJie"
-  },
-  {
     "key": "gh:cuipengdba/agentsql",
     "category": "AI Security",
     "url": "https://github.com/cuipengdba/agentsql"
@@ -498,5 +478,25 @@
     "key": "hf:Xylolabs/KAT-Coder-V2.5-Dev-GGUF",
     "category": "AI Model",
     "url": "https://huggingface.co/Xylolabs/KAT-Coder-V2.5-Dev-GGUF"
+  },
+  {
+    "key": "gh:0xP4X/drogonclaw",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/0xP4X/drogonclaw"
+  },
+  {
+    "key": "gh:FrizzleM/SideInstaller",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/FrizzleM/SideInstaller"
+  },
+  {
+    "key": "gh:f1lby/p2pblocklists",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/f1lby/p2pblocklists"
+  },
+  {
+    "key": "gh:vthib/boreal",
+    "category": "Blue Team / Detection",
+    "url": "https://github.com/vthib/boreal"
   }
 ]
