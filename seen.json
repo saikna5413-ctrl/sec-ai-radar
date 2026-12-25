@@ -881,5 +881,9 @@
   "gh:yashab-cyber/HackerGpt",
   "gh:GustavoBaranda/chatflow-agent",
   "hf:DevQuasar-15/JetBrains.deepseek-coder-1.3B-kexer-GGUF",
-  "hf:DevQuasar-15/JetBrains.deepseek-coder-6.7B-kexer-GGUF"
+  "hf:DevQuasar-15/JetBrains.deepseek-coder-6.7B-kexer-GGUF",
+  "gh:Omar-tamerr/HorusEye",
+  "gh:ipverse/as-ip-blocks",
+  "gh:AnonCatalyst/Ominis-OSINT",
+  "gh:ninadphalak/LLM-Shield-Proxy"
 ]

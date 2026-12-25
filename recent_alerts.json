@@ -1,25 +1,5 @@
 [
   {
-    "key": "gh:tjnel/certgraveyard_yara",
-    "category": "Blue Team / Detection",
-    "url": "https://github.com/tjnel/certgraveyard_yara"
-  },
-  {
-    "key": "gh:yagobski/agentleak",
-    "category": "AI Security",
-    "url": "https://github.com/yagobski/agentleak"
-  },
-  {
-    "key": "hf:Shockem/Qwen3.8-27b-Terse-Coder-Basalt",
-    "category": "AI Model",
-    "url": "https://huggingface.co/Shockem/Qwen3.8-27b-Terse-Coder-Basalt"
-  },
-  {
-    "key": "hf:Shockem/Qwen3.8-27b-Terse-Coder-GGUF",
-    "category": "AI Model",
-    "url": "https://huggingface.co/Shockem/Qwen3.8-27b-Terse-Coder-GGUF"
-  },
-  {
     "key": "gh:BullsEye0/exploit-eye",
     "category": "Red Team / Pentest",
     "url": "https://github.com/BullsEye0/exploit-eye"
@@ -498,5 +478,25 @@
     "key": "hf:DevQuasar-15/JetBrains.deepseek-coder-6.7B-kexer-GGUF",
     "category": "AI Model",
     "url": "https://huggingface.co/DevQuasar-15/JetBrains.deepseek-coder-6.7B-kexer-GGUF"
+  },
+  {
+    "key": "gh:Omar-tamerr/HorusEye",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/Omar-tamerr/HorusEye"
+  },
+  {
+    "key": "gh:ipverse/as-ip-blocks",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/ipverse/as-ip-blocks"
+  },
+  {
+    "key": "gh:AnonCatalyst/Ominis-OSINT",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/AnonCatalyst/Ominis-OSINT"
+  },
+  {
+    "key": "gh:ninadphalak/LLM-Shield-Proxy",
+    "category": "AI Security",
+    "url": "https://github.com/ninadphalak/LLM-Shield-Proxy"
   }
 ]
