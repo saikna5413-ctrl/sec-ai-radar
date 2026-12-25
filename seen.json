@@ -885,5 +885,9 @@
   "gh:Omar-tamerr/HorusEye",
   "gh:ipverse/as-ip-blocks",
   "gh:AnonCatalyst/Ominis-OSINT",
-  "gh:ninadphalak/LLM-Shield-Proxy"
+  "gh:ninadphalak/LLM-Shield-Proxy",
+  "gh:Pwnzer0tt1/exploitfarm",
+  "gh:aleksey-hoffman/sigma-file-manager",
+  "gh:hookprobe/hookprobe",
+  "gh:guard-spec/guard-spec"
 ]

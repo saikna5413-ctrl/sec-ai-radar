@@ -1,25 +1,5 @@
 [
   {
-    "key": "gh:BullsEye0/exploit-eye",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/BullsEye0/exploit-eye"
-  },
-  {
-    "key": "gh:BuFuuu/shiftgrid",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/BuFuuu/shiftgrid"
-  },
-  {
-    "key": "gh:rndinfosecguy/Scavenger",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/rndinfosecguy/Scavenger"
-  },
-  {
-    "key": "gh:feedphantom/InfoHunter",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/feedphantom/InfoHunter"
-  },
-  {
     "key": "hf:ambitionmagician/drbrentallenjensen-cybersecurity",
     "category": "AI Model",
     "url": "https://huggingface.co/ambitionmagician/drbrentallenjensen-cybersecurity"
@@ -498,5 +478,25 @@
     "key": "gh:ninadphalak/LLM-Shield-Proxy",
     "category": "AI Security",
     "url": "https://github.com/ninadphalak/LLM-Shield-Proxy"
+  },
+  {
+    "key": "gh:Pwnzer0tt1/exploitfarm",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/Pwnzer0tt1/exploitfarm"
+  },
+  {
+    "key": "gh:aleksey-hoffman/sigma-file-manager",
+    "category": "Blue Team / Detection",
+    "url": "https://github.com/aleksey-hoffman/sigma-file-manager"
+  },
+  {
+    "key": "gh:hookprobe/hookprobe",
+    "category": "AI Security",
+    "url": "https://github.com/hookprobe/hookprobe"
+  },
+  {
+    "key": "gh:guard-spec/guard-spec",
+    "category": "AI Security",
+    "url": "https://github.com/guard-spec/guard-spec"
   }
 ]
