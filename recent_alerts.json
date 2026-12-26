@@ -1,35 +1,5 @@
 [
   {
-    "key": "gh:Nighty3098/SkyFall",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/Nighty3098/SkyFall"
-  },
-  {
-    "key": "gh:NoblerWorks-HQ/IRONSIGHT",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/NoblerWorks-HQ/IRONSIGHT"
-  },
-  {
-    "key": "gh:bormaxi8080/awesome-ats",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/bormaxi8080/awesome-ats"
-  },
-  {
-    "key": "gh:K2SOsint/Legendary_OSINT",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/K2SOsint/Legendary_OSINT"
-  },
-  {
-    "key": "gh:sublime-security/sublime-rules",
-    "category": "Blue Team / Detection",
-    "url": "https://github.com/sublime-security/sublime-rules"
-  },
-  {
-    "key": "gh:ccarter01011/traxagent-plugin",
-    "category": "AI Security",
-    "url": "https://github.com/ccarter01011/traxagent-plugin"
-  },
-  {
     "key": "gh:projectdiscovery/nuclei",
     "category": "Recon & OSINT",
     "url": "https://github.com/projectdiscovery/nuclei"
@@ -498,5 +468,35 @@
     "key": "hf:ManniX-ITA/Qwen4-27B-A3B-Coder-Ternary-GGUF",
     "category": "AI Model",
     "url": "https://huggingface.co/ManniX-ITA/Qwen4-27B-A3B-Coder-Ternary-GGUF"
+  },
+  {
+    "key": "gh:Ping-2o/lara-f2",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/Ping-2o/lara-f2"
+  },
+  {
+    "key": "gh:web3wizzz/qanary",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/web3wizzz/qanary"
+  },
+  {
+    "key": "gh:akasecurity/aka-claude-tools",
+    "category": "AI Security",
+    "url": "https://github.com/akasecurity/aka-claude-tools"
+  },
+  {
+    "key": "gh:VisionAIx/agentrypoint",
+    "category": "AI Security",
+    "url": "https://github.com/VisionAIx/agentrypoint"
+  },
+  {
+    "key": "hf:blockchainappfactory/smart-contract-security-model",
+    "category": "AI Model",
+    "url": "https://huggingface.co/blockchainappfactory/smart-contract-security-model"
+  },
+  {
+    "key": "hf:mangaba-ai/Mangaba-Qwen3-Coder-30B-A3B-GGUF",
+    "category": "AI Model",
+    "url": "https://huggingface.co/mangaba-ai/Mangaba-Qwen3-Coder-30B-A3B-GGUF"
   }
 ]
