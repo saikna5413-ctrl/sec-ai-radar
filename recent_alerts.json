@@ -1,30 +1,5 @@
 [
   {
-    "key": "gh:sumleo/awesome-astra-side-channel",
-    "category": "AI Security",
-    "url": "https://github.com/sumleo/awesome-astra-side-channel"
-  },
-  {
-    "key": "hf:StickmanCharles/Aiken-Coder-7B-v1",
-    "category": "AI Model",
-    "url": "https://huggingface.co/StickmanCharles/Aiken-Coder-7B-v1"
-  },
-  {
-    "key": "hf:StickmanCharles/Aiken-Coder-7B-v1-clean",
-    "category": "AI Model",
-    "url": "https://huggingface.co/StickmanCharles/Aiken-Coder-7B-v1-clean"
-  },
-  {
-    "key": "gh:520cxj/dsh-open",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/520cxj/dsh-open"
-  },
-  {
-    "key": "gh:KeygraphHQ/shannon",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/KeygraphHQ/shannon"
-  },
-  {
     "key": "gh:Nighty3098/SkyFall",
     "category": "Recon & OSINT",
     "url": "https://github.com/Nighty3098/SkyFall"
@@ -498,5 +473,30 @@
     "key": "hf:EvaryxTechnologies/Evaryx-Vortex-Coder-7B",
     "category": "AI Model",
     "url": "https://huggingface.co/EvaryxTechnologies/Evaryx-Vortex-Coder-7B"
+  },
+  {
+    "key": "gh:priaansh-gupta/beast-search",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/priaansh-gupta/beast-search"
+  },
+  {
+    "key": "gh:toprakahmetaydogmus/TZeroAlgorithm",
+    "category": "AI Security",
+    "url": "https://github.com/toprakahmetaydogmus/TZeroAlgorithm"
+  },
+  {
+    "key": "gh:TGYD-helige/pi",
+    "category": "AI Security",
+    "url": "https://github.com/TGYD-helige/pi"
+  },
+  {
+    "key": "gh:openai/codex-security",
+    "category": "AI Security",
+    "url": "https://github.com/openai/codex-security"
+  },
+  {
+    "key": "hf:ManniX-ITA/Qwen4-27B-A3B-Coder-Ternary-GGUF",
+    "category": "AI Model",
+    "url": "https://huggingface.co/ManniX-ITA/Qwen4-27B-A3B-Coder-Ternary-GGUF"
   }
 ]
