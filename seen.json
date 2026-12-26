@@ -916,5 +916,10 @@
   "gh:akasecurity/aka-claude-tools",
   "gh:VisionAIx/agentrypoint",
   "hf:blockchainappfactory/smart-contract-security-model",
-  "hf:mangaba-ai/Mangaba-Qwen3-Coder-30B-A3B-GGUF"
+  "hf:mangaba-ai/Mangaba-Qwen3-Coder-30B-A3B-GGUF",
+  "gh:YZBRH/keyrealm",
+  "gh:tg12/phantomtide",
+  "gh:tg12/phantomstars",
+  "gh:projectdiscovery/subfinder",
+  "hf:Timu-code/hahoe-ko-pii-ner"
 ]

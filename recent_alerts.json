@@ -1,30 +1,5 @@
 [
   {
-    "key": "gh:projectdiscovery/nuclei",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/projectdiscovery/nuclei"
-  },
-  {
-    "key": "gh:projectdiscovery/urlfinder",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/projectdiscovery/urlfinder"
-  },
-  {
-    "key": "gh:HydraDragonAntivirus/HydraDragonAntivirus",
-    "category": "Blue Team / Detection",
-    "url": "https://github.com/HydraDragonAntivirus/HydraDragonAntivirus"
-  },
-  {
-    "key": "gh:Gldywn/gatekeeper",
-    "category": "AI Security",
-    "url": "https://github.com/Gldywn/gatekeeper"
-  },
-  {
-    "key": "hf:Monibee-Fudgekins/gemma-coder",
-    "category": "AI Model",
-    "url": "https://huggingface.co/Monibee-Fudgekins/gemma-coder"
-  },
-  {
     "key": "gh:xplicit-dev/RebirthRoot",
     "category": "Red Team / Pentest",
     "url": "https://github.com/xplicit-dev/RebirthRoot"
@@ -498,5 +473,30 @@
     "key": "hf:mangaba-ai/Mangaba-Qwen3-Coder-30B-A3B-GGUF",
     "category": "AI Model",
     "url": "https://huggingface.co/mangaba-ai/Mangaba-Qwen3-Coder-30B-A3B-GGUF"
+  },
+  {
+    "key": "gh:YZBRH/keyrealm",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/YZBRH/keyrealm"
+  },
+  {
+    "key": "gh:tg12/phantomtide",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/tg12/phantomtide"
+  },
+  {
+    "key": "gh:tg12/phantomstars",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/tg12/phantomstars"
+  },
+  {
+    "key": "gh:projectdiscovery/subfinder",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/projectdiscovery/subfinder"
+  },
+  {
+    "key": "hf:Timu-code/hahoe-ko-pii-ner",
+    "category": "AI Model",
+    "url": "https://huggingface.co/Timu-code/hahoe-ko-pii-ner"
   }
 ]
