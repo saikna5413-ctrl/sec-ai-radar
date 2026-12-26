@@ -1,35 +1,5 @@
 [
   {
-    "key": "gh:cuipengdba/agentsql",
-    "category": "AI Security",
-    "url": "https://github.com/cuipengdba/agentsql"
-  },
-  {
-    "key": "gh:athm793/buggie-skill",
-    "category": "AI Security",
-    "url": "https://github.com/athm793/buggie-skill"
-  },
-  {
-    "key": "hf:Nanthasit/sakthai-coder-1.5b",
-    "category": "AI Model",
-    "url": "https://huggingface.co/Nanthasit/sakthai-coder-1.5b"
-  },
-  {
-    "key": "gh:elliotwutingfeng/ThreatFox-IOC-IPs",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/elliotwutingfeng/ThreatFox-IOC-IPs"
-  },
-  {
-    "key": "gh:google/osv-scanner",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/google/osv-scanner"
-  },
-  {
-    "key": "gh:logtide-dev/logtide",
-    "category": "Blue Team / Detection",
-    "url": "https://github.com/logtide-dev/logtide"
-  },
-  {
     "key": "gh:sumleo/awesome-astra-side-channel",
     "category": "AI Security",
     "url": "https://github.com/sumleo/awesome-astra-side-channel"
@@ -498,5 +468,35 @@
     "key": "gh:vthib/boreal",
     "category": "Blue Team / Detection",
     "url": "https://github.com/vthib/boreal"
+  },
+  {
+    "key": "gh:apache/caldera",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/apache/caldera"
+  },
+  {
+    "key": "gh:al4n4n/achilles-heel",
+    "category": "Blue Team / Detection",
+    "url": "https://github.com/al4n4n/achilles-heel"
+  },
+  {
+    "key": "gh:lonecatone23/ComfyUI_LC123_nodes",
+    "category": "Blue Team / Detection",
+    "url": "https://github.com/lonecatone23/ComfyUI_LC123_nodes"
+  },
+  {
+    "key": "gh:Sizhe-Chen/SecPO",
+    "category": "AI Security",
+    "url": "https://github.com/Sizhe-Chen/SecPO"
+  },
+  {
+    "key": "hf:EvaryxTechnologies/Evaryx-Vortex-Coder-7B-GGUF",
+    "category": "AI Model",
+    "url": "https://huggingface.co/EvaryxTechnologies/Evaryx-Vortex-Coder-7B-GGUF"
+  },
+  {
+    "key": "hf:EvaryxTechnologies/Evaryx-Vortex-Coder-7B",
+    "category": "AI Model",
+    "url": "https://huggingface.co/EvaryxTechnologies/Evaryx-Vortex-Coder-7B"
   }
 ]
