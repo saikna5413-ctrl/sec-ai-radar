@@ -921,5 +921,11 @@
   "gh:tg12/phantomtide",
   "gh:tg12/phantomstars",
   "gh:projectdiscovery/subfinder",
-  "hf:Timu-code/hahoe-ko-pii-ner"
+  "hf:Timu-code/hahoe-ko-pii-ner",
+  "gh:panaversity/learn-ai-vs-ai-cybersecurity",
+  "gh:epinethrone/icloud-mcp",
+  "gh:skorokithakis/stavrobot",
+  "gh:opena2a-org/secretless-ai",
+  "hf:stokemctoke/Qwen2.5-Coder-32B-Instruct-abliterated-GGUF",
+  "hf:zenlm/zen5-coder-gguf"
 ]

@@ -1,35 +1,5 @@
 [
   {
-    "key": "gh:xplicit-dev/RebirthRoot",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/xplicit-dev/RebirthRoot"
-  },
-  {
-    "key": "gh:blacklanternsecurity/cloudcheck",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/blacklanternsecurity/cloudcheck"
-  },
-  {
-    "key": "gh:Cyber-Threat-Hunting-Playground/ConvertSigmaRepo2SentinelOnePQ",
-    "category": "Blue Team / Detection",
-    "url": "https://github.com/Cyber-Threat-Hunting-Playground/ConvertSigmaRepo2SentinelOnePQ"
-  },
-  {
-    "key": "gh:Dirgha-AI/dirgha",
-    "category": "AI Security",
-    "url": "https://github.com/Dirgha-AI/dirgha"
-  },
-  {
-    "key": "hf:Outlier-Ai/Outlier-Code-27B-MLX-4bit",
-    "category": "AI Model",
-    "url": "https://huggingface.co/Outlier-Ai/Outlier-Code-27B-MLX-4bit"
-  },
-  {
-    "key": "hf:Outlier-Ai/Yi-Coder-9B-Chat-MLX-4bit",
-    "category": "AI Model",
-    "url": "https://huggingface.co/Outlier-Ai/Yi-Coder-9B-Chat-MLX-4bit"
-  },
-  {
     "key": "gh:machine-gun-tt/agy-purge-T",
     "category": "Red Team / Pentest",
     "url": "https://github.com/machine-gun-tt/agy-purge-T"
@@ -498,5 +468,35 @@
     "key": "hf:Timu-code/hahoe-ko-pii-ner",
     "category": "AI Model",
     "url": "https://huggingface.co/Timu-code/hahoe-ko-pii-ner"
+  },
+  {
+    "key": "gh:panaversity/learn-ai-vs-ai-cybersecurity",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/panaversity/learn-ai-vs-ai-cybersecurity"
+  },
+  {
+    "key": "gh:epinethrone/icloud-mcp",
+    "category": "AI Security",
+    "url": "https://github.com/epinethrone/icloud-mcp"
+  },
+  {
+    "key": "gh:skorokithakis/stavrobot",
+    "category": "AI Security",
+    "url": "https://github.com/skorokithakis/stavrobot"
+  },
+  {
+    "key": "gh:opena2a-org/secretless-ai",
+    "category": "AI Security",
+    "url": "https://github.com/opena2a-org/secretless-ai"
+  },
+  {
+    "key": "hf:stokemctoke/Qwen2.5-Coder-32B-Instruct-abliterated-GGUF",
+    "category": "AI Model",
+    "url": "https://huggingface.co/stokemctoke/Qwen2.5-Coder-32B-Instruct-abliterated-GGUF"
+  },
+  {
+    "key": "hf:zenlm/zen5-coder-gguf",
+    "category": "AI Model",
+    "url": "https://huggingface.co/zenlm/zen5-coder-gguf"
   }
 ]
