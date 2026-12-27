@@ -1,20 +1,5 @@
 [
   {
-    "key": "gh:onhexgroup/Awesome-Search-Engines-for-Cybersecurity-Researchers",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/onhexgroup/Awesome-Search-Engines-for-Cybersecurity-Researchers"
-  },
-  {
-    "key": "gh:Cyruschu430/hk-city-monitor",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/Cyruschu430/hk-city-monitor"
-  },
-  {
-    "key": "gh:dedsec1121fk/DedSec-Project",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/dedsec1121fk/DedSec-Project"
-  },
-  {
     "key": "hf:abdozed/CyberSec-Pentest-3B-GGUF",
     "category": "AI Model",
     "url": "https://huggingface.co/abdozed/CyberSec-Pentest-3B-GGUF"
@@ -498,5 +483,20 @@
     "key": "hf:Neurobrix/Qwen3-Coder-30B-A3B-Instruct-nbx",
     "category": "AI Model",
     "url": "https://huggingface.co/Neurobrix/Qwen3-Coder-30B-A3B-Instruct-nbx"
+  },
+  {
+    "key": "gh:4ndr0666/userscripts",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/4ndr0666/userscripts"
+  },
+  {
+    "key": "gh:gildas-lormeau/SingleFile",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/gildas-lormeau/SingleFile"
+  },
+  {
+    "key": "gh:NYBaywatch/AgrusScanner",
+    "category": "AI Security",
+    "url": "https://github.com/NYBaywatch/AgrusScanner"
   }
 ]
