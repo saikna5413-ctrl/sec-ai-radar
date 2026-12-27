@@ -1,35 +1,5 @@
 [
   {
-    "key": "gh:TheRealNightmare/nightloom",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/TheRealNightmare/nightloom"
-  },
-  {
-    "key": "gh:phishdestroy/namesilo-evidence",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/phishdestroy/namesilo-evidence"
-  },
-  {
-    "key": "hf:thompson7i/Cybersecurity-BaronLLM_Offensive_Security_LLM_Q6_K_GGUF",
-    "category": "AI Model",
-    "url": "https://huggingface.co/thompson7i/Cybersecurity-BaronLLM_Offensive_Security_LLM_Q6_K_GGUF"
-  },
-  {
-    "key": "hf:nks1097/Inkling-2-Mini-Uncensored-NKS1097_CYBERSECURITY_EDITION-GGUF",
-    "category": "AI Model",
-    "url": "https://huggingface.co/nks1097/Inkling-2-Mini-Uncensored-NKS1097_CYBERSECURITY_EDITION-GGUF"
-  },
-  {
-    "key": "gh:aelew/lookup.tools",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/aelew/lookup.tools"
-  },
-  {
-    "key": "gh:nyudenkov/pysentry",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/nyudenkov/pysentry"
-  },
-  {
     "key": "gh:b44x/mir4ge-nginx",
     "category": "Blue Team / Detection",
     "url": "https://github.com/b44x/mir4ge-nginx"
@@ -498,5 +468,35 @@
     "key": "hf:Sanyamjaincoding/Vex-Coder-7B-GGUF",
     "category": "AI Model",
     "url": "https://huggingface.co/Sanyamjaincoding/Vex-Coder-7B-GGUF"
+  },
+  {
+    "key": "gh:j5tv9nfzhn-hue/artex-armament",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/j5tv9nfzhn-hue/artex-armament"
+  },
+  {
+    "key": "gh:sresarehumantoo/ARTEX-CC",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/sresarehumantoo/ARTEX-CC"
+  },
+  {
+    "key": "gh:sadmann7/skateshop",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/sadmann7/skateshop"
+  },
+  {
+    "key": "gh:canardu1/atlas-ice",
+    "category": "Blue Team / Detection",
+    "url": "https://github.com/canardu1/atlas-ice"
+  },
+  {
+    "key": "hf:Rakesh44/Qwen2.5-1.5B-Cybersecurity-LoRA",
+    "category": "AI Model",
+    "url": "https://huggingface.co/Rakesh44/Qwen2.5-1.5B-Cybersecurity-LoRA"
+  },
+  {
+    "key": "hf:StickmanCharles/Aiken-Coder-7B-v2.2",
+    "category": "AI Model",
+    "url": "https://huggingface.co/StickmanCharles/Aiken-Coder-7B-v2.2"
   }
 ]
