@@ -927,5 +927,11 @@
   "gh:skorokithakis/stavrobot",
   "gh:opena2a-org/secretless-ai",
   "hf:stokemctoke/Qwen2.5-Coder-32B-Instruct-abliterated-GGUF",
-  "hf:zenlm/zen5-coder-gguf"
+  "hf:zenlm/zen5-coder-gguf",
+  "gh:4ndr0666/gpt",
+  "gh:SergeyMalych/plonix",
+  "gh:systempromptio/awesome-ai-agent-governance",
+  "gh:opena2a-org/damn-vulnerable-ai-agent",
+  "hf:ryannguyenx-26/querylens-qwen2.5-coder-7b-lora",
+  "hf:Sanyamjaincoding/Vex-Coder-7B-GGUF"
 ]

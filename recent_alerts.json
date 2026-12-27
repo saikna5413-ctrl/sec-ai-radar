@@ -1,35 +1,5 @@
 [
   {
-    "key": "gh:machine-gun-tt/agy-purge-T",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/machine-gun-tt/agy-purge-T"
-  },
-  {
-    "key": "gh:ThatRetiredDude/ps5-relapse-selfhost",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/ThatRetiredDude/ps5-relapse-selfhost"
-  },
-  {
-    "key": "gh:GotUrBack-Public/MForce-Enhanced-Framework",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/GotUrBack-Public/MForce-Enhanced-Framework"
-  },
-  {
-    "key": "gh:lsszz2100/VibeHacking",
-    "category": "AI Security",
-    "url": "https://github.com/lsszz2100/VibeHacking"
-  },
-  {
-    "key": "gh:dreizehnutters/NmapView",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/dreizehnutters/NmapView"
-  },
-  {
-    "key": "gh:abb3rrant/Unkn0wnC2",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/abb3rrant/Unkn0wnC2"
-  },
-  {
     "key": "gh:TheRealNightmare/nightloom",
     "category": "Recon & OSINT",
     "url": "https://github.com/TheRealNightmare/nightloom"
@@ -498,5 +468,35 @@
     "key": "hf:zenlm/zen5-coder-gguf",
     "category": "AI Model",
     "url": "https://huggingface.co/zenlm/zen5-coder-gguf"
+  },
+  {
+    "key": "gh:4ndr0666/gpt",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/4ndr0666/gpt"
+  },
+  {
+    "key": "gh:SergeyMalych/plonix",
+    "category": "AI Security",
+    "url": "https://github.com/SergeyMalych/plonix"
+  },
+  {
+    "key": "gh:systempromptio/awesome-ai-agent-governance",
+    "category": "AI Security",
+    "url": "https://github.com/systempromptio/awesome-ai-agent-governance"
+  },
+  {
+    "key": "gh:opena2a-org/damn-vulnerable-ai-agent",
+    "category": "AI Security",
+    "url": "https://github.com/opena2a-org/damn-vulnerable-ai-agent"
+  },
+  {
+    "key": "hf:ryannguyenx-26/querylens-qwen2.5-coder-7b-lora",
+    "category": "AI Model",
+    "url": "https://huggingface.co/ryannguyenx-26/querylens-qwen2.5-coder-7b-lora"
+  },
+  {
+    "key": "hf:Sanyamjaincoding/Vex-Coder-7B-GGUF",
+    "category": "AI Model",
+    "url": "https://huggingface.co/Sanyamjaincoding/Vex-Coder-7B-GGUF"
   }
 ]
