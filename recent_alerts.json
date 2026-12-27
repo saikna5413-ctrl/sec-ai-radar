@@ -1,30 +1,5 @@
 [
   {
-    "key": "gh:b44x/mir4ge-nginx",
-    "category": "Blue Team / Detection",
-    "url": "https://github.com/b44x/mir4ge-nginx"
-  },
-  {
-    "key": "gh:MikkoParkkola/nab",
-    "category": "AI Security",
-    "url": "https://github.com/MikkoParkkola/nab"
-  },
-  {
-    "key": "hf:Kicaulah/glm-4-security-uncensored",
-    "category": "AI Model",
-    "url": "https://huggingface.co/Kicaulah/glm-4-security-uncensored"
-  },
-  {
-    "key": "hf:litert-community/Qwen2.5-Coder-1.5B-Instruct",
-    "category": "AI Model",
-    "url": "https://huggingface.co/litert-community/Qwen2.5-Coder-1.5B-Instruct"
-  },
-  {
-    "key": "gh:Puliczek/awesome-mcp-security",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/Puliczek/awesome-mcp-security"
-  },
-  {
     "key": "gh:onhexgroup/Awesome-Search-Engines-for-Cybersecurity-Researchers",
     "category": "Recon & OSINT",
     "url": "https://github.com/onhexgroup/Awesome-Search-Engines-for-Cybersecurity-Researchers"
@@ -498,5 +473,30 @@
     "key": "hf:StickmanCharles/Aiken-Coder-7B-v2.2",
     "category": "AI Model",
     "url": "https://huggingface.co/StickmanCharles/Aiken-Coder-7B-v2.2"
+  },
+  {
+    "key": "gh:dennisdoomen/packageguard",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/dennisdoomen/packageguard"
+  },
+  {
+    "key": "gh:BigBodyCobain/Shadowbroker",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/BigBodyCobain/Shadowbroker"
+  },
+  {
+    "key": "gh:ShulkwiSEC/bb-huge",
+    "category": "AI Security",
+    "url": "https://github.com/ShulkwiSEC/bb-huge"
+  },
+  {
+    "key": "gh:Ashfaaq98/awesome-genai-cyberhub",
+    "category": "AI Security",
+    "url": "https://github.com/Ashfaaq98/awesome-genai-cyberhub"
+  },
+  {
+    "key": "hf:Neurobrix/Qwen3-Coder-30B-A3B-Instruct-nbx",
+    "category": "AI Model",
+    "url": "https://huggingface.co/Neurobrix/Qwen3-Coder-30B-A3B-Instruct-nbx"
   }
 ]

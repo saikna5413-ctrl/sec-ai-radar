@@ -939,5 +939,10 @@
   "gh:sadmann7/skateshop",
   "gh:canardu1/atlas-ice",
   "hf:Rakesh44/Qwen2.5-1.5B-Cybersecurity-LoRA",
-  "hf:StickmanCharles/Aiken-Coder-7B-v2.2"
+  "hf:StickmanCharles/Aiken-Coder-7B-v2.2",
+  "gh:dennisdoomen/packageguard",
+  "gh:BigBodyCobain/Shadowbroker",
+  "gh:ShulkwiSEC/bb-huge",
+  "gh:Ashfaaq98/awesome-genai-cyberhub",
+  "hf:Neurobrix/Qwen3-Coder-30B-A3B-Instruct-nbx"
 ]
