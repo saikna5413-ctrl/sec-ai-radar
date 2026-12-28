@@ -952,5 +952,8 @@
   "gh:PrismorSec/prismor",
   "gh:LF3551/awesome-gcp",
   "gh:IkarusAILabs/SafeAI",
-  "hf:Yuzuki-0721/dt-opd-code"
+  "hf:Yuzuki-0721/dt-opd-code",
+  "gh:LambdaTest/rook",
+  "gh:snyk/agent-scan",
+  "gh:srpadmanabhuni/agentest"
 ]
