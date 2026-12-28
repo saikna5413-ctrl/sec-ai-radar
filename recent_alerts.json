@@ -1,30 +1,5 @@
 [
   {
-    "key": "hf:abdozed/CyberSec-Pentest-3B-GGUF",
-    "category": "AI Model",
-    "url": "https://huggingface.co/abdozed/CyberSec-Pentest-3B-GGUF"
-  },
-  {
-    "key": "gh:iblamemateus/basedrecon",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/iblamemateus/basedrecon"
-  },
-  {
-    "key": "gh:icedracon/adhammer",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/icedracon/adhammer"
-  },
-  {
-    "key": "gh:osinttoolsio/Profiler.Me",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/osinttoolsio/Profiler.Me"
-  },
-  {
-    "key": "gh:osinttoolsio/Awesome-Browser-Extensions-for-OSINT",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/osinttoolsio/Awesome-Browser-Extensions-for-OSINT"
-  },
-  {
     "key": "hf:Salem85/security-qwen-lora",
     "category": "AI Model",
     "url": "https://huggingface.co/Salem85/security-qwen-lora"
@@ -498,5 +473,30 @@
     "key": "gh:NYBaywatch/AgrusScanner",
     "category": "AI Security",
     "url": "https://github.com/NYBaywatch/AgrusScanner"
+  },
+  {
+    "key": "gh:carbon-evolution/osiris",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/carbon-evolution/osiris"
+  },
+  {
+    "key": "gh:PrismorSec/prismor",
+    "category": "AI Security",
+    "url": "https://github.com/PrismorSec/prismor"
+  },
+  {
+    "key": "gh:LF3551/awesome-gcp",
+    "category": "AI Security",
+    "url": "https://github.com/LF3551/awesome-gcp"
+  },
+  {
+    "key": "gh:IkarusAILabs/SafeAI",
+    "category": "AI Security",
+    "url": "https://github.com/IkarusAILabs/SafeAI"
+  },
+  {
+    "key": "hf:Yuzuki-0721/dt-opd-code",
+    "category": "AI Model",
+    "url": "https://huggingface.co/Yuzuki-0721/dt-opd-code"
   }
 ]

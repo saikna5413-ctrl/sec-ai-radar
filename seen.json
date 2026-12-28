@@ -947,5 +947,10 @@
   "hf:Neurobrix/Qwen3-Coder-30B-A3B-Instruct-nbx",
   "gh:4ndr0666/userscripts",
   "gh:gildas-lormeau/SingleFile",
-  "gh:NYBaywatch/AgrusScanner"
+  "gh:NYBaywatch/AgrusScanner",
+  "gh:carbon-evolution/osiris",
+  "gh:PrismorSec/prismor",
+  "gh:LF3551/awesome-gcp",
+  "gh:IkarusAILabs/SafeAI",
+  "hf:Yuzuki-0721/dt-opd-code"
 ]
