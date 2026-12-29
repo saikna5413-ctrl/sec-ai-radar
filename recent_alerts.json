@@ -1,25 +1,5 @@
 [
   {
-    "key": "gh:mirazbakis/AltLoad",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/mirazbakis/AltLoad"
-  },
-  {
-    "key": "gh:Mr-Destroyer/ZimZilla",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/Mr-Destroyer/ZimZilla"
-  },
-  {
-    "key": "gh:adops-tool/awesome-lead-generation",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/adops-tool/awesome-lead-generation"
-  },
-  {
-    "key": "gh:mitchellkrogza/apache-ultimate-bad-bot-blocker",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/mitchellkrogza/apache-ultimate-bad-bot-blocker"
-  },
-  {
     "key": "hf:tomcupr/DeepSeek-V4.1-Flash-1214-Surgical-Code-Patch",
     "category": "AI Model",
     "url": "https://huggingface.co/tomcupr/DeepSeek-V4.1-Flash-1214-Surgical-Code-Patch"
@@ -498,5 +478,25 @@
     "key": "hf:edgee/reflex-code",
     "category": "AI Model",
     "url": "https://huggingface.co/edgee/reflex-code"
+  },
+  {
+    "key": "gh:PeterPotter1980/FindMe",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/PeterPotter1980/FindMe"
+  },
+  {
+    "key": "gh:unswitch-agent/unswitch",
+    "category": "AI Security",
+    "url": "https://github.com/unswitch-agent/unswitch"
+  },
+  {
+    "key": "gh:HarshDubey23/SELLABLE",
+    "category": "AI Security",
+    "url": "https://github.com/HarshDubey23/SELLABLE"
+  },
+  {
+    "key": "hf:suryansh1914/Coder-1.5B-Checkpoints",
+    "category": "AI Model",
+    "url": "https://huggingface.co/suryansh1914/Coder-1.5B-Checkpoints"
   }
 ]
