@@ -964,5 +964,11 @@
   "gh:dhondta/bots-scheduler",
   "gh:yogeshojha/rengine",
   "gh:iammm0/secbot",
-  "hf:chung223/SenseVoiceSmall-zh-TW-CodeSwitch"
+  "hf:chung223/SenseVoiceSmall-zh-TW-CodeSwitch",
+  "gh:pentoshi007/clai",
+  "gh:cipher387/osint_stuff_tool_collection",
+  "gh:th3cyb3rguy/osint-recon",
+  "gh:northsh/detection.studio",
+  "hf:CodeIsAbstract/PaniniGraph-70M",
+  "hf:edgee/reflex-code"
 ]

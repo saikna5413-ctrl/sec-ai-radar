@@ -1,35 +1,5 @@
 [
   {
-    "key": "gh:MBoretto/telegram-bot-vue-wep-app",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/MBoretto/telegram-bot-vue-wep-app"
-  },
-  {
-    "key": "gh:GamehunterKaan/AutoPWN-Suite",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/GamehunterKaan/AutoPWN-Suite"
-  },
-  {
-    "key": "gh:cipher387/API-s-for-OSINT",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/cipher387/API-s-for-OSINT"
-  },
-  {
-    "key": "gh:johnnyliat/IP-Checkup",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/johnnyliat/IP-Checkup"
-  },
-  {
-    "key": "hf:zenlm/zen7-coder-35b-a3b-nvfp4",
-    "category": "AI Model",
-    "url": "https://huggingface.co/zenlm/zen7-coder-35b-a3b-nvfp4"
-  },
-  {
-    "key": "hf:Neurobrix/Qwen2.5-Coder-7B-Instruct-nbx",
-    "category": "AI Model",
-    "url": "https://huggingface.co/Neurobrix/Qwen2.5-Coder-7B-Instruct-nbx"
-  },
-  {
     "key": "gh:mirazbakis/AltLoad",
     "category": "Red Team / Pentest",
     "url": "https://github.com/mirazbakis/AltLoad"
@@ -498,5 +468,35 @@
     "key": "hf:chung223/SenseVoiceSmall-zh-TW-CodeSwitch",
     "category": "AI Model",
     "url": "https://huggingface.co/chung223/SenseVoiceSmall-zh-TW-CodeSwitch"
+  },
+  {
+    "key": "gh:pentoshi007/clai",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/pentoshi007/clai"
+  },
+  {
+    "key": "gh:cipher387/osint_stuff_tool_collection",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/cipher387/osint_stuff_tool_collection"
+  },
+  {
+    "key": "gh:th3cyb3rguy/osint-recon",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/th3cyb3rguy/osint-recon"
+  },
+  {
+    "key": "gh:northsh/detection.studio",
+    "category": "Blue Team / Detection",
+    "url": "https://github.com/northsh/detection.studio"
+  },
+  {
+    "key": "hf:CodeIsAbstract/PaniniGraph-70M",
+    "category": "AI Model",
+    "url": "https://huggingface.co/CodeIsAbstract/PaniniGraph-70M"
+  },
+  {
+    "key": "hf:edgee/reflex-code",
+    "category": "AI Model",
+    "url": "https://huggingface.co/edgee/reflex-code"
   }
 ]
