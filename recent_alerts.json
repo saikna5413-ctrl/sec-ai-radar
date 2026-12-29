@@ -1,25 +1,5 @@
 [
   {
-    "key": "gh:aiwaf-project/aiwaf",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/aiwaf-project/aiwaf"
-  },
-  {
-    "key": "gh:rix4uni/resolvers",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/rix4uni/resolvers"
-  },
-  {
-    "key": "gh:Hack23/euparliamentmonitor",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/Hack23/euparliamentmonitor"
-  },
-  {
-    "key": "hf:Xylolabs/Qwen2.5-Coder-3B-Instruct-NVFP4",
-    "category": "AI Model",
-    "url": "https://huggingface.co/Xylolabs/Qwen2.5-Coder-3B-Instruct-NVFP4"
-  },
-  {
     "key": "hf:Xylolabs/Qwen2.5-Coder-32B-Instruct-NVFP4",
     "category": "AI Model",
     "url": "https://huggingface.co/Xylolabs/Qwen2.5-Coder-32B-Instruct-NVFP4"
@@ -498,5 +478,25 @@
     "key": "gh:srpadmanabhuni/agentest",
     "category": "AI Security",
     "url": "https://github.com/srpadmanabhuni/agentest"
+  },
+  {
+    "key": "gh:awelist/awesome-osint",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/awelist/awesome-osint"
+  },
+  {
+    "key": "gh:Kerkov-Security/kerkov",
+    "category": "Blue Team / Detection",
+    "url": "https://github.com/Kerkov-Security/kerkov"
+  },
+  {
+    "key": "gh:ThreatDefence/agentic-attack-detections",
+    "category": "Blue Team / Detection",
+    "url": "https://github.com/ThreatDefence/agentic-attack-detections"
+  },
+  {
+    "key": "gh:vouch-protocol/vouch",
+    "category": "AI Security",
+    "url": "https://github.com/vouch-protocol/vouch"
   }
 ]

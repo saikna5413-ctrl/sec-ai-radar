@@ -955,5 +955,9 @@
   "hf:Yuzuki-0721/dt-opd-code",
   "gh:LambdaTest/rook",
   "gh:snyk/agent-scan",
-  "gh:srpadmanabhuni/agentest"
+  "gh:srpadmanabhuni/agentest",
+  "gh:awelist/awesome-osint",
+  "gh:Kerkov-Security/kerkov",
+  "gh:ThreatDefence/agentic-attack-detections",
+  "gh:vouch-protocol/vouch"
 ]
