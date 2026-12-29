@@ -959,5 +959,10 @@
   "gh:awelist/awesome-osint",
   "gh:Kerkov-Security/kerkov",
   "gh:ThreatDefence/agentic-attack-detections",
-  "gh:vouch-protocol/vouch"
+  "gh:vouch-protocol/vouch",
+  "gh:superarmor998/AgentArmorBreak",
+  "gh:dhondta/bots-scheduler",
+  "gh:yogeshojha/rengine",
+  "gh:iammm0/secbot",
+  "hf:chung223/SenseVoiceSmall-zh-TW-CodeSwitch"
 ]

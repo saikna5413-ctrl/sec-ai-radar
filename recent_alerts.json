@@ -1,30 +1,5 @@
 [
   {
-    "key": "hf:Xylolabs/Qwen2.5-Coder-32B-Instruct-NVFP4",
-    "category": "AI Model",
-    "url": "https://huggingface.co/Xylolabs/Qwen2.5-Coder-32B-Instruct-NVFP4"
-  },
-  {
-    "key": "gh:dhicoc/dsh-reverse-skill",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/dhicoc/dsh-reverse-skill"
-  },
-  {
-    "key": "gh:fthomasella/gatenx",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/fthomasella/gatenx"
-  },
-  {
-    "key": "gh:hongyuanyu/JANUS",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/hongyuanyu/JANUS"
-  },
-  {
-    "key": "gh:ipverse/as-metadata",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/ipverse/as-metadata"
-  },
-  {
     "key": "gh:MBoretto/telegram-bot-vue-wep-app",
     "category": "Red Team / Pentest",
     "url": "https://github.com/MBoretto/telegram-bot-vue-wep-app"
@@ -498,5 +473,30 @@
     "key": "gh:vouch-protocol/vouch",
     "category": "AI Security",
     "url": "https://github.com/vouch-protocol/vouch"
+  },
+  {
+    "key": "gh:superarmor998/AgentArmorBreak",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/superarmor998/AgentArmorBreak"
+  },
+  {
+    "key": "gh:dhondta/bots-scheduler",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/dhondta/bots-scheduler"
+  },
+  {
+    "key": "gh:yogeshojha/rengine",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/yogeshojha/rengine"
+  },
+  {
+    "key": "gh:iammm0/secbot",
+    "category": "AI Security",
+    "url": "https://github.com/iammm0/secbot"
+  },
+  {
+    "key": "hf:chung223/SenseVoiceSmall-zh-TW-CodeSwitch",
+    "category": "AI Model",
+    "url": "https://huggingface.co/chung223/SenseVoiceSmall-zh-TW-CodeSwitch"
   }
 ]
