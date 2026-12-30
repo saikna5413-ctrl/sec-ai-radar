@@ -1,30 +1,5 @@
 [
   {
-    "key": "hf:tomcupr/DeepSeek-V4.1-Flash-1214-Surgical-Code-Patch",
-    "category": "AI Model",
-    "url": "https://huggingface.co/tomcupr/DeepSeek-V4.1-Flash-1214-Surgical-Code-Patch"
-  },
-  {
-    "key": "gh:Goochbeater/Spiritual-Spell-Red-Teaming",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/Goochbeater/Spiritual-Spell-Red-Teaming"
-  },
-  {
-    "key": "gh:jfreemansh/Anonproxy",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/jfreemansh/Anonproxy"
-  },
-  {
-    "key": "gh:yashab-cyber/HackerGpt",
-    "category": "AI Security",
-    "url": "https://github.com/yashab-cyber/HackerGpt"
-  },
-  {
-    "key": "gh:GustavoBaranda/chatflow-agent",
-    "category": "AI Security",
-    "url": "https://github.com/GustavoBaranda/chatflow-agent"
-  },
-  {
     "key": "hf:DevQuasar-15/JetBrains.deepseek-coder-1.3B-kexer-GGUF",
     "category": "AI Model",
     "url": "https://huggingface.co/DevQuasar-15/JetBrains.deepseek-coder-1.3B-kexer-GGUF"
@@ -498,5 +473,30 @@
     "key": "hf:suryansh1914/Coder-1.5B-Checkpoints",
     "category": "AI Model",
     "url": "https://huggingface.co/suryansh1914/Coder-1.5B-Checkpoints"
+  },
+  {
+    "key": "gh:1clawAI/redclaw",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/1clawAI/redclaw"
+  },
+  {
+    "key": "gh:superj0107/dsh-pojia",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/superj0107/dsh-pojia"
+  },
+  {
+    "key": "gh:jivoi/awesome-osint",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/jivoi/awesome-osint"
+  },
+  {
+    "key": "gh:leifdavisson/agentpot",
+    "category": "Blue Team / Detection",
+    "url": "https://github.com/leifdavisson/agentpot"
+  },
+  {
+    "key": "hf:khimaros/unsloth-Qwen3-Coder-Next-hierophant-LoRA-GGUF",
+    "category": "AI Model",
+    "url": "https://huggingface.co/khimaros/unsloth-Qwen3-Coder-Next-hierophant-LoRA-GGUF"
   }
 ]
