@@ -979,5 +979,10 @@
   "gh:superj0107/dsh-pojia",
   "gh:jivoi/awesome-osint",
   "gh:leifdavisson/agentpot",
-  "hf:khimaros/unsloth-Qwen3-Coder-Next-hierophant-LoRA-GGUF"
+  "hf:khimaros/unsloth-Qwen3-Coder-Next-hierophant-LoRA-GGUF",
+  "gh:fevziegeyurtsevenler/awesome-ai-security-tr",
+  "gh:7onez/cti-expert",
+  "gh:abhijeeth12/igotchu",
+  "gh:Mayanknishad9/agentleak",
+  "hf:kingjones777/Qwen3.8-27B-CodeForge-3xMerge-SuperRoc-GGUF"
 ]

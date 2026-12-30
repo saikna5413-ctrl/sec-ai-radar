@@ -1,30 +1,5 @@
 [
   {
-    "key": "hf:DevQuasar-15/JetBrains.deepseek-coder-1.3B-kexer-GGUF",
-    "category": "AI Model",
-    "url": "https://huggingface.co/DevQuasar-15/JetBrains.deepseek-coder-1.3B-kexer-GGUF"
-  },
-  {
-    "key": "hf:DevQuasar-15/JetBrains.deepseek-coder-6.7B-kexer-GGUF",
-    "category": "AI Model",
-    "url": "https://huggingface.co/DevQuasar-15/JetBrains.deepseek-coder-6.7B-kexer-GGUF"
-  },
-  {
-    "key": "gh:Omar-tamerr/HorusEye",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/Omar-tamerr/HorusEye"
-  },
-  {
-    "key": "gh:ipverse/as-ip-blocks",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/ipverse/as-ip-blocks"
-  },
-  {
-    "key": "gh:AnonCatalyst/Ominis-OSINT",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/AnonCatalyst/Ominis-OSINT"
-  },
-  {
     "key": "gh:ninadphalak/LLM-Shield-Proxy",
     "category": "AI Security",
     "url": "https://github.com/ninadphalak/LLM-Shield-Proxy"
@@ -498,5 +473,30 @@
     "key": "hf:khimaros/unsloth-Qwen3-Coder-Next-hierophant-LoRA-GGUF",
     "category": "AI Model",
     "url": "https://huggingface.co/khimaros/unsloth-Qwen3-Coder-Next-hierophant-LoRA-GGUF"
+  },
+  {
+    "key": "gh:fevziegeyurtsevenler/awesome-ai-security-tr",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/fevziegeyurtsevenler/awesome-ai-security-tr"
+  },
+  {
+    "key": "gh:7onez/cti-expert",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/7onez/cti-expert"
+  },
+  {
+    "key": "gh:abhijeeth12/igotchu",
+    "category": "AI Security",
+    "url": "https://github.com/abhijeeth12/igotchu"
+  },
+  {
+    "key": "gh:Mayanknishad9/agentleak",
+    "category": "AI Security",
+    "url": "https://github.com/Mayanknishad9/agentleak"
+  },
+  {
+    "key": "hf:kingjones777/Qwen3.8-27B-CodeForge-3xMerge-SuperRoc-GGUF",
+    "category": "AI Model",
+    "url": "https://huggingface.co/kingjones777/Qwen3.8-27B-CodeForge-3xMerge-SuperRoc-GGUF"
   }
 ]
