@@ -1,35 +1,5 @@
 [
   {
-    "key": "gh:ninadphalak/LLM-Shield-Proxy",
-    "category": "AI Security",
-    "url": "https://github.com/ninadphalak/LLM-Shield-Proxy"
-  },
-  {
-    "key": "gh:Pwnzer0tt1/exploitfarm",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/Pwnzer0tt1/exploitfarm"
-  },
-  {
-    "key": "gh:aleksey-hoffman/sigma-file-manager",
-    "category": "Blue Team / Detection",
-    "url": "https://github.com/aleksey-hoffman/sigma-file-manager"
-  },
-  {
-    "key": "gh:hookprobe/hookprobe",
-    "category": "AI Security",
-    "url": "https://github.com/hookprobe/hookprobe"
-  },
-  {
-    "key": "gh:guard-spec/guard-spec",
-    "category": "AI Security",
-    "url": "https://github.com/guard-spec/guard-spec"
-  },
-  {
-    "key": "gh:xalgorix/xalgorix",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/xalgorix/xalgorix"
-  },
-  {
     "key": "gh:OWASP/DockSec",
     "category": "Recon & OSINT",
     "url": "https://github.com/OWASP/DockSec"
@@ -498,5 +468,35 @@
     "key": "hf:kingjones777/Qwen3.8-27B-CodeForge-3xMerge-SuperRoc-GGUF",
     "category": "AI Model",
     "url": "https://huggingface.co/kingjones777/Qwen3.8-27B-CodeForge-3xMerge-SuperRoc-GGUF"
+  },
+  {
+    "key": "gh:neshala/sentinel-monitor",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/neshala/sentinel-monitor"
+  },
+  {
+    "key": "gh:l3montree-dev/devguard-web",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/l3montree-dev/devguard-web"
+  },
+  {
+    "key": "gh:mukti-sys/sentinel-antivirus",
+    "category": "Blue Team / Detection",
+    "url": "https://github.com/mukti-sys/sentinel-antivirus"
+  },
+  {
+    "key": "gh:achisolomon/open-software-factory",
+    "category": "AI Security",
+    "url": "https://github.com/achisolomon/open-software-factory"
+  },
+  {
+    "key": "hf:alonewolf001/GLM-5.3-CYBERSECURITY-FP8",
+    "category": "AI Model",
+    "url": "https://huggingface.co/alonewolf001/GLM-5.3-CYBERSECURITY-FP8"
+  },
+  {
+    "key": "hf:kingjones777/Qwen3.5-4B-3D-Coder-SuperRoc-GGUF",
+    "category": "AI Model",
+    "url": "https://huggingface.co/kingjones777/Qwen3.5-4B-3D-Coder-SuperRoc-GGUF"
   }
 ]

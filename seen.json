@@ -984,5 +984,11 @@
   "gh:7onez/cti-expert",
   "gh:abhijeeth12/igotchu",
   "gh:Mayanknishad9/agentleak",
-  "hf:kingjones777/Qwen3.8-27B-CodeForge-3xMerge-SuperRoc-GGUF"
+  "hf:kingjones777/Qwen3.8-27B-CodeForge-3xMerge-SuperRoc-GGUF",
+  "gh:neshala/sentinel-monitor",
+  "gh:l3montree-dev/devguard-web",
+  "gh:mukti-sys/sentinel-antivirus",
+  "gh:achisolomon/open-software-factory",
+  "hf:alonewolf001/GLM-5.3-CYBERSECURITY-FP8",
+  "hf:kingjones777/Qwen3.5-4B-3D-Coder-SuperRoc-GGUF"
 ]
