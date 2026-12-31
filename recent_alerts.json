@@ -1,30 +1,5 @@
 [
   {
-    "key": "gh:priaansh-gupta/beast-search",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/priaansh-gupta/beast-search"
-  },
-  {
-    "key": "gh:toprakahmetaydogmus/TZeroAlgorithm",
-    "category": "AI Security",
-    "url": "https://github.com/toprakahmetaydogmus/TZeroAlgorithm"
-  },
-  {
-    "key": "gh:TGYD-helige/pi",
-    "category": "AI Security",
-    "url": "https://github.com/TGYD-helige/pi"
-  },
-  {
-    "key": "gh:openai/codex-security",
-    "category": "AI Security",
-    "url": "https://github.com/openai/codex-security"
-  },
-  {
-    "key": "hf:ManniX-ITA/Qwen4-27B-A3B-Coder-Ternary-GGUF",
-    "category": "AI Model",
-    "url": "https://huggingface.co/ManniX-ITA/Qwen4-27B-A3B-Coder-Ternary-GGUF"
-  },
-  {
     "key": "gh:Ping-2o/lara-f2",
     "category": "Red Team / Pentest",
     "url": "https://github.com/Ping-2o/lara-f2"
@@ -498,5 +473,30 @@
     "key": "gh:BlessedRebuS/Krawl",
     "category": "Blue Team / Detection",
     "url": "https://github.com/BlessedRebuS/Krawl"
+  },
+  {
+    "key": "gh:Limbo0x01/osm",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/Limbo0x01/osm"
+  },
+  {
+    "key": "gh:THORCollective/HEARTH",
+    "category": "Blue Team / Detection",
+    "url": "https://github.com/THORCollective/HEARTH"
+  },
+  {
+    "key": "gh:psiquis/open-autonomous-waf",
+    "category": "Blue Team / Detection",
+    "url": "https://github.com/psiquis/open-autonomous-waf"
+  },
+  {
+    "key": "gh:jmmana/sqlguardllm",
+    "category": "AI Security",
+    "url": "https://github.com/jmmana/sqlguardllm"
+  },
+  {
+    "key": "hf:Ailiance-fr/apertus-security-fenrir-curriculum-lora",
+    "category": "AI Model",
+    "url": "https://huggingface.co/Ailiance-fr/apertus-security-fenrir-curriculum-lora"
   }
 ]

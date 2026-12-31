@@ -1005,5 +1005,10 @@
   "gh:netsec-it/ios-exploit-delivery-tracker",
   "gh:NanoTurtle1145/root-my-s24",
   "gh:seekr-osint/seekr",
-  "gh:BlessedRebuS/Krawl"
+  "gh:BlessedRebuS/Krawl",
+  "gh:Limbo0x01/osm",
+  "gh:THORCollective/HEARTH",
+  "gh:psiquis/open-autonomous-waf",
+  "gh:jmmana/sqlguardllm",
+  "hf:Ailiance-fr/apertus-security-fenrir-curriculum-lora"
 ]
