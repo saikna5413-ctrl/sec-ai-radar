@@ -1,35 +1,5 @@
 [
   {
-    "key": "gh:OWASP/DockSec",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/OWASP/DockSec"
-  },
-  {
-    "key": "gh:sudoHG/AskKey",
-    "category": "AI Security",
-    "url": "https://github.com/sudoHG/AskKey"
-  },
-  {
-    "key": "gh:ancientcomputing/locallm",
-    "category": "AI Security",
-    "url": "https://github.com/ancientcomputing/locallm"
-  },
-  {
-    "key": "hf:divinetribe/Huihui-Qwen3-Coder-Next-Opus-4.6-Reasoning-Distilled-abliterated-4bit-mlx",
-    "category": "AI Model",
-    "url": "https://huggingface.co/divinetribe/Huihui-Qwen3-Coder-Next-Opus-4.6-Reasoning-Distilled-abliterated-4bit-mlx"
-  },
-  {
-    "key": "hf:Xylolabs/KAT-Coder-V2.5-Dev-GGUF",
-    "category": "AI Model",
-    "url": "https://huggingface.co/Xylolabs/KAT-Coder-V2.5-Dev-GGUF"
-  },
-  {
-    "key": "gh:0xP4X/drogonclaw",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/0xP4X/drogonclaw"
-  },
-  {
     "key": "gh:FrizzleM/SideInstaller",
     "category": "Red Team / Pentest",
     "url": "https://github.com/FrizzleM/SideInstaller"
@@ -498,5 +468,35 @@
     "key": "hf:kingjones777/Qwen3.5-4B-3D-Coder-SuperRoc-GGUF",
     "category": "AI Model",
     "url": "https://huggingface.co/kingjones777/Qwen3.5-4B-3D-Coder-SuperRoc-GGUF"
+  },
+  {
+    "key": "gh:blechschmidt/pallium",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/blechschmidt/pallium"
+  },
+  {
+    "key": "gh:thebristolsound/birdbrain",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/thebristolsound/birdbrain"
+  },
+  {
+    "key": "gh:supermhel/fengarde",
+    "category": "Blue Team / Detection",
+    "url": "https://github.com/supermhel/fengarde"
+  },
+  {
+    "key": "gh:stacklok/toolhive",
+    "category": "AI Security",
+    "url": "https://github.com/stacklok/toolhive"
+  },
+  {
+    "key": "hf:bahayavas/ssrf-pentest-qwen3.5-9b-lora",
+    "category": "AI Model",
+    "url": "https://huggingface.co/bahayavas/ssrf-pentest-qwen3.5-9b-lora"
+  },
+  {
+    "key": "hf:kunalkushwaha/qwen3-8b-blackbox-web-pentest-lora",
+    "category": "AI Model",
+    "url": "https://huggingface.co/kunalkushwaha/qwen3-8b-blackbox-web-pentest-lora"
   }
 ]

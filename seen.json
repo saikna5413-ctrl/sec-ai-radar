@@ -990,5 +990,11 @@
   "gh:mukti-sys/sentinel-antivirus",
   "gh:achisolomon/open-software-factory",
   "hf:alonewolf001/GLM-5.3-CYBERSECURITY-FP8",
-  "hf:kingjones777/Qwen3.5-4B-3D-Coder-SuperRoc-GGUF"
+  "hf:kingjones777/Qwen3.5-4B-3D-Coder-SuperRoc-GGUF",
+  "gh:blechschmidt/pallium",
+  "gh:thebristolsound/birdbrain",
+  "gh:supermhel/fengarde",
+  "gh:stacklok/toolhive",
+  "hf:bahayavas/ssrf-pentest-qwen3.5-9b-lora",
+  "hf:kunalkushwaha/qwen3-8b-blackbox-web-pentest-lora"
 ]
