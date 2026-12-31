@@ -1,25 +1,5 @@
 [
   {
-    "key": "gh:lonecatone23/ComfyUI_LC123_nodes",
-    "category": "Blue Team / Detection",
-    "url": "https://github.com/lonecatone23/ComfyUI_LC123_nodes"
-  },
-  {
-    "key": "gh:Sizhe-Chen/SecPO",
-    "category": "AI Security",
-    "url": "https://github.com/Sizhe-Chen/SecPO"
-  },
-  {
-    "key": "hf:EvaryxTechnologies/Evaryx-Vortex-Coder-7B-GGUF",
-    "category": "AI Model",
-    "url": "https://huggingface.co/EvaryxTechnologies/Evaryx-Vortex-Coder-7B-GGUF"
-  },
-  {
-    "key": "hf:EvaryxTechnologies/Evaryx-Vortex-Coder-7B",
-    "category": "AI Model",
-    "url": "https://huggingface.co/EvaryxTechnologies/Evaryx-Vortex-Coder-7B"
-  },
-  {
     "key": "gh:priaansh-gupta/beast-search",
     "category": "Recon & OSINT",
     "url": "https://github.com/priaansh-gupta/beast-search"
@@ -498,5 +478,25 @@
     "key": "hf:sanskrit-coders/manipravaalifier-slp1",
     "category": "AI Model",
     "url": "https://huggingface.co/sanskrit-coders/manipravaalifier-slp1"
+  },
+  {
+    "key": "gh:netsec-it/ios-exploit-delivery-tracker",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/netsec-it/ios-exploit-delivery-tracker"
+  },
+  {
+    "key": "gh:NanoTurtle1145/root-my-s24",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/NanoTurtle1145/root-my-s24"
+  },
+  {
+    "key": "gh:seekr-osint/seekr",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/seekr-osint/seekr"
+  },
+  {
+    "key": "gh:BlessedRebuS/Krawl",
+    "category": "Blue Team / Detection",
+    "url": "https://github.com/BlessedRebuS/Krawl"
   }
 ]
