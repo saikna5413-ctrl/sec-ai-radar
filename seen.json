@@ -996,5 +996,10 @@
   "gh:supermhel/fengarde",
   "gh:stacklok/toolhive",
   "hf:bahayavas/ssrf-pentest-qwen3.5-9b-lora",
-  "hf:kunalkushwaha/qwen3-8b-blackbox-web-pentest-lora"
+  "hf:kunalkushwaha/qwen3-8b-blackbox-web-pentest-lora",
+  "gh:OWASP/Agentic-Threat-Auditor",
+  "gh:rndinfosecguy/BlackSignal",
+  "gh:hevnsnt/CVEngine",
+  "gh:kentzjh-cmd/cyber-wallfacer",
+  "hf:sanskrit-coders/manipravaalifier-slp1"
 ]

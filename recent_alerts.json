@@ -1,30 +1,5 @@
 [
   {
-    "key": "gh:FrizzleM/SideInstaller",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/FrizzleM/SideInstaller"
-  },
-  {
-    "key": "gh:f1lby/p2pblocklists",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/f1lby/p2pblocklists"
-  },
-  {
-    "key": "gh:vthib/boreal",
-    "category": "Blue Team / Detection",
-    "url": "https://github.com/vthib/boreal"
-  },
-  {
-    "key": "gh:apache/caldera",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/apache/caldera"
-  },
-  {
-    "key": "gh:al4n4n/achilles-heel",
-    "category": "Blue Team / Detection",
-    "url": "https://github.com/al4n4n/achilles-heel"
-  },
-  {
     "key": "gh:lonecatone23/ComfyUI_LC123_nodes",
     "category": "Blue Team / Detection",
     "url": "https://github.com/lonecatone23/ComfyUI_LC123_nodes"
@@ -498,5 +473,30 @@
     "key": "hf:kunalkushwaha/qwen3-8b-blackbox-web-pentest-lora",
     "category": "AI Model",
     "url": "https://huggingface.co/kunalkushwaha/qwen3-8b-blackbox-web-pentest-lora"
+  },
+  {
+    "key": "gh:OWASP/Agentic-Threat-Auditor",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/OWASP/Agentic-Threat-Auditor"
+  },
+  {
+    "key": "gh:rndinfosecguy/BlackSignal",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/rndinfosecguy/BlackSignal"
+  },
+  {
+    "key": "gh:hevnsnt/CVEngine",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/hevnsnt/CVEngine"
+  },
+  {
+    "key": "gh:kentzjh-cmd/cyber-wallfacer",
+    "category": "Blue Team / Detection",
+    "url": "https://github.com/kentzjh-cmd/cyber-wallfacer"
+  },
+  {
+    "key": "hf:sanskrit-coders/manipravaalifier-slp1",
+    "category": "AI Model",
+    "url": "https://huggingface.co/sanskrit-coders/manipravaalifier-slp1"
   }
 ]
