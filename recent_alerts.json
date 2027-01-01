@@ -1,15 +1,5 @@
 [
   {
-    "key": "gh:panaversity/learn-ai-vs-ai-cybersecurity",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/panaversity/learn-ai-vs-ai-cybersecurity"
-  },
-  {
-    "key": "gh:epinethrone/icloud-mcp",
-    "category": "AI Security",
-    "url": "https://github.com/epinethrone/icloud-mcp"
-  },
-  {
     "key": "gh:skorokithakis/stavrobot",
     "category": "AI Security",
     "url": "https://github.com/skorokithakis/stavrobot"
@@ -498,5 +488,15 @@
     "key": "hf:Ailiance-fr/apertus-security-fenrir-lora",
     "category": "AI Model",
     "url": "https://huggingface.co/Ailiance-fr/apertus-security-fenrir-lora"
+  },
+  {
+    "key": "gh:zzz178493/chao-toolbox",
+    "category": "AI Security",
+    "url": "https://github.com/zzz178493/chao-toolbox"
+  },
+  {
+    "key": "gh:NVIDIA/SkillEvaluator",
+    "category": "AI Security",
+    "url": "https://github.com/NVIDIA/SkillEvaluator"
   }
 ]
