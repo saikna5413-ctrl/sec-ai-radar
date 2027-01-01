@@ -1,35 +1,5 @@
 [
   {
-    "key": "hf:mangaba-ai/Mangaba-Qwen3-Coder-30B-A3B-GGUF",
-    "category": "AI Model",
-    "url": "https://huggingface.co/mangaba-ai/Mangaba-Qwen3-Coder-30B-A3B-GGUF"
-  },
-  {
-    "key": "gh:YZBRH/keyrealm",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/YZBRH/keyrealm"
-  },
-  {
-    "key": "gh:tg12/phantomtide",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/tg12/phantomtide"
-  },
-  {
-    "key": "gh:tg12/phantomstars",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/tg12/phantomstars"
-  },
-  {
-    "key": "gh:projectdiscovery/subfinder",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/projectdiscovery/subfinder"
-  },
-  {
-    "key": "hf:Timu-code/hahoe-ko-pii-ner",
-    "category": "AI Model",
-    "url": "https://huggingface.co/Timu-code/hahoe-ko-pii-ner"
-  },
-  {
     "key": "gh:panaversity/learn-ai-vs-ai-cybersecurity",
     "category": "Red Team / Pentest",
     "url": "https://github.com/panaversity/learn-ai-vs-ai-cybersecurity"
@@ -498,5 +468,35 @@
     "key": "hf:Atinl99/qwen-coder-3b-hindi",
     "category": "AI Model",
     "url": "https://huggingface.co/Atinl99/qwen-coder-3b-hindi"
+  },
+  {
+    "key": "gh:soxoj/maigret",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/soxoj/maigret"
+  },
+  {
+    "key": "gh:7shdcd77cb-ship-it/awesome-free-ai-apis",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis"
+  },
+  {
+    "key": "gh:xouyi/frc-search-team-extension",
+    "category": "Blue Team / Detection",
+    "url": "https://github.com/xouyi/frc-search-team-extension"
+  },
+  {
+    "key": "gh:dhruvil-codes/airgap",
+    "category": "AI Security",
+    "url": "https://github.com/dhruvil-codes/airgap"
+  },
+  {
+    "key": "hf:ZySec-AI/SecurityLLM",
+    "category": "AI Model",
+    "url": "https://huggingface.co/ZySec-AI/SecurityLLM"
+  },
+  {
+    "key": "hf:Ailiance-fr/apertus-security-fenrir-lora",
+    "category": "AI Model",
+    "url": "https://huggingface.co/Ailiance-fr/apertus-security-fenrir-lora"
   }
 ]
