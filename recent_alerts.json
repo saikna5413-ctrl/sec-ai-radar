@@ -1,30 +1,5 @@
 [
   {
-    "key": "gh:Ping-2o/lara-f2",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/Ping-2o/lara-f2"
-  },
-  {
-    "key": "gh:web3wizzz/qanary",
-    "category": "Recon & OSINT",
-    "url": "https://github.com/web3wizzz/qanary"
-  },
-  {
-    "key": "gh:akasecurity/aka-claude-tools",
-    "category": "AI Security",
-    "url": "https://github.com/akasecurity/aka-claude-tools"
-  },
-  {
-    "key": "gh:VisionAIx/agentrypoint",
-    "category": "AI Security",
-    "url": "https://github.com/VisionAIx/agentrypoint"
-  },
-  {
-    "key": "hf:blockchainappfactory/smart-contract-security-model",
-    "category": "AI Model",
-    "url": "https://huggingface.co/blockchainappfactory/smart-contract-security-model"
-  },
-  {
     "key": "hf:mangaba-ai/Mangaba-Qwen3-Coder-30B-A3B-GGUF",
     "category": "AI Model",
     "url": "https://huggingface.co/mangaba-ai/Mangaba-Qwen3-Coder-30B-A3B-GGUF"
@@ -498,5 +473,30 @@
     "key": "hf:Ailiance-fr/apertus-security-fenrir-curriculum-lora",
     "category": "AI Model",
     "url": "https://huggingface.co/Ailiance-fr/apertus-security-fenrir-curriculum-lora"
+  },
+  {
+    "key": "gh:draugr-dev/draugr",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/draugr-dev/draugr"
+  },
+  {
+    "key": "gh:elder-plinius/LIBERTARIUM",
+    "category": "Red Team / Pentest",
+    "url": "https://github.com/elder-plinius/LIBERTARIUM"
+  },
+  {
+    "key": "gh:condusing/Lattice",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/condusing/Lattice"
+  },
+  {
+    "key": "gh:eunomia-bpf/ActPlane",
+    "category": "AI Security",
+    "url": "https://github.com/eunomia-bpf/ActPlane"
+  },
+  {
+    "key": "hf:Atinl99/qwen-coder-3b-hindi",
+    "category": "AI Model",
+    "url": "https://huggingface.co/Atinl99/qwen-coder-3b-hindi"
   }
 ]

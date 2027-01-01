@@ -1010,5 +1010,10 @@
   "gh:THORCollective/HEARTH",
   "gh:psiquis/open-autonomous-waf",
   "gh:jmmana/sqlguardllm",
-  "hf:Ailiance-fr/apertus-security-fenrir-curriculum-lora"
+  "hf:Ailiance-fr/apertus-security-fenrir-curriculum-lora",
+  "gh:draugr-dev/draugr",
+  "gh:elder-plinius/LIBERTARIUM",
+  "gh:condusing/Lattice",
+  "gh:eunomia-bpf/ActPlane",
+  "hf:Atinl99/qwen-coder-3b-hindi"
 ]
