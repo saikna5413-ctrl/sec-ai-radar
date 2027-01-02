@@ -1028,5 +1028,9 @@
   "gh:ayarodionov/otp_debug_mcp",
   "gh:Akxan/SpyEyes",
   "gh:SigmaHQ/pySigma",
-  "hf:codeShare/qwen35_image_captioning_adapter"
+  "hf:codeShare/qwen35_image_captioning_adapter",
+  "gh:CryptoToolsDirectory/Awesome-Crypto-Tools-Directory",
+  "gh:kxms/fplsup",
+  "gh:manifold-security/chicane",
+  "gh:colombo-77/Trapman"
 ]

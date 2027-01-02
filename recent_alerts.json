@@ -1,25 +1,5 @@
 [
   {
-    "key": "gh:SergeyMalych/plonix",
-    "category": "AI Security",
-    "url": "https://github.com/SergeyMalych/plonix"
-  },
-  {
-    "key": "gh:systempromptio/awesome-ai-agent-governance",
-    "category": "AI Security",
-    "url": "https://github.com/systempromptio/awesome-ai-agent-governance"
-  },
-  {
-    "key": "gh:opena2a-org/damn-vulnerable-ai-agent",
-    "category": "AI Security",
-    "url": "https://github.com/opena2a-org/damn-vulnerable-ai-agent"
-  },
-  {
-    "key": "hf:ryannguyenx-26/querylens-qwen2.5-coder-7b-lora",
-    "category": "AI Model",
-    "url": "https://huggingface.co/ryannguyenx-26/querylens-qwen2.5-coder-7b-lora"
-  },
-  {
     "key": "hf:Sanyamjaincoding/Vex-Coder-7B-GGUF",
     "category": "AI Model",
     "url": "https://huggingface.co/Sanyamjaincoding/Vex-Coder-7B-GGUF"
@@ -498,5 +478,25 @@
     "key": "hf:codeShare/qwen35_image_captioning_adapter",
     "category": "AI Model",
     "url": "https://huggingface.co/codeShare/qwen35_image_captioning_adapter"
+  },
+  {
+    "key": "gh:CryptoToolsDirectory/Awesome-Crypto-Tools-Directory",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/CryptoToolsDirectory/Awesome-Crypto-Tools-Directory"
+  },
+  {
+    "key": "gh:kxms/fplsup",
+    "category": "Blue Team / Detection",
+    "url": "https://github.com/kxms/fplsup"
+  },
+  {
+    "key": "gh:manifold-security/chicane",
+    "category": "AI Security",
+    "url": "https://github.com/manifold-security/chicane"
+  },
+  {
+    "key": "gh:colombo-77/Trapman",
+    "category": "AI Security",
+    "url": "https://github.com/colombo-77/Trapman"
   }
 ]
