@@ -1,30 +1,5 @@
 [
   {
-    "key": "gh:skorokithakis/stavrobot",
-    "category": "AI Security",
-    "url": "https://github.com/skorokithakis/stavrobot"
-  },
-  {
-    "key": "gh:opena2a-org/secretless-ai",
-    "category": "AI Security",
-    "url": "https://github.com/opena2a-org/secretless-ai"
-  },
-  {
-    "key": "hf:stokemctoke/Qwen2.5-Coder-32B-Instruct-abliterated-GGUF",
-    "category": "AI Model",
-    "url": "https://huggingface.co/stokemctoke/Qwen2.5-Coder-32B-Instruct-abliterated-GGUF"
-  },
-  {
-    "key": "hf:zenlm/zen5-coder-gguf",
-    "category": "AI Model",
-    "url": "https://huggingface.co/zenlm/zen5-coder-gguf"
-  },
-  {
-    "key": "gh:4ndr0666/gpt",
-    "category": "Red Team / Pentest",
-    "url": "https://github.com/4ndr0666/gpt"
-  },
-  {
     "key": "gh:SergeyMalych/plonix",
     "category": "AI Security",
     "url": "https://github.com/SergeyMalych/plonix"
@@ -498,5 +473,30 @@
     "key": "gh:NVIDIA/SkillEvaluator",
     "category": "AI Security",
     "url": "https://github.com/NVIDIA/SkillEvaluator"
+  },
+  {
+    "key": "gh:openindo/openindo.com",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/openindo/openindo.com"
+  },
+  {
+    "key": "gh:ayarodionov/otp_debug_mcp",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/ayarodionov/otp_debug_mcp"
+  },
+  {
+    "key": "gh:Akxan/SpyEyes",
+    "category": "Recon & OSINT",
+    "url": "https://github.com/Akxan/SpyEyes"
+  },
+  {
+    "key": "gh:SigmaHQ/pySigma",
+    "category": "Blue Team / Detection",
+    "url": "https://github.com/SigmaHQ/pySigma"
+  },
+  {
+    "key": "hf:codeShare/qwen35_image_captioning_adapter",
+    "category": "AI Model",
+    "url": "https://huggingface.co/codeShare/qwen35_image_captioning_adapter"
   }
 ]

@@ -1023,5 +1023,10 @@
   "hf:ZySec-AI/SecurityLLM",
   "hf:Ailiance-fr/apertus-security-fenrir-lora",
   "gh:zzz178493/chao-toolbox",
-  "gh:NVIDIA/SkillEvaluator"
+  "gh:NVIDIA/SkillEvaluator",
+  "gh:openindo/openindo.com",
+  "gh:ayarodionov/otp_debug_mcp",
+  "gh:Akxan/SpyEyes",
+  "gh:SigmaHQ/pySigma",
+  "hf:codeShare/qwen35_image_captioning_adapter"
 ]
